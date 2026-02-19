@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Electron / builder outputs
+dist/
+out/
+build/
+release/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env
+.env
+.env.*
+
+# Misc
+*.tmp
+*.swp

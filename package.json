@@ -1,0 +1,38 @@
+{
+  "name": "icarus-bin-editor",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Larissa",
+  "description": "BIN editor (Electron) for Icarus format",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {
+    "decode-dxt": "^1.0.1",
+    "iconv-lite": "^0.6.3",
+    "pngjs": "^7.0.0"
+  },
+  "build": {
+    "appId": "com.icarus.bineditor",
+    "productName": "Icarus BIN Editor",
+    "files": [
+      "**/*"
+    ],
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        "nsis"
+      ]
+    }
+  }
+}
