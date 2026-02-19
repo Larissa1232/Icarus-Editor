@@ -1,0 +1,106 @@
+﻿<BattleField>
+   <DESCRIPTION> 주신의 회랑 테스트 버전</DESCRIPTION>
+	<!-- Battle_info (전장 기본 정보)
+		map : 맵 id
+		partytype : 파티 타입 (0:3vs3, 1:6vs6)
+		waittime : 대기시간(초)
+		battletime : 전투시간(초)
+		injurytime : 추가시간(초)
+		respwantime : 부활 대기시간(초)
+		respwantime_max : 부활 대기시간 최대값(초)
+		battletime_prograss : 전투시간 진행률(초) - 해당 수치 만큼 시간이 지날 때마다 증가값 만큼 부활 대기시간이 증가.
+		respwantime_increament : 부활 대기시간 증가값(초) - 수치만 초단위로 입력
+		RankBattle/FriendlyBattle : 랭킹전/친선전 시간 설정.
+					start - 시작 시간.
+					end - 종료 시간.
+		point : 플레이어 처치 점수
+		point_min : 플레이어 처치 점수 최소값
+		point_drop : 플레이어 처치 점수 감소값
+	-->	
+		
+	<!-- Battle field common data info
+		party matching data 
+			Min/Max : 참가 레벨
+			WaitingSec : 매칭 완료 후 입장 대기 시간(초).
+			MatchingTimeGap : 매칭 처리간의 중간 시간.(MSEC)
+			MaxCount : 하루 최대 랭킹전 입장 가능 횟 수.
+			Lobby : 전장 로비 설정.
+	-->	
+	<CommonInfo>
+		<Matching>
+			<Level Min="60" Max="70" />
+			<Time WaitingSec="30" MatchingTimeGap="2000" />
+			<Day MaxCount="5"/>
+		</Matching>
+		<Rule>
+			<GameRule Cancel="3" Lobby="map_i01" />
+		</Rule>
+	</CommonInfo>
+	
+	
+	<BattleInfo>
+		<Battle map="map_d98" partytype="0"/> 
+		<Time  waitjointime="300" waittime="60" battletime="900" injurytime="300" respwantime="10" respwantimemax="15" battletimeprograss = "150" respwantimeincreament="1">
+			<!-- 시간은 끝나는 시간이 항상 크게 설정해 주세요. -->
+			<!-- ex) (오늘)05:00:00~(다음날)03:00:00 의 경우 두개로 나눠서 등록해 주세요. 05:00:00~23:59:59 , 00:00:00~03:00:00 -->
+			<RankBattle start="11:00:00" end="14:00:00" />
+			<RankBattle start="19:00:00" end="22:00:00" />
+			<FriendlyBattle start="22:00:01" end="23:59:59" />
+			<FriendlyBattle start="00:00:00" end="10:59:59" />
+			<FriendlyBattle start="14:00:01" end="18:59:59" />
+		</Time>
+
+		<PlayerPoint killpoint="30" killpointmin="10" deathpointdrop="5"/>
+		
+		<Faction type = "teama" keymonsterid="e_d98_statuer_2" subkeymonsterid="e_d98_statuer_1"/>
+		<Faction type = "teamb" keymonsterid="e_d98_statueb_2" subkeymonsterid="e_d98_statueb_1"/>
+
+		<TeamMinion Team = "TeamA">
+			<pos x="1020.952" y="1148.973" z="1954.566"/>
+			<pos x="1020.952" y="1122.677" z="1954.566"/>
+			<pos x="1020.952" y="1104.349" z="1954.566"/>
+			<pos x="1020.952" y="1089.624" z="1954.566"/>
+			<pos x="1020.952" y="1062.833" z="1956.737"/>
+			<pos x="1020.952" y="1047.38"  z="1958.941"/>
+			<pos x="1020.952" y="1028.332" z="1958.941"/>
+			<pos x="1020.952" y="1020.536" z="1958.941"/>
+			<pos x="1020.952" y="1001.656" z="1958.941"/>
+			<pos x="1020.952" y="982.1125" z="1954.666"/>
+			<pos x="1020.952" y="960.22"   z="1954.666"/>
+			<pos x="1020.952" y="945.2156" z="1954.666"/>
+			<pos x="1020.952" y="921.9504" z="1954.666"/>
+			<pos x="1020.952" y="902.4848" z="1954.666"/>
+			<pos x="1020.952" y="888.8929" z="1954.666"/>
+		</TeamMinion>
+		<TeamMinion Team = "TeamB">
+			<pos x="1020.952" y="902.4848" z="1954.666"/>
+			<pos x="1020.952" y="921.9504" z="1954.666"/>
+			<pos x="1020.952" y="945.2156" z="1954.666"/>
+			<pos x="1020.952" y="960.22" z="1954.666"/>
+			<pos x="1020.952" y="982.1125" z="1954.666"/>
+			<pos x="1020.952" y="1001.656" z="1958.941"/>
+			<pos x="1020.952" y="1020.536" z="1958.941"/>
+			<pos x="1020.952" y="1028.332" z="1958.941"/>
+			<pos x="1020.952" y="1047.38" z="1958.941"/>
+			<pos x="1020.952" y="1062.833" z="1956.737"/>
+			<pos x="1020.952" y="1089.624" z="1954.566"/>
+			<pos x="1020.952" y="1104.349" z="1954.566"/>
+			<pos x="1020.952" y="1122.677" z="1954.566"/>
+			<pos x="1020.952" y="1148.973" z="1954.566"/>
+			<pos x="1020.952" y="1163.091" z="1954.566"/>
+		</TeamMinion>
+
+		
+		<!-- 클래스별 보상 아이템 - id : 보상아이템, win : 승리팀 보상 갯수(개별 지급), Lose : 패배팀 보상 갯수 (개별 지급), Drew : 무승부 처리시 보상 지급-->
+		<BattleReward win = "10" lose= "3" draw= "0">
+			<Reward class ="wr" item = "ex_0_0312" />
+			<Reward class ="pr" item = "ex_0_0312" />
+			<Reward class ="wz" item = "ex_0_0312" />
+			<Reward class ="ac" item = "ex_0_0312" />
+			<Reward class ="tf" item = "ex_0_0312" />
+			<Reward class ="gd" item = "ex_0_0312" />
+			<Reward class ="do" item = "ex_0_0312" />
+			<Reward class ="mg" item = "ex_0_0312" />
+		</BattleReward>
+	</BattleInfo>
+</BattleField>

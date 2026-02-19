@@ -1,0 +1,196 @@
+﻿<DungeonGradeInfo>
+   <DESCRIPTION> 던전 등급별 추천 장비</DESCRIPTION>
+	<!-- Battle_info (전장 기본 정보)
+		
+		map : 맵 id
+		step : 던전난이도			Desc - 시나리오(0), 정예(1), 영웅(2), 전설(3) 스폐셜() 보스() 마스터()
+		grade : 추천 아이템 등급	Desc - 일반(Normal), 희귀(Uncommon)-러시아용 , 정예(rare) 영웅(Hero), 전설(Legend), 전설+(Mythic), (유일)Unique, (신화)Ancientmythic
+		level : 추천 아이템 레벨	Desc -
+	-->	
+
+
+<Dungeon map="map_d00"> 
+	<GradeInfo step = "0" grade = "Normal"			level="10" />
+	<GradeInfo step = "1" grade = "Rare"			level="9" />
+	<GradeInfo step = "2" grade = "Hero"			level="15" />
+	<GradeInfo step = "3" grade = "Legend"			level="40" />
+</Dungeon > 
+
+<Dungeon map="map_d01"> 
+	<GradeInfo step = "0" grade = "Normal"			level="20" />
+	<GradeInfo step = "1" grade = "Rare"			level="18" />
+	<GradeInfo step = "2" grade = "Hero"			level="20" />
+	<GradeInfo step = "3" grade = "Legend"			level="40" />
+</Dungeon > 
+
+<Dungeon map="map_d02"> 
+	<GradeInfo step = "0" grade = "Normal"			level="25" />
+	<GradeInfo step = "1" grade = "Rare"			level="22" />
+	<GradeInfo step = "2" grade = "Hero"			level="25" />
+	<GradeInfo step = "3" grade = "Legend"			level="40" />
+</Dungeon >
+
+<Dungeon map="map_d03"> 
+	<GradeInfo step = "0" grade = "Normal"			level="30" />
+	<GradeInfo step = "1" grade = "Rare"			level="30" />
+	<GradeInfo step = "2" grade = "Hero"			level="29" />
+	<GradeInfo step = "3" grade = "Legend"			level="50" />
+</Dungeon >  
+
+<Dungeon map="map_d04"> 
+	<GradeInfo step = "0" grade = "Normal"			level="30" />
+	<GradeInfo step = "1" grade = "Rare"			level="35" />
+	<GradeInfo step = "2" grade = "Hero"			level="35" />
+	<GradeInfo step = "3" grade = "Legend"			level="50" />
+</Dungeon >  
+
+<Dungeon map="map_f16"> 
+	<GradeInfo step = "0" grade = "Legend"			level="40" />
+	<GradeInfo step = "1" grade = "Legend"			level="50" />
+</Dungeon >  
+
+<Dungeon map="map_d22"> 
+	<GradeInfo step = "0" grade = "Legend"			level="40" />
+	<GradeInfo step = "1" grade = "Legend"			level="40" />
+	<GradeInfo step = "2" grade = "Legend"			level="40" />
+	<GradeInfo step = "3" grade = "Legend"			level="50" />
+</Dungeon >  
+
+<Dungeon map="map_f15_e01"> 
+	<GradeInfo step = "0" grade = "Legend"			level="40" />
+</Dungeon >  
+
+<Dungeon map="map_d13"> 
+	<GradeInfo step = "0" grade = "Legend"			level="40" />
+	<GradeInfo step = "1" grade = "Legend"			level="40" />
+	<GradeInfo step = "2" grade = "Legend"			level="50" />
+	<GradeInfo step = "3" grade = "Legend"			level="60" />
+</Dungeon >  
+
+<Dungeon map="map_d06"> 
+	<GradeInfo step = "0" grade = "Legend"			level="40" />
+	<GradeInfo step = "1" grade = "Legend"			level="50" />
+	<GradeInfo step = "2" grade = "Legend"			level="50" />
+	<GradeInfo step = "3" grade = "Legend"			level="60" />
+</Dungeon >
+
+<Dungeon map="map_d24"> 
+	<GradeInfo step = "0" grade = "Legend"			level="40" />
+</Dungeon >  
+
+<Dungeon map="map_d25"> 
+	<GradeInfo step = "0" grade = "Legend"			level="40" />
+</Dungeon >  
+
+<Dungeon map="map_f06"> 
+	<GradeInfo step = "0" grade = "Legend"			level="50" />
+	<GradeInfo step = "1" grade = "Legend"			level="55" />
+
+</Dungeon >  
+
+<Dungeon map="map_d08"> 
+	<GradeInfo step = "0" grade = "Legend"			level="50" />
+	<GradeInfo step = "1" grade = "Legend"			level="50" />
+	<GradeInfo step = "2" grade = "Legend"			level="50" />
+	<GradeInfo step = "3" grade = "Boss"			level="70" />
+</Dungeon >
+
+<Dungeon map="map_d26"> 
+	<GradeInfo step = "0" grade = "Legend"			level="50" />
+</Dungeon > 
+
+<Dungeon map="map_d96"> 
+	<GradeInfo step = "0" grade = "Legend"			level="60" />
+</Dungeon > 
+
+<Dungeon map="map_d11"> 
+	<GradeInfo step = "0" grade = "Legend"			level="70" />
+
+</Dungeon > 
+
+<Dungeon map="map_d12"> 
+	<GradeInfo step = "0" grade = "Hero"			level="60" />
+	<GradeInfo step = "1" grade = "Legend"			level="60" />
+	<GradeInfo step = "2" grade = "Legend"			level="60" />
+	<GradeInfo step = "3" grade = "Legend"			level="60" />
+</Dungeon >  
+
+<Dungeon map="map_d07"> 
+	<GradeInfo step = "0" grade = "Hero"			level="60" />
+	<GradeInfo step = "1" grade = "Legend"			level="60" />
+	<GradeInfo step = "2" grade = "Legend"			level="60" />
+	<GradeInfo step = "3" grade = "Legend"			level="60" />
+</Dungeon >  
+
+<Dungeon map="map_r01"> 
+	<GradeInfo step = "0" grade = "Legend"			level="65" />
+	<GradeInfo step = "1" grade = "Legend"			level="65" />
+</Dungeon > 
+		
+<Dungeon map="map_d99"> 
+	<GradeInfo step = "0" grade = "Legend"			level="50" />
+</Dungeon > 
+
+<Dungeon map="map_d95"> 
+	<GradeInfo step = "0" grade = "Legend"			level="60" />
+</Dungeon > 
+
+
+<Dungeon map="map_d100"> 
+	<GradeInfo step = "0" grade = "Legend"			level="70" />
+	<GradeInfo step = "1" grade = "Legend"			level="70" />
+	<GradeInfo step = "2" grade = "Legend"			level="70" />
+	<GradeInfo step = "3" grade = "Legend"			level="70" />
+
+</Dungeon > 
+
+<Dungeon map="map_d101"> 
+	<GradeInfo step = "0" grade = "Legend"			level="70" />
+
+</Dungeon > 
+
+<Dungeon map="map_d102"> 
+	<GradeInfo step = "0" grade = "Legend"			level="70" />
+</Dungeon > 
+
+<Dungeon map="map_d27"> 
+	<GradeInfo step = "0" grade = "Normal"			level="70" />
+	<GradeInfo step = "1" grade = "Rare"			level="70" />
+	<GradeInfo step = "2" grade = "Hero"			level="70" />
+	<GradeInfo step = "3" grade = "Legend"			level="70" />
+
+</Dungeon > 
+
+<Dungeon map="map_ic02"> 
+	<GradeInfo step = "0" grade = "Legend"			level="72" />
+
+</Dungeon > 
+
+<Dungeon map="map_ic01"> 
+	<GradeInfo step = "0" grade = "Legend"			level="72" />
+
+</Dungeon > 
+
+<Dungeon map="map_e03"> 
+	<GradeInfo step = "0" grade = "Legend"			level="72" />
+
+</Dungeon > 
+
+<Dungeon map="map_ic04"> 
+	<GradeInfo step = "0" grade = "Legend"			level="72" />
+
+</Dungeon >
+
+<Dungeon map="map_d9668"> 
+	<GradeInfo step = "0" grade = "Legend"			level="72" />
+
+</Dungeon >
+
+<Dungeon map="map_d28"> 
+	<GradeInfo step = "0" grade = "Normal"			level="72" />
+	<GradeInfo step = "1" grade = "Rare"			level="72" />
+	<GradeInfo step = "2" grade = "Hero"			level="72" />
+	<GradeInfo step = "3" grade = "Legend"			level="72" />
+
+</Dungeon >
+</DungeonGradeInfo>

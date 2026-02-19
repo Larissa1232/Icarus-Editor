@@ -1,0 +1,492 @@
+<CustomizeLibrary Name="1_02_A" >
+ <CustomizeLibOption>
+  <Mesh>
+   <mesh_data caption="face1" material="man_face.ar4_009_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face2" material="man_face.ar4_050_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face3" material="man_face.ar4_051_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face4" material="man_face.ar4_052_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face5" material="man_face.ar4_053_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face6" material="man_face.ar4_013_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face7" material="man_face.ar4_014_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face8" material="man_face.ar4_015_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face9" material="man_face.ar4_017_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face10" material="man_face.ar4_101_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face11" material="man_face.ar4_102_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face12" material="man_face.ar4_103_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face13" material="man_face.ar4_104_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face14" material="man_face.ar4_019_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face15" material="man_face.ar4_020_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face16" material="man_face.ar4_021_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face17" material="man_face.ar4_105_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face18" material="man_face.ar4_106_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face19" material="man_face.ar4_107_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face20" material="man_face.ar4_108_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face21" material="man_face.ar4_109_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face22" material="man_face.ar4_110_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face23" material="man_face.ar4_111_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face24" material="man_face.ar4_112_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face25" material="man_face.ar4_113_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face26" material="man_face.ar4_114_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face27" material="man_face.ar4_115_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face28" material="man_face.ar4_018_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face29" material="man_face.ar4_022_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face30" material="man_face.ar4_023_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face31" material="man_face.ar4_054_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face32" material="man_face.ar4_055_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face33" material="man_face.ar4_056_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face34" material="man_face.ar4_057_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face35" material="man_face.ar4_058_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face36" material="man_face.ar4_016_7" model="data\model\player\01\pmodels\AR4_001_7.cgf" parts="Face" />
+   <mesh_data caption="face37" material="man_face.ar4_201_7" model="data\model\player\01\pmodels\AR4_201_7.cgf" parts="Face" />
+   <mesh_data caption="face38" material="man_face.ar4_202_7" model="data\model\player\01\pmodels\AR4_201_7.cgf" parts="Face" />
+   <mesh_data caption="face39" material="man_face.ar4_059_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face40" material="man_face.ar4_060_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face41" material="man_face.ar4_061_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="face42" material="man_face.ar4_062_7" model="data\model\player\01\pmodels\AR4_101_7.cgf" parts="Face" />
+   <mesh_data caption="hair1" material="" model="data\model\player\01\pmodels\AR5_001_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair2" material="" model="data\model\player\01\pmodels\AR5_002_7.cgf" parts="Hair" bridge="true" />
+   <mesh_data caption="hair3" material="" model="data\model\player\01\pmodels\AR5_003_7.cgf" parts="Hair" bridge="true" />
+   <mesh_data caption="hair4" material="" model="data\model\player\01\pmodels\AR5_006_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair5" material="" model="data\model\player\01\pmodels\AR5_007_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair6" material="" model="data\model\player\01\pmodels\AR5_008_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair7" material="" model="data\model\player\01\pmodels\AR5_011_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair8" material="" model="data\model\player\01\pmodels\AR5_013_7.cgf" parts="Hair" bridge="true" />
+   <mesh_data caption="hair9" material="" model="data\model\player\01\pmodels\AR5_014_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair10" material="" model="data\model\player\01\pmodels\AR5_017_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair11" material="" model="data\model\player\01\pmodels\AR5_030_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair12" material="" model="data\model\player\01\pmodels\AR5_031_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair13" material="" model="data\model\player\01\pmodels\AR5_032_7.cgf" parts="Hair" bridge="true" />
+   <mesh_data caption="hair14" material="" model="data\model\player\01\pmodels\AR5_033_7.cgf" parts="Hair" bridge="true" />
+   <mesh_data caption="hair15" material="" model="data\model\player\01\pmodels\AR5_034_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair16" material="" model="data\model\player\01\pmodels\AR5_040_7.cgf" parts="Hair" bridge="false" />
+   <mesh_data caption="hair17" material="" model="data\model\player\01\pmodels\AR5_039_7.cgf" parts="Hair" bridge="true" />
+   <mesh_data caption="hair18" material="" model="data\model\player\01\pmodels\AR5_038_7.cgf" parts="Hair" bridge="true" />
+   <mesh_data caption="hair19" material="" model="data\model\player\01\pmodels\AR5_035_7.cgf" parts="Hair" bridge="false" />
+  </Mesh>
+  <BaseInfo>
+   <customize_base_info body_type="" caption="Default" >
+    <warrior boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <priest boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <wizard boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <nature boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <thief boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+   </customize_base_info>
+   <customize_base_info body_type="" caption="Class" >
+    <warrior boots="AR0_104_6_9999" gloves="AR0_104_5_9999" hat="AR0_104_1_9999" jacket="AR0_104_3_9999" pants="AR0_104_4_9999" shoulder="AR0_104_2_9999" sub="su0_004_0_0003" weapon="WE0_007_0_9999" />
+    <priest boots="AR3_104_6_9999" gloves="AR3_104_5_9999" hat="" jacket="AR3_104_3_9999" pants="AR3_104_4_9999" shoulder="AR3_104_2_9999" sub="" weapon="WE6_004_0_0002" />
+    <wizard boots="AR3_108_6_9999" gloves="AR3_108_5_9999" hat="" jacket="AR3_108_3_9999" pants="AR3_108_4_9999" shoulder="AR3_108_2_9999" sub="" weapon="WE6_007_0_9999" />
+    <nature boots="AR1_105_6_9999" gloves="AR1_105_5_9999" hat="" jacket="AR1_105_3_9999" pants="AR1_105_4_9999" shoulder="AR1_105_2_9999" sub="" weapon="WE7_012_0_9999" />
+    <thief boots="AR2_102_6_9999" gloves="AR2_102_5_9999" hat="" jacket="AR2_102_3_9999" pants="AR2_102_4_9999" shoulder="AR2_102_2_9999" sub="WE4_002_0_0001" weapon="WE4_002_0_0001" />
+   </customize_base_info>
+   <customize_base_info body_type="" caption="customize_1" >
+    <warrior boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <priest boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <wizard boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <nature boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <thief boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+   </customize_base_info>
+   <customize_base_info body_type="" caption="customize_2" >
+    <warrior boots="AR0_104_6_9999" gloves="AR0_104_5_9999" hat="AR0_104_1_9999" jacket="AR0_104_3_9999" pants="AR0_104_4_9999" shoulder="AR0_104_2_9999" sub="su0_004_0_0003" weapon="WE0_007_0_9999" />
+    <priest boots="AR3_104_6_9999" gloves="AR3_104_5_9999" hat="" jacket="AR3_104_3_9999" pants="AR3_104_4_9999" shoulder="AR3_104_2_9999" sub="" weapon="WE6_004_0_0002" />
+    <wizard boots="AR3_108_6_9999" gloves="AR3_108_5_9999" hat="" jacket="AR3_108_3_9999" pants="AR3_108_4_9999" shoulder="AR3_108_2_9999" sub="" weapon="WE6_007_0_9999" />
+    <nature boots="AR1_105_6_9999" gloves="AR1_105_5_9999" hat="" jacket="AR1_105_3_9999" pants="AR1_105_4_9999" shoulder="AR1_105_2_9999" sub="" weapon="WE7_012_0_9999" />
+    <thief boots="AR2_102_6_9999" gloves="AR2_102_5_9999" hat="" jacket="AR2_102_3_9999" pants="AR2_102_4_9999" shoulder="AR2_102_2_9999" sub="WE4_002_0_0001" weapon="WE4_002_0_0001" />
+   </customize_base_info>
+   <customize_base_info body_type="" caption="customize_3" >
+    <warrior boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <priest boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <wizard boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <nature boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+    <thief boots="" gloves="" hat="" jacket="" pants="" shoulder="" sub="" weapon="" />
+   </customize_base_info>
+  </BaseInfo>
+ </CustomizeLibOption>
+ <CustomizeItem>
+  <Customizes Id="{F9FDC059-87C2-4BCF-A6EE-68C3560F1ADC}" Name="1_02_B" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_02_B_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_02_B_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{A16B11F5-427A-4BA8-8309-A53EC4F36A38}" Name="1_01_C" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_01_C_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_01_C_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{F4F04019-2DD2-433C-8F85-7A6242E5ABAC}" Name="1_03_P" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_03_P_F" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_03_P_B" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{B2C651F4-3652-427E-BBF5-A55F20BFFA43}" Name="1_04_D" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_04_D_W" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_04_D_C" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{0700BFBB-253D-4B91-8404-7ACFBB3D4F38}" Name="1_05_BE" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_05_BE_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_05_BE_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{9154C8FC-5CAF-4421-A417-C47B3807483D}" Name="1_06_ES" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_06_ES_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_06_ES_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{FAABCB41-0509-4442-8EC9-CF2326429C6B}" Name="1_07_BS" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_07_BS_S" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_07_BS_I" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{CDFDD97D-4C50-4001-A54D-C5D5AFC022E3}" Name="1_08_BA" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_08_BA_I" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_08_BA_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{A2AB66B4-CE1D-4709-9D64-6B82B61CC8B3}" Name="1_09_BP" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_09_BP_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_09_BP_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{A4522472-B696-45D1-8327-DBD7BB19935F}" Name="1_11_EL" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_11_EL_A" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_11_EL_B" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{30768DD1-6133-49C0-84F8-C2F699697A33}" Name="2_01_NE" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#2_01_NE_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#2_01_NE_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{12AAF65F-225B-41B8-ADC7-F314A7E8A25C}" Name="2_02_NH" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#2_02_NH_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#2_02_NH_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{1B8D0D00-110A-4EDF-8944-354FBB25930B}" Name="2_03_NP" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#2_03_NP_D" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#2_03_NP_U" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{45888A19-F5DA-46EC-B170-7D2C952C648B}" Name="2_04_N" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#2_04_N_PL" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#2_04_N_PS" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{5777E6F8-A402-4EBB-908A-138B2DA4B024}" Name="2_05_NE" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#2_05_NE_D" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#2_05_NE_U" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{AC03117F-3211-409B-97CE-8C5CF146FF39}" Name="2_06_N" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#2_06_N_S" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#2_06_N_F" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{5DD7F0A4-A976-4A84-8E8E-33D564005052}" Name="3_01_M_S" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#3_01_M_S_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#3_01_M_S_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{A08D099C-A52C-4349-AC5F-E9CD9D578CFE}" Name="3_03_LSH" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#3_03_LSH_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#3_03_LSH_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{6061AFDB-3AD3-4896-9A59-A01EFB0A8C4C}" Name="3_04_LT" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#3_04_LT_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#3_04_LT_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{60A52E77-B487-4D16-BB31-4088DC801B7B}" Name="3_05_MP" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#3_05_MP_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#3_05_MP_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{BD563554-EBF5-4251-9120-33548B2D40BE}" Name="4_01_CKB" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_01_CKB_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_01_CKB_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{4938B9F6-B17E-4EDC-B0BA-CAD6EB925F00}" Name="4_02_CK" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_02_CK_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_02_CK_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{E5D4BF9C-6BC4-4951-976B-D2C63FD44F64}" Name="4_03_FH" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_03_FH_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_03_FH_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{F00615E7-4CCB-495D-9CD5-B1865242A46F}" Name="4_04_J" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_04_J_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_04_J_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{83260471-E987-4463-B81B-3691621AE84E}" Name="4_05_JA" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_05_JA_H1" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_05_JA_H2" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{F59D23FF-0510-4030-A11D-296EB17759FE}" Name="head" >
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="2.8,2.8,2.8" Scale_Inherit="1" Scale_Start_Value="0.80000001,0.80000001,0.80000001" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Head" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1.2" Scale_Inherit="0" Scale_Start_Value="1,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone_HR" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{1D554705-26F1-433E-90F4-FA51B9323710}" Name="neck" >
+   <Bone_Trans_List>
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bip01 Head" Trans_End_Value="0.02,0,0" Trans_Start_Value="-0.039999999,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone_HR" Trans_End_Value="0.029999999,0,0" Trans_Start_Value="0,0,0" />
+   </Bone_Trans_List>
+  </Customizes>
+  <Customizes Id="{AC35446A-DAA2-4EEC-BDD6-25362BEFEA2B}" Name="chest" >
+   <Bone_Trans_List>
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bip01 L Clavicle" Trans_End_Value="0.02,0,0" Trans_Start_Value="-0.02,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bip01 R Clavicle" Trans_End_Value="0.02,0,0" Trans_Start_Value="-0.02,0,0" />
+   </Bone_Trans_List>
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.15,1.1" Scale_Inherit="0" Scale_Start_Value="1,0.96999985,0.93000007" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Spine2" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1" Scale_Inherit="0" Scale_Start_Value="0.80000001,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone L S" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{5F3D4D5C-FBD0-4DC7-9212-127D8FDB2009}" Name="breast" >
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.1,1.2,1.3" Scale_Inherit="0" Scale_Start_Value="0.80000001,0.80000001,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone_B" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{45B0268B-1423-43E8-94B5-FCE3B7084E07}" Name="arm" >
+   <Bone_Trans_List>
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone L ShGuard" Trans_End_Value="0.0099999998,-0.0099999998,0" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone R ShGuard" Trans_End_Value="0.0099999998,0.0099999998,0" Trans_Start_Value="0,0,0" />
+   </Bone_Trans_List>
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.3,1.3" Scale_Inherit="0" Scale_Start_Value="1,0.97000003,0.84000015" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L UpperArm" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.4,1.4" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone L A02" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.3,1.5" Scale_Inherit="0" Scale_Start_Value="1,1.02,0.96000016" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L ForeTwist" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.4,1.4" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone L A01" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.3,1.4" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Forearm" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.15,1.15,1.15" Scale_Inherit="0" Scale_Start_Value="1,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone L ShGuard" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{D901BFE4-598C-4D24-B3F9-8F11E4C4946C}" Name="hand" >
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Hand" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger0" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger1" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger2" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger3" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger4" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger01" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger02" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger11" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger12" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger21" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger22" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger31" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger32" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger41" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,0.89999998,0.89999998" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Finger42" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{19BC21B2-DCC5-4DB9-A7D1-443EC7669634}" Name="waist" >
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.5,1.5" Scale_Inherit="0" Scale_Start_Value="1,0.84000015,0.81999981" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Spine1" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.6,1.5,1.5" Scale_Inherit="0" Scale_Start_Value="1,0.84000015,0.81999981" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone_BAB" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{4E94A833-5F78-45BB-ACF4-10749DE8238A}" Name="hip" >
+   <Bone_Trans_List>
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone L M01" Trans_End_Value="0,-0.039999999,0.02" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone R M01" Trans_End_Value="0,0.039999999,0.02" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone L M03" Trans_End_Value="0,-0.0099999998,0.039999999" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone R M03" Trans_End_Value="0,0.0099999998,0.039999999" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone L LegGuard" Trans_End_Value="0.0099999998,0.0099999998,0" Trans_Start_Value="-0.0099999998,-0.0099999998,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone R LegGuard" Trans_End_Value="0.0099999998,-0.0099999998,0" Trans_Start_Value="-0.0099999998,0.0099999998,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone L C01" Trans_End_Value="0,-0.059999999,-0.039999999" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone R C01" Trans_End_Value="0,0.059999999,-0.039999999" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bone_BC01" Trans_End_Value="0,0,0.079999998" Trans_Start_Value="0,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bip01 Tail" Trans_End_Value="0,-0.059999999,0" Trans_Start_Value="0,0,0" />
+   </Bone_Trans_List>
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.3,1.15" Scale_Inherit="0" Scale_Start_Value="1,0.91000009,0.88000011" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Pelvis" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.36,1.5" Scale_Inherit="0" Scale_Start_Value="1,0.91000009,0.88000011" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone_Hip" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,1,0.9000001" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Thigh" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.2,1.2" Scale_Inherit="0" Scale_Start_Value="1,1,0.9000001" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L ThighTwist" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.1,1.1,1.2" Scale_Inherit="0" Scale_Start_Value="1,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bone L LegGuard" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1" Scale_Inherit="0" Scale_Start_Value="1,1,0.80000001" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="0" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Tail" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1" Scale_Inherit="0" Scale_Start_Value="1,1,0.80000001" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="0" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Tail1" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1" Scale_Inherit="0" Scale_Start_Value="1,1,0.80000001" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="0" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Tail2" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{6C1C98CE-1137-4D6E-A860-CB8C991F4AF6}" Name="leg" >
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1.4,1.4" Scale_Inherit="0" Scale_Start_Value="1,0.85000002,0.85000002" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Calf" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{23B1898E-40AB-4390-B0C6-C64DE3158517}" Name="foot" >
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1.2" Scale_Inherit="0" Scale_Start_Value="1,1,0.88000011" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="0" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Foot" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1.2" Scale_Inherit="0" Scale_Start_Value="1,1,0.92000008" Scale_TogetherSpace="0" Scale_XScale="0" Scale_YScale="1" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Toe0" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{C2DC3A0D-C887-40C6-ACAF-A8B6CFE55042}" Name="height" >
+   <Model_Scale_List>
+    <Model_Scale Model_End_Scale="1.1" Model_Start_Scale="0.69999999" />
+   </Model_Scale_List>
+  </Customizes>
+  <Customizes Id="{F4283C96-7E36-4919-8EE9-1D34B51B4ACB}" Name="leg_length" >
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.05,1,1" Scale_Inherit="0" Scale_Start_Value="0.5,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Thigh" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.05,1,1" Scale_Inherit="0" Scale_Start_Value="0.5,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Calf" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.05,1,1" Scale_Inherit="0" Scale_Start_Value="0.5,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Foot" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.05,1,1" Scale_Inherit="0" Scale_Start_Value="0.5,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L ThighTwist" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1,1,1.05" Scale_Inherit="0" Scale_Start_Value="1,1,0.5" Scale_TogetherSpace="1" Scale_XScale="0" Scale_YScale="0" Scale_ZScale="1" Symmetry_Type="symmerty_equal" Target_Bone="Bip01" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.05,1,1" Scale_Inherit="0" Scale_Start_Value="0.5,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Toe0" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.0700001,1,1" Scale_Inherit="0" Scale_Start_Value="0.60000002,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bone L C01" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.0700001,1,1" Scale_Inherit="0" Scale_Start_Value="0.60000002,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bone L C02" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.0700001,1,1" Scale_Inherit="0" Scale_Start_Value="0.60000002,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bone L C03" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.0700001,1,1" Scale_Inherit="0" Scale_Start_Value="0.60000002,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bone_BC01" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.0700001,1,1" Scale_Inherit="0" Scale_Start_Value="0.60000002,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bone_BC02" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.0700001,1,1" Scale_Inherit="0" Scale_Start_Value="0.60000002,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bone_BC03" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.2,1,1" Scale_Inherit="0" Scale_Start_Value="1,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Tail" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.2,1,1" Scale_Inherit="0" Scale_Start_Value="1,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Tail1" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.2,1,1" Scale_Inherit="0" Scale_Start_Value="1,1,1" Scale_TogetherSpace="1" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Tail2" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{0CBA6D02-D669-48BC-836E-F3E60AD85F2F}" Name="1_12_EI" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_12_EI_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_12_EI_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{E27E5471-38BA-46CC-B6C8-6FC789D17422}" Name="1_13_EO" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_13_EO_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_13_EO_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{0CB0EEF7-07A4-4250-8278-44A586263F64}" Name="1_14_E" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_14_E_C" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_14_E_O" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{DD05370C-8686-4DA4-91BA-C3BF671FDE55}" Name="1_15_EI" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_15_EI_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_15_EI_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{BAB97463-D3AF-48E2-889D-35ECACCD0C4F}" Name="1_16_EP" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_16_EP_U" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_16_EP_D" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{398F18FB-567A-4C01-865F-8FF00FAA2638}" Name="1_17_EI" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#1_17_EI_I" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#1_17_EI_O" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{77AA1A08-A316-4F8B-B933-2FA9F517E79F}" Name="2_07_N" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#2_07_N_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#2_07_N_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{F99EDAF0-A436-4F92-9FA2-00BD33AA2669}" Name="3_07_ULS" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#3_07_ULS_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#3_07_ULS_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{F9A28770-46A0-41D0-A89F-98CA5B2038FE}" Name="3_08_DLS" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#3_08_DLS_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#3_08_DLS_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{001BCB8E-025D-4EE8-92F8-B97FD1C1FD76}" Name="3_09_M_FB" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#3_09_M_FB_F" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#3_09_M_FB_B" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{F4595B7F-A8AA-4633-9279-88577F41B3AC}" Name="4_07_E" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_07_E_S" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_07_E_B" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{18FB3865-032A-4D7F-AA94-7BD1D9E25136}" Name="4_08_E" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_08_E_F" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_08_E_B" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{FB9FD081-E50E-4CDC-A12A-C0E68CD916B0}" Name="4_09_E" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_09_E_B" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_09_E_S" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{6B44E863-C884-4C28-B246-241ECC38C936}" Name="4_06_JA" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_06_JA_H4" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_06_JA_H3" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{3CEA77F2-3E5C-4DB6-B9FE-032F37DA07C3}" Name="4_07_JA" >
+   <Morph_Transform_List>
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="1" Morph_Start_Influence="0" Morph_Target="#4_07_JA_H6" />
+    <Morph_Transform Morph_End_Influence="1" Morph_Influence_Dir="0" Morph_Start_Influence="0" Morph_Target="#4_07_JA_H5" />
+   </Morph_Transform_List>
+  </Customizes>
+  <Customizes Id="{7D16289C-3E33-4B76-B51E-B2198B78BCED}" Name="waist_height" >
+   <Bone_Trans_List>
+    <Bone_Trans Symmetry_Type="symmerty_notype" Target_Bone="Bip01 Spine2" Trans_End_Value="0.07,0,0" Trans_Start_Value="-0.07,0,0" />
+   </Bone_Trans_List>
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.1,1,1" Scale_Inherit="0" Scale_Start_Value="0.80000001,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 Spine1" />
+   </Bone_Scale_List>
+  </Customizes>
+  <Customizes Id="{C39BFC51-CB8B-4556-917E-B4C2368F6F3D}" Name="arm_height" >
+   <Bone_Trans_List>
+    <Bone_Trans Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Forearm" Trans_End_Value="0.02,0,0" Trans_Start_Value="-0.079999998,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L ForeTwist" Trans_End_Value="0.02,0,0" Trans_Start_Value="-0.079999998,0,0" />
+    <Bone_Trans Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Hand" Trans_End_Value="0.0099999998,0,0" Trans_Start_Value="-0.079999998,0,0" />
+   </Bone_Trans_List>
+   <Bone_Scale_List>
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.01,1,1" Scale_Inherit="0" Scale_Start_Value="0.80000001,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L UpperArm" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.01,1,1" Scale_Inherit="0" Scale_Start_Value="0.80000001,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L Forearm" />
+    <Bone_Scale Scale_Axis="0,0,0" Scale_End_Value="1.01,1,1" Scale_Inherit="0" Scale_Start_Value="0.80000001,1,1" Scale_TogetherSpace="0" Scale_XScale="1" Scale_YScale="0" Scale_ZScale="0" Symmetry_Type="symmerty_equal" Target_Bone="Bip01 L ForeTwist" />
+   </Bone_Scale_List>
+  </Customizes>
+ </CustomizeItem>
+</CustomizeLibrary>

@@ -1,0 +1,405 @@
+<!--
+diffuse
+bump
+gloss
+env
+detailoverlay
+bumpdiffuse
+bumpheight
+decaloverlay
+subsurface
+custom
+customsecondary
+opacity
+-->
+<!-- id 최대치는 65535 -->
+<!-- 0은 id로 사용하지 말것!! 없는지 체크하는 용도로 사용됨 -->
+<materials>
+	<!-- 남자 -->
+	<HM_face_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<opacity>
+			<tex id="10001">HM_ebro_001.tif</tex>
+			<tex id="10002">HM_ebro_002.tif</tex>
+			<tex id="10003">HM_ebro_003.tif</tex>
+			<tex id="10004">HM_ebro_004.tif</tex>
+			<tex id="10005">HM_ebro_005.tif</tex>
+			<tex id="10006">HM_ebro_006.tif</tex>
+			<tex id="10007">HM_ebro_007.tif</tex>
+			<tex id="10008">HM_ebro_008.tif</tex>
+			<tex id="10009">HM_ebro_009.tif</tex>
+			<tex id="10010">HM_ebro_010.tif</tex>
+			<tex id="10011">HM_ebro_011.tif</tex>
+			<tex id="10012">HM_ebro_012.tif</tex>
+			<tex id="10013">HM_ebro_013.tif</tex>
+			<tex id="10014">HM_ebro_014.tif</tex>
+			<tex id="10015">HM_ebro_015.tif</tex>
+			<tex id="10016">HM_ebro_016.tif</tex>
+			<tex id="10017">HM_ebro_017.tif</tex>
+			<tex id="10018">HM_ebro_018.tif</tex>
+			<tex id="10019">HM_ebro_019.tif</tex>
+			<tex id="10020">HM_ebro_020.tif</tex>
+			<tex id="10021">HM_ebro_021.tif</tex>
+		</opacity>
+	</HM_face_001>
+	<HM_face_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<subsurface>
+			<tex id="11001">HM_mkup_001.tif</tex>
+			<tex id="11002">HM_mkup_002.tif</tex>
+			<tex id="11003">HM_mkup_003.tif</tex>
+			<tex id="11004">HM_mkup_004.tif</tex>
+			<tex id="11005">HM_mkup_005.tif</tex>
+			<tex id="11006">HM_mkup_006.tif</tex>
+			<tex id="11007">HM_mkup_007.tif</tex>
+			<tex id="11008">HM_mkup_008.tif</tex>
+			<tex id="11009">HM_mkup_009.tif</tex>
+			<tex id="11010">HM_mkup_010.tif</tex>
+			<tex id="11011">HM_mkup_011.tif</tex>
+			<tex id="11012">HM_mkup_012.tif</tex>
+			<tex id="11013">HM_mkup_013.tif</tex>
+			<tex id="11014">HM_mkup_014.tif</tex>
+			<tex id="11015">HM_mkup_015.tif</tex>
+			<tex id="11016">HM_mkup_016.tif</tex>
+			<tex id="11017">HM_mkup_017.tif</tex>
+			<tex id="11018">HM_mkup_018.tif</tex>
+			<tex id="11019">HM_mkup_019.tif</tex>
+			<tex id="11020">HM_mkup_020.tif</tex>
+			<tex id="11021">HM_mkup_021.tif</tex>
+		</subsurface>
+	</HM_face_001>
+	<HM_face_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<customsecondary>
+			<tex id="12001">HM_tatt_001.tif</tex>
+			<tex id="12002">HM_tatt_002.tif</tex>
+			<tex id="12003">HM_tatt_003.tif</tex>
+			<tex id="12004">HM_tatt_004.tif</tex>
+			<tex id="12005">HM_tatt_005.tif</tex>
+			<tex id="12006">HM_tatt_006.tif</tex>
+			<tex id="12007">HM_tatt_007.tif</tex>
+			<tex id="12008">HM_tatt_008.tif</tex>
+			<tex id="12009">HM_tatt_009.tif</tex>
+			<tex id="12010">HM_tatt_010.tif</tex>
+			<tex id="12011">HM_tatt_011.tif</tex>
+			<tex id="12012">HM_tatt_012.tif</tex>
+			<tex id="12013">HM_tatt_013.tif</tex>
+			<tex id="12014">HM_tatt_014.tif</tex>
+		</customsecondary>
+	</HM_face_001>
+	<HM_face_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<decaloverlay>
+			<tex id="13001">HM_deco_001.tif</tex>
+			<tex id="13002">HM_deco_002.tif</tex>
+			<tex id="13003">HM_deco_003.tif</tex>
+			<tex id="13004">HM_deco_004.tif</tex>
+			<tex id="13005">HM_deco_005.tif</tex>
+			<tex id="13006">HM_deco_006.tif</tex>
+			<tex id="13007">HM_deco_007.tif</tex>
+			<tex id="13008">HM_deco_008.tif</tex>
+			<tex id="13009">HM_deco_009.tif</tex>
+			<tex id="13010">HM_deco_010.tif</tex>
+			<tex id="13011">HM_deco_011.tif</tex>
+			<tex id="13012">HM_deco_012.tif</tex>
+		</decaloverlay>
+	</HM_face_001>
+	<HM_eye_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<diffuse>
+			<tex id="14001">HM_eye_001.tif</tex>
+			<tex id="14002">HM_eye_002.tif</tex>
+			<tex id="14003">HM_eye_003.tif</tex>
+			<tex id="14004">HM_eye_004.tif</tex>
+			<tex id="14005">HM_eye_005.tif</tex>
+			<tex id="14006">HM_eye_006.tif</tex>
+			<tex id="14007">HM_eye_007.tif</tex>
+			<tex id="14008">HM_eye_008.tif</tex>
+			<tex id="14009">HM_eye_009.tif</tex>
+			<tex id="14010">HM_eye_010.tif</tex>
+			<tex id="14011">HM_eye_011.tif</tex>
+			<tex id="14012">HM_eye_012.tif</tex>
+		</diffuse>
+	</HM_eye_001>
+	<HM_eye_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<gloss>
+			<tex id="15001">HM_eye_001_spec.tif</tex>
+			<tex id="15002">HM_eye_002_spec.tif</tex>
+			<tex id="15003">HM_eye_003_spec.tif</tex>
+			<tex id="15004">HM_eye_004_spec.tif</tex>
+			<tex id="15005">HM_eye_005_spec.tif</tex>
+			<tex id="15006">HM_eye_006_spec.tif</tex>
+			<tex id="15007">HM_eye_007_spec.tif</tex>
+			<tex id="15008">HM_eye_008_spec.tif</tex>
+			<tex id="15009">HM_eye_009_spec.tif</tex>
+			<tex id="15010">HM_eye_010_spec.tif</tex>
+			<tex id="15011">HM_eye_011_spec.tif</tex>
+			<tex id="15012">HM_eye_012_spec.tif</tex>
+		</gloss>
+	</HM_eye_001>
+	<HM_face_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<diffuse>
+			<tex id="16001">HM_face_001.tif</tex>
+			<tex id="16002">HM_face_002.tif</tex>
+			<tex id="16003">HM_face_003.tif</tex>
+			<tex id="16004">HM_face_004.tif</tex>
+			<tex id="16005">HM_face_005.tif</tex>
+			<tex id="16006">HM_face_006.tif</tex>
+			<tex id="16007">HM_face_007.tif</tex>
+			<tex id="16008">HM_face_008.tif</tex>
+			<tex id="16009">HM_face_009.tif</tex>
+			<tex id="16010">HM_face_010.tif</tex>
+			<tex id="16011">HM_face_011.tif</tex>
+			<tex id="16012">HM_face_012.tif</tex>
+		</diffuse>
+	</HM_face_001>
+	<HM_face_001 mapPath="objects/characters/players/HM/textures/face/">		
+		<bump>
+			<tex id="17001">HM_face_001_ddn.tif</tex>
+			<tex id="17002">HM_face_002_ddn.tif</tex>
+			<tex id="17003">HM_face_003_ddn.tif</tex>
+		</bump>
+	</HM_face_001>
+	<HM_Muscle_001 mapPath="objects/characters/players/HM/textures/">		
+		<bump>
+			<tex id="18001">HM_AR0_000_ddn.tif</tex>
+			<tex id="18002">HM_AR0_001_ddn.tif</tex>
+			<tex id="18003">HM_AR0_002_ddn.tif</tex>
+		</bump>
+	</HM_Muscle_001>
+	<!-- 여자 -->
+	<HW_face_001 mapPath="objects/characters/players/hw/textures/face/">		
+		<opacity>
+			<tex id="20001">HW_ebro_001.tif</tex>
+			<tex id="20002">HW_ebro_002.tif</tex>
+			<tex id="20003">HW_ebro_003.tif</tex>
+			<tex id="20004">HW_ebro_004.tif</tex>
+			<tex id="20005">HW_ebro_005.tif</tex>
+			<tex id="20006">HW_ebro_006.tif</tex>
+			<tex id="20007">HW_ebro_007.tif</tex>
+			<tex id="20008">HW_ebro_008.tif</tex>
+			<tex id="20009">HW_ebro_009.tif</tex>
+			<tex id="20010">HW_ebro_010.tif</tex>
+			<tex id="20011">HW_ebro_011.tif</tex>
+			<tex id="20012">HW_ebro_012.tif</tex>
+			<tex id="20013">HW_ebro_013.tif</tex>
+			<tex id="20014">HW_ebro_014.tif</tex>
+			<tex id="20015">HW_ebro_015.tif</tex>
+			<tex id="20016">HW_ebro_016.tif</tex>
+			<tex id="20017">HW_ebro_017.tif</tex>
+			<tex id="20018">HW_ebro_018.tif</tex>
+			<tex id="20019">HW_ebro_019.tif</tex>
+			<tex id="20020">HW_ebro_020.tif</tex>
+			<tex id="20021">HW_ebro_021.tif</tex>
+		</opacity>
+	</HW_face_001>
+	<HW_face_001 mapPath="objects/characters/players/hw/textures/face/">		
+		<subsurface>
+			<tex id="21001">HW_mkup_001.tif</tex>
+			<tex id="21002">HW_mkup_002.tif</tex>
+			<tex id="21003">HW_mkup_003.tif</tex>
+			<tex id="21004">HW_mkup_004.tif</tex>
+			<tex id="21005">HW_mkup_005.tif</tex>
+			<tex id="21006">HW_mkup_006.tif</tex>
+			<tex id="21007">HW_mkup_007.tif</tex>
+			<tex id="21008">HW_mkup_008.tif</tex>
+			<tex id="21009">HW_mkup_009.tif</tex>
+			<tex id="21010">HW_mkup_010.tif</tex>
+			<tex id="21011">HW_mkup_011.tif</tex>
+			<tex id="21012">HW_mkup_012.tif</tex>
+			<tex id="21013">HW_mkup_013.tif</tex>
+			<tex id="21014">HW_mkup_014.tif</tex>
+			<tex id="21015">HW_mkup_015.tif</tex>
+			<tex id="21016">HW_mkup_016.tif</tex>
+			<tex id="21017">HW_mkup_017.tif</tex>
+			<tex id="21018">HW_mkup_018.tif</tex>
+			<tex id="21019">HW_mkup_019.tif</tex>
+			<tex id="21020">HW_mkup_020.tif</tex>
+			<tex id="21021">HW_mkup_021.tif</tex>
+		</subsurface>
+	</HW_face_001>
+	<HW_face_001 mapPath="objects/characters/players/hw/textures/face/">		
+		<customsecondary>
+			<tex id="22001">HW_tatt_001.tif</tex>
+			<tex id="22002">HW_tatt_002.tif</tex>
+			<tex id="22003">HW_tatt_003.tif</tex>
+			<tex id="22004">HW_tatt_004.tif</tex>
+			<tex id="22005">HW_tatt_005.tif</tex>
+			<tex id="22006">HW_tatt_006.tif</tex>
+			<tex id="22007">HW_tatt_007.tif</tex>
+			<tex id="22008">HW_tatt_008.tif</tex>
+			<tex id="22009">HW_tatt_009.tif</tex>
+			<tex id="22010">HW_tatt_010.tif</tex>
+			<tex id="22011">HW_tatt_011.tif</tex>
+			<tex id="22012">HW_tatt_012.tif</tex>
+			<tex id="22013">HW_tatt_013.tif</tex>
+			<tex id="22014">HW_tatt_014.tif</tex>
+			<tex id="22015">HW_tatt_015.tif</tex>
+			<tex id="22016">HW_tatt_016.tif</tex>
+		</customsecondary>
+	</HW_face_001>
+	<HW_face_001 mapPath="objects/characters/players/hw/textures/face/">		
+		<decaloverlay>
+			<tex id="23001">HW_deco_001.tif</tex>
+			<tex id="23002">HW_deco_002.tif</tex>
+			<tex id="23003">HW_deco_003.tif</tex>
+			<tex id="23004">HW_deco_004.tif</tex>
+			<tex id="23005">HW_deco_005.tif</tex>
+			<tex id="23006">HW_deco_006.tif</tex>
+			<tex id="23007">HW_deco_007.tif</tex>
+			<tex id="23008">HW_deco_008.tif</tex>
+			<tex id="23009">HW_deco_009.tif</tex>
+			<tex id="23010">HW_deco_010.tif</tex>
+			<tex id="23011">HW_deco_011.tif</tex>
+			<tex id="23012">HW_deco_012.tif</tex>
+		</decaloverlay>
+	</HW_face_001>
+	<HW_eye_001 mapPath="objects/characters/players/hw/textures/face/">		
+		<diffuse>
+			<tex id="24001">HW_eye_001.tif</tex>
+			<tex id="24002">HW_eye_002.tif</tex>
+			<tex id="24003">HW_eye_003.tif</tex>
+			<tex id="24004">HW_eye_004.tif</tex>
+			<tex id="24005">HW_eye_005.tif</tex>
+			<tex id="24006">HW_eye_006.tif</tex>
+			<tex id="24007">HW_eye_007.tif</tex>
+			<tex id="24008">HW_eye_008.tif</tex>
+			<tex id="24009">HW_eye_009.tif</tex>
+			<tex id="24010">HW_eye_010.tif</tex>
+			<tex id="24011">HW_eye_011.tif</tex>
+			<tex id="24012">HW_eye_012.tif</tex>
+		</diffuse>
+	</HW_eye_001>
+	<HW_eye_001 mapPath="objects/characters/players/hw/textures/face/">		
+		<gloss>
+			<tex id="25001">HW_eye_001_spec.tif</tex>
+			<tex id="25002">HW_eye_002_spec.tif</tex>
+			<tex id="25003">HW_eye_003_spec.tif</tex>
+			<tex id="25004">HW_eye_004_spec.tif</tex>
+			<tex id="25005">HW_eye_005_spec.tif</tex>
+			<tex id="25006">HW_eye_006_spec.tif</tex>
+			<tex id="25007">HW_eye_007_spec.tif</tex>
+			<tex id="25008">HW_eye_008_spec.tif</tex>
+			<tex id="25009">HW_eye_009_spec.tif</tex>
+			<tex id="25010">HW_eye_010_spec.tif</tex>
+			<tex id="25011">HW_eye_011_spec.tif</tex>
+			<tex id="25012">HW_eye_012_spec.tif</tex>
+		</gloss>
+	</HW_eye_001>
+	<HW_face_001 mapPath="objects/characters/players/hw/textures/face/">		
+		<diffuse>
+			<tex id="26001">HW_face_001.tif</tex>
+			<tex id="26002">HW_face_002.tif</tex>
+			<tex id="26003">HW_face_003.tif</tex>
+			<tex id="26004">HW_face_004.tif</tex>
+			<tex id="26005">HW_face_005.tif</tex>
+			<tex id="26006">HW_face_006.tif</tex>
+			<tex id="26007">HW_face_007.tif</tex>
+			<tex id="26008">HW_face_008.tif</tex>
+			<tex id="26009">HW_face_009.tif</tex>
+			<tex id="26010">HW_face_010.tif</tex>
+			<tex id="26011">HW_face_011.tif</tex>
+			<tex id="26012">HW_face_012.tif</tex>
+		</diffuse>
+	</HW_face_001>
+	
+	<HW_Muscle_001 mapPath="objects/characters/players/HW/textures/">		
+		<bump>
+			<tex id="28001">HW_AR0_000_ddn.tif</tex>
+			<tex id="28002">HW_AR0_001_ddn.tif</tex>
+			<tex id="28003">HW_AR0_002_ddn.tif</tex>
+		</bump>
+	</HW_Muscle_001>
+	
+	<!-- 샤링 -->
+	<SR_face_001 mapPath="objects/characters/players/sr/textures/face/">		
+		<opacity>
+			<tex id="30001">SR_ebro_001.tif</tex>
+			<tex id="30002">SR_ebro_002.tif</tex>
+			<tex id="30003">SR_ebro_003.tif</tex>
+			<tex id="30004">SR_ebro_004.tif</tex>
+			<tex id="30005">SR_ebro_005.tif</tex>
+			<tex id="30006">SR_ebro_006.tif</tex>
+			<tex id="30007">SR_ebro_007.tif</tex>
+			<tex id="30008">SR_ebro_008.tif</tex>
+			<tex id="30009">SR_ebro_009.tif</tex>
+			<tex id="30010">SR_ebro_010.tif</tex>
+			<tex id="30011">SR_ebro_011.tif</tex>
+			<tex id="30012">SR_ebro_012.tif</tex>
+		</opacity>
+	</SR_face_001>
+	<SR_face_001 mapPath="objects/characters/players/sr/textures/face/">		
+		<subsurface>
+			<tex id="31001">SR_mkup_001.tif</tex>
+			<tex id="31002">SR_mkup_002.tif</tex>
+			<tex id="31003">SR_mkup_003.tif</tex>
+			<tex id="31004">SR_mkup_004.tif</tex>
+			<tex id="31005">SR_mkup_005.tif</tex>
+			<tex id="31006">SR_mkup_006.tif</tex>
+			<tex id="31007">SR_mkup_007.tif</tex>
+			<tex id="31008">SR_mkup_008.tif</tex>
+			<tex id="31009">SR_mkup_009.tif</tex>
+			<tex id="31010">SR_mkup_010.tif</tex>
+			<tex id="31011">SR_mkup_011.tif</tex>
+			<tex id="31012">SR_mkup_012.tif</tex>			
+		</subsurface>
+	</SR_face_001>
+	<SR_face_001 mapPath="objects/characters/players/sr/textures/face/">		
+		<customsecondary>
+			<tex id="32001">SR_tatt_001.tif</tex>
+			<tex id="32002">SR_tatt_002.tif</tex>
+			<tex id="32003">SR_tatt_003.tif</tex>
+			<tex id="32004">SR_tatt_004.tif</tex>
+			<tex id="32005">SR_tatt_005.tif</tex>
+			<tex id="32006">SR_tatt_006.tif</tex>
+			<tex id="32007">SR_tatt_007.tif</tex>
+			<tex id="32008">SR_tatt_008.tif</tex>
+			<tex id="32009">SR_tatt_009.tif</tex>
+			<tex id="32010">SR_tatt_010.tif</tex>
+			<tex id="32011">SR_tatt_011.tif</tex>
+			<tex id="32012">SR_tatt_012.tif</tex>
+		</customsecondary>
+	</SR_face_001>
+	<SR_face_001 mapPath="objects/characters/players/sr/textures/face/">		
+		<decaloverlay>
+			<tex id="33001">SR_deco_001.tif</tex>
+		</decaloverlay>
+	</SR_face_001>
+	<SR_eye_001 mapPath="objects/characters/players/sr/textures/face/">		
+		<diffuse>
+			<tex id="34001">SR_eye_001.tif</tex>
+			<tex id="34002">SR_eye_002.tif</tex>
+			<tex id="34003">SR_eye_003.tif</tex>
+			<tex id="34004">SR_eye_004.tif</tex>
+			<tex id="34005">SR_eye_005.tif</tex>
+			<tex id="34006">SR_eye_006.tif</tex>
+			<tex id="34007">SR_eye_007.tif</tex>
+			<tex id="34008">SR_eye_008.tif</tex>
+			<tex id="34009">SR_eye_009.tif</tex>
+			<tex id="34010">SR_eye_010.tif</tex>
+			<tex id="34011">SR_eye_011.tif</tex>
+			<tex id="34012">SR_eye_012.tif</tex>
+			<tex id="34013">SR_eye_013.tif</tex>
+			<tex id="34014">SR_eye_014.tif</tex>
+		</diffuse>
+	</SR_eye_001>
+	<SR_eye_001 mapPath="objects/characters/players/sr/textures/face/">		
+		<gloss>
+			<tex id="35001">SR_eye_001_spec.tif</tex>
+			<tex id="35002">SR_eye_002_spec.tif</tex>
+			<tex id="35003">SR_eye_003_spec.tif</tex>
+			<tex id="35004">SR_eye_004_spec.tif</tex>
+			<tex id="35005">SR_eye_005_spec.tif</tex>
+			<tex id="35006">SR_eye_006_spec.tif</tex>
+			<tex id="35007">SR_eye_007_spec.tif</tex>
+			<tex id="35008">SR_eye_008_spec.tif</tex>
+			<tex id="35009">SR_eye_009_spec.tif</tex>
+			<tex id="35010">SR_eye_010_spec.tif</tex>
+			<tex id="35011">SR_eye_011_spec.tif</tex>
+			<tex id="35012">SR_eye_012_spec.tif</tex>
+			<tex id="35013">SR_eye_013_spec.tif</tex>
+			<tex id="35014">SR_eye_014_spec.tif</tex>
+		</gloss>
+	</SR_eye_001>
+	<SR_face_001 mapPath="objects/characters/players/sr/textures/face/">		
+		<diffuse>
+			<tex id="36001">SR_face_001.tif</tex>
+		</diffuse>
+	</SR_face_001>
+	
+</materials>

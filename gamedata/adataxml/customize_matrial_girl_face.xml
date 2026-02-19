@@ -1,0 +1,733 @@
+<MaterialLibrary Name="girl_face" SandboxVersion="0.0.0.0" >
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{DE4BFE4C-2323-4EF7-81CA-1DCFCB24D5F3}" KeepPublicParams="0" MtlFlags="16" Name="AR4_032_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{D6E50A24-F2C9-4509-B21E-F345841CAEBD}" KeepPublicParams="0" MtlFlags="528" Name="AR4_050_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_050_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{21F2DCDB-D476-4DC1-8E66-15D6223E1555}" KeepPublicParams="0" MtlFlags="528" Name="AR4_051_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_051_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{24534FFE-DF41-4015-8E84-429DC2BCEC38}" KeepPublicParams="0" MtlFlags="528" Name="AR4_052_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_052_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{BF36CC8D-1FD3-4AF9-9ED4-7A6E2F763D3A}" KeepPublicParams="0" MtlFlags="528" Name="AR4_053_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_053_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data\model\player\02\pmodels\AR4_053_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data\model\player\02\pmodels\AR4_053_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{4EA362B1-7AFB-40A9-84B8-CFD393D94B05}" KeepPublicParams="0" MtlFlags="528" Name="AR4_054_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_054_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{7D645E74-5BAC-4323-AEB0-5A9CAC4788E0}" KeepPublicParams="0" MtlFlags="528" Name="AR4_001_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_001_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_001_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{05FE474E-21C1-4708-8B90-5B416724CF8F}" KeepPublicParams="0" MtlFlags="528" Name="AR4_002_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_002_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_001_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_053_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{C871EF25-87C5-41D8-ABBA-7C3C30A7B29A}" KeepPublicParams="0" MtlFlags="528" Name="AR4_003_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_003_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_001_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_053_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{FF99A557-FEB8-4EC3-A5DB-D6BC7006690D}" KeepPublicParams="0" MtlFlags="528" Name="AR4_004_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_004_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_001_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_053_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{80544F27-2D27-4AD0-BEDB-522BA2E3237E}" KeepPublicParams="0" MtlFlags="528" Name="AR4_031_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_031_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_001_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_053_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{1A05263B-6611-4155-8017-F3EF23E8AF79}" KeepPublicParams="0" MtlFlags="528" Name="AR4_101_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_101_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_101_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_101_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_101_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{47AB3FC9-C01D-4D73-A6DC-958A2DED1079}" KeepPublicParams="0" MtlFlags="528" Name="AR4_102_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_102_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_102_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_102_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_102_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{85A63A70-94F3-4E51-88FA-898B929C8D1E}" KeepPublicParams="0" MtlFlags="528" Name="AR4_103_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_103_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_103_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_103_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_103_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{809E32D0-DD4F-4B01-82C0-44859D15CBDB}" KeepPublicParams="0" MtlFlags="528" Name="AR4_104_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_104_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_104_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_104_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{D2D651CB-87F4-49DC-8C52-9F1E985272EA}" KeepPublicParams="0" MtlFlags="528" Name="AR4_005_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_005_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{757F151A-1325-4602-8C89-F2B83D5106E8}" KeepPublicParams="0" MtlFlags="528" Name="AR4_006_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_006_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_032_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{ED9B6250-7D5E-4F9A-8475-46F451D9E427}" KeepPublicParams="0" MtlFlags="528" Name="AR4_105_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_105_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_102_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_102_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{CCA474A5-F0EF-4D93-AF7B-278195D0CF06}" KeepPublicParams="0" MtlFlags="528" Name="AR4_106_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_106_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_102_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_102_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{F68755BA-2078-4A51-B486-E0BC7A83CEDA}" KeepPublicParams="0" MtlFlags="528" Name="AR4_107_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_107_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_102_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_102_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{2FF7C341-18E2-4404-A1B2-CFE90ED34129}" KeepPublicParams="0" MtlFlags="528" Name="AR4_108_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_108_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_102_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_102_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{799525E3-2219-4A21-8977-BE2814D34BEE}" KeepPublicParams="0" MtlFlags="528" Name="AR4_109_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_109_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_102_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_102_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{CE133790-B747-4DA4-ABFF-53E24E669BE3}" KeepPublicParams="0" MtlFlags="528" Name="AR4_110_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_110_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_101_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_101_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{8EBBC34F-6693-46C5-8408-191BF9F3A433}" KeepPublicParams="0" MtlFlags="528" Name="AR4_111_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_111_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_101_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_101_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{AB46FFAB-FF8F-4193-8142-754C814C40AB}" KeepPublicParams="0" MtlFlags="528" Name="AR4_112_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_112_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_101_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_101_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{1C97EBCC-19EF-454E-8779-A5B9720EAC16}" KeepPublicParams="0" MtlFlags="528" Name="AR4_113_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_113_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_104_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_104_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_104_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{1738D0EA-BF96-4931-BE63-FF746F1A7954}" KeepPublicParams="0" MtlFlags="528" Name="AR4_007_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_007_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_005_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{A0F34A73-F6B0-42EE-9246-6E1F79C076CE}" KeepPublicParams="0" MtlFlags="528" Name="AR4_008_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_008_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_032_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_002_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{1696B118-2A07-4298-8451-97DC74085C81}" KeepPublicParams="0" MtlFlags="528" Name="AR4_201_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{4ADFE7A7-B769-467A-B3A0-37CB8FCF08D7}" KeepPublicParams="0" MtlFlags="528" Name="AR4_055_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_055_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_055_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_055_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_000_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{D3E5A995-CE23-4D8B-B534-F4E00EF813C3}" KeepPublicParams="0" MtlFlags="528" Name="AR4_056_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_056_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_056_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_056_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_000_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{4297F363-EF7B-40DE-9B3F-B09B138EFFE0}" KeepPublicParams="0" MtlFlags="528" Name="AR4_057_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_057_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_057_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_057_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_000_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{FAD1B0D5-6386-42AD-9B8D-96164B53094D}" KeepPublicParams="0" MtlFlags="528" Name="AR4_058_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_058_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_058_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_058_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_000_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{FC2A1E34-FB9F-4BF0-BDF4-7F60AFB626F6}" KeepPublicParams="0" MtlFlags="528" Name="AR4_059_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_059_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_059_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_0059_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_000_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{0F3EB41B-5605-430D-908D-C3D463758A5F}" KeepPublicParams="0" MtlFlags="528" Name="AR4_060_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data\model\player\02\pmodels\AR4_060_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_060_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_0060_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_000_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{F2273133-0BB3-4704-B967-67FE1D932A97}" KeepPublicParams="0" MtlFlags="528" Name="AR4_202_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="Data\Model\Player\02\Pmodels\AR4_202_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{19B63FC5-2AB3-4540-A279-927ECC858D02}" KeepPublicParams="0" MtlFlags="528" Name="AR4_203_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_203_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{7ED8A13D-7CAE-43D6-A119-E773E5361C6E}" KeepPublicParams="0" MtlFlags="528" Name="AR4_204_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_204_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{EBB97C49-5191-47D1-904B-6ED1A3AD7AAB}" KeepPublicParams="0" MtlFlags="528" Name="AR4_205_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_205_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{B3BFC710-FAAC-4D33-87C3-C91E17A2D648}" KeepPublicParams="0" MtlFlags="528" Name="AR4_206_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_206_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{6098EA04-CD55-4DD7-B19F-F6AA652D50EF}" KeepPublicParams="0" MtlFlags="528" Name="AR4_207_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_207_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{B5627BD0-F210-46F0-9D48-163053AC2336}" KeepPublicParams="0" MtlFlags="528" Name="AR4_208_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_208_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_201_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/ar4_201_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_201_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+ <Material AlphaTest="0.40000001" Ambient="0.80000001,0.80000001,0.80000001" Diffuse="0.80000001,0.80000001,0.80000001" Emissive="0,0,0" GenMask="0" Id="{83A4EDAE-7D20-4B3D-AA68-29AC2AEA42A8}" KeepPublicParams="0" MtlFlags="528" Name="AR4_009_8" Opacity="1" Shader="nedheavyskincl" Shininess="50" Specular="1,1,1" >
+  <Textures>
+   <Texture File="data/model/player/02/pmodels/ar4_009_8.dds" Map="Diffuse" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="0" File="data/model/player/02/pmodels/ar4_009_8_gloss.dds" Map="Specular" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture Amount="50" File="data/model/player/02/pmodels/AR4_009_8_cnm.dds" Map="Bumpmap" TexType="3" >
+    <TexMod>    </TexMod>
+   </Texture>
+   <Texture File="data/model/player/02/pmodels/ar4_032_8_item.dds" Map="Decal" >
+    <TexMod>    </TexMod>
+   </Texture>
+  </Textures>
+  <PublicParams eyecolor="1,1,1" haircolor1="1,1,1" haircolor2="1,1,1" lightkconst="1.1" lipcolor="1,1,1" rimlightedginess="0.8" rimlightpow="0.5" rimlightsheen="0.3" saturation="1" skincolor="1,1,1" specularlevel="2" wrap="0.7" />
+ </Material>
+</MaterialLibrary>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<!-- edited with XMLSpy v2006 sp2 U (http://www.altova.com) (EMBRACE) 
+  //str_local_key는 채팅입력창에 입력할 명령어와 매치되는 로컬스트링의 키값이다.
+-->
+<ChatExecuteKeyList>
+  <Key execute_key ="party_invite" str_local_key="chat_exe_party_invite" desc="파티초대"/>
+  <Key execute_key ="party_delegation" str_local_key="chat_exe_party_delegation" desc="파티장위임"/>
+  <Key execute_key ="party_kick" str_local_key="chat_exe_party_kick" desc="파티원추방"/>
+  <Key execute_key ="party_leave" str_local_key="chat_exe_party_leave" desc="파티탈퇴"/>
+  <Key execute_key ="trade_invite" str_local_key="chat_exe_trade_invite" desc="거래"/>
+  <Key execute_key ="duel_invite" str_local_key="chat_exe_duel_invite" desc="결투"/>
+  <Key execute_key ="duelranking_invite" str_local_key="chat_exe_duelranking_invite" desc="랭킹결투"/>
+  <Key execute_key ="party_duel_invite" str_local_key="chat_exe_party_duel_invite" desc="파티결투"/>
+  <Key execute_key ="friend_invite" str_local_key="chat_exe_friend_invite" desc="친구초대"/>
+  <Key execute_key ="guild_invite" str_local_key="chat_exe_guild_invite" desc="길드초대"/>
+  <Key execute_key ="guild_leave" str_local_key="chat_exe_guild_leave" desc="길드탈퇴"/>
+  <Key execute_key ="guild_kick" str_local_key="chat_exe_guild_kick" desc="길드원추방"/>
+  <Key execute_key ="battalion_invite" str_local_key="chat_exe_battalion_invite" desc="공격대초대"/>
+  <Key execute_key ="battalion_leave" str_local_key="chat_exe_battalion_leave" desc="공격대탈퇴"/>
+  <Key execute_key ="party_apply" str_local_key="chat_exe_party_apply" desc="파티지원"/>
+  <Key execute_key ="battalion_apply" str_local_key="chat_exe_battalion_apply" desc="공격대지원"/>
+  <Key execute_key ="agreement_summon" str_local_key="chat_exe_agreement_summon" desc="소환"/>
+  <Key execute_key ="boarding_apply" str_local_key="chat_exe_boarding_apply" desc="탑승요청(다른사람이 다인탑승소유자에게)"/>
+  <Key execute_key ="boarding_invite" str_local_key="chat_exe_boarding_invite" desc="탑승요청(다인탑승소유자가 다른사람에게)"/>
+  <Key execute_key ="unite_invite" str_local_key="chat_exe_unite_invite" desc="길드연합초대"/>
+</ChatExecuteKeyList>
+	

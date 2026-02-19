@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2006 sp2 U (http://www.altova.com) by Administrator (EMBRACE) -->
+<EventMotionTable>
+	<Class>
+		<!-- nClass : wr, pr, wz, nt, tf -->
+		<!-- random_seed : 0 ~ 10 -->
+		<warrior>
+			<motion animation="evnt_idle_wr_01" random_seed="8"/>
+			<motion animation="evnt_idle_wr_02" random_seed="8"/>
+			<motion animation="evnt_idle_wr_03" random_seed="8"/>
+			<motion animation="evnt_idle_wr_04" random_seed="3"/>
+			<motion animation="evnt_idle_wr_05" random_seed="3"/>
+			<motion animation="evnt_idle_wr_06" random_seed="3"/>
+			<motion animation="evnt_idle_wr_07" random_seed="3"/>
+			<motion animation="evnt_idle_wr_08" random_seed="2"/>
+			<motion animation="evnt_idle_wr_09" random_seed="0"/>
+			<motion animation="evnt_idle_wr_10" random_seed="0"/>
+			<motion animation="evnt_idle_wr_11" random_seed="0"/>
+			<motion animation="evnt_idle_wr_12" random_seed="0"/>
+			<motion animation="evnt_idle_wr_13" random_seed="0"/>
+			<motion animation="evnt_idle_wr_14" random_seed="0"/>
+			<motion animation="evnt_idle_wr_15" random_seed="0"/>
+		</warrior>
+		<priest>
+			<motion animation="evnt_idle_pr_01" random_seed="8"/>
+			<motion animation="evnt_idle_pr_02" random_seed="8"/>
+			<motion animation="evnt_idle_pr_03" random_seed="8"/>
+			<motion animation="evnt_idle_pr_04" random_seed="3"/>
+			<motion animation="evnt_idle_pr_05" random_seed="3"/>
+			<motion animation="evnt_idle_pr_06" random_seed="3"/>
+			<motion animation="evnt_idle_pr_07" random_seed="3"/>
+			<motion animation="evnt_idle_pr_08" random_seed="2"/>
+			<motion animation="evnt_idle_pr_09" random_seed="0"/>
+			<motion animation="evnt_idle_pr_10" random_seed="0"/>
+			<motion animation="evnt_idle_pr_11" random_seed="0"/>
+			<motion animation="evnt_idle_pr_12" random_seed="0"/>
+			<motion animation="evnt_idle_pr_13" random_seed="0"/>
+			<motion animation="evnt_idle_pr_14" random_seed="0"/>
+			<motion animation="evnt_idle_pr_15" random_seed="0"/>
+		</priest>
+		<wizard>
+			<motion animation="evnt_idle_wz_01" random_seed="8"/>
+			<motion animation="evnt_idle_wz_02" random_seed="8"/>
+			<motion animation="evnt_idle_wz_03" random_seed="8"/>
+			<motion animation="evnt_idle_wz_04" random_seed="3"/>
+			<motion animation="evnt_idle_wz_05" random_seed="3"/>
+			<motion animation="evnt_idle_wz_06" random_seed="3"/>
+			<motion animation="evnt_idle_wz_07" random_seed="3"/>
+			<motion animation="evnt_idle_wz_08" random_seed="2"/>
+			<motion animation="evnt_idle_wz_09" random_seed="0"/>
+			<motion animation="evnt_idle_wz_10" random_seed="0"/>
+			<motion animation="evnt_idle_wz_11" random_seed="0"/>
+			<motion animation="evnt_idle_wz_12" random_seed="0"/>
+			<motion animation="evnt_idle_wz_13" random_seed="0"/>
+			<motion animation="evnt_idle_wz_14" random_seed="0"/>
+			<motion animation="evnt_idle_wz_15" random_seed="0"/>
+		</wizard>
+		<nature>
+			<motion animation="evnt_idle_nt_01" random_seed="8"/>
+			<motion animation="evnt_idle_nt_02" random_seed="8"/>
+			<motion animation="evnt_idle_nt_03" random_seed="8"/>
+			<motion animation="evnt_idle_nt_04" random_seed="3"/>
+			<motion animation="evnt_idle_nt_05" random_seed="3"/>
+			<motion animation="evnt_idle_nt_06" random_seed="3"/>
+			<motion animation="evnt_idle_nt_07" random_seed="3"/>
+			<motion animation="evnt_idle_nt_08" random_seed="2"/>
+			<motion animation="evnt_idle_nt_09" random_seed="0"/>
+			<motion animation="evnt_idle_nt_10" random_seed="0"/>
+			<motion animation="evnt_idle_nt_11" random_seed="0"/>
+			<motion animation="evnt_idle_nt_12" random_seed="0"/>
+			<motion animation="evnt_idle_nt_13" random_seed="0"/>
+			<motion animation="evnt_idle_nt_14" random_seed="0"/>
+			<motion animation="evnt_idle_nt_15" random_seed="0"/>
+		</nature>
+		<thief>
+			<motion animation="evnt_idle_tf_01" random_seed="8"/>
+			<motion animation="evnt_idle_tf_02" random_seed="8"/>
+			<motion animation="evnt_idle_tf_03" random_seed="8"/>
+			<motion animation="evnt_idle_tf_04" random_seed="3"/>
+			<motion animation="evnt_idle_tf_05" random_seed="3"/>
+			<motion animation="evnt_idle_tf_06" random_seed="3"/>
+			<motion animation="evnt_idle_tf_07" random_seed="3"/>
+			<motion animation="evnt_idle_tf_08" random_seed="2"/>
+			<motion animation="evnt_idle_tf_09" random_seed="0"/>
+			<motion animation="evnt_idle_tf_10" random_seed="0"/>
+			<motion animation="evnt_idle_tf_11" random_seed="0"/>
+			<motion animation="evnt_idle_tf_12" random_seed="0"/>
+			<motion animation="evnt_idle_tf_13" random_seed="0"/>
+			<motion animation="evnt_idle_tf_14" random_seed="0"/>
+			<motion animation="evnt_idle_tf_15" random_seed="0"/>
+		</thief>
+    <guardian>
+      <motion animation="evnt_idle_gd_01" random_seed="8"/>
+      <motion animation="evnt_idle_gd_02" random_seed="8"/>
+      <motion animation="evnt_idle_gd_03" random_seed="8"/>
+      <motion animation="evnt_idle_gd_04" random_seed="3"/>
+      <motion animation="evnt_idle_gd_05" random_seed="3"/>
+      <motion animation="evnt_idle_gd_06" random_seed="3"/>
+      <motion animation="evnt_idle_gd_07" random_seed="3"/>
+      <motion animation="evnt_idle_gd_08" random_seed="2"/>
+      <motion animation="evnt_idle_gd_09" random_seed="0"/>
+      <motion animation="evnt_idle_gd_10" random_seed="0"/>
+      <motion animation="evnt_idle_gd_11" random_seed="0"/>
+      <motion animation="evnt_idle_gd_12" random_seed="0"/>
+      <motion animation="evnt_idle_gd_13" random_seed="0"/>
+      <motion animation="evnt_idle_gd_14" random_seed="0"/>
+      <motion animation="evnt_idle_gd_15" random_seed="0"/>
+    </guardian>    
+	</Class>
+	<AttributeMotion>
+		<!-- hp, mp, fire, ice, light, dark -->
+		<fire>
+			<grade grade="0">
+				<motion animation=""/>
+				<motion animation=""/>
+			</grade>
+			<grade grade="1">
+				<motion animation=""/>
+				<motion animation="evnt_attb_fi_fireoff"/>
+			</grade>
+			<grade grade="2">
+				<motion animation=""/>
+				<motion animation="evnt_attb_fi_fireoff"/>
+			</grade>
+			<grade grade="3">
+				<motion animation=""/>
+				<motion animation="evnt_attb_fi_fireoff"/>
+			</grade>
+		</fire>
+		<ice>
+			<grade grade="0">
+				<motion animation=""/>
+				<motion animation=""/>
+			</grade>
+			<grade grade="1">
+				<motion animation=""/>
+				<motion animation=""/>
+			</grade>
+			<grade grade="2">
+				<motion animation=""/>
+				<motion animation=""/>
+			</grade>
+			<grade grade="3">
+				<motion animation=""/>
+				<motion animation=""/>
+			</grade>
+		</ice>
+	</AttributeMotion>
+</EventMotionTable>

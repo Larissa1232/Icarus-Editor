@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="EUC-KR" ?>
+
+<EffectInfo>
+	<CaptureProgress>
+		<Gauge min_percent="0" max_percent="34">
+		<Effect effect_file="Common.PetCapture_01"/>
+		</Gauge>
+		<Gauge min_percent="35" max_percent="69">
+		<Effect effect_file="Common.PetCapture_02"/>
+		</Gauge>
+		<Gauge min_percent="70" max_percent="100">
+		<Effect effect_file="Common.PetCapture_03"/>
+		</Gauge>
+	</CaptureProgress>
+	<Captureprepare>
+		<Effect effect_file="Common.PetCapture_00"/>
+	</Captureprepare>
+	<CaptureSuccess>
+		<Effect effect_file="Common.PetCapture_04"/>
+	</CaptureSuccess>
+	<CaptureFail>
+		<Effect effect_file="Common.PetCapture_05"/>
+	</CaptureFail>
+</EffectInfo>

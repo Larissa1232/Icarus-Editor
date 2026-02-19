@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<QuestData>
+    <Info quest_type="daily" contents_level="0" filed_at_zonechange="0" quest_name="[인던][영웅]어둠의 글자" tid="ed_9_1_0010" category_map="map_d13" begin_cutscene="" accomplish_cutscene="" finish_cutscene="" begin_scenario_id="" finish_scenario_id="" ignore_start_npc_dist="0" ignore_finish_npc_dist="0" start_npc_ani="" finish_npc_ani="" start_sound="f05_laious_quest_03" finish_sound="" />
+    <show_actor_item add_show_actor_item="" del_show_actor_item_request="" add_show_actor_item_accomplish="" del_show_actor_item_accomplish="" add_show_actor_item_finish="" del_show_actor_item_finish="" />
+    <Occur>
+        <OccurType occur_type="npc" occur_id="n_f05_0_0001_0052" occur_item_return="1" />
+        <AddOccurTerms condition="Invalid" recid="*" level="0" />
+        <OccurTerms check_level_or_prequest="0">
+            <Level level="49" max_level="1000" difficulty_level="50" check_difficulty_level="true" />
+            <PreQuest check_all_needquest="0">
+                <Quest tid="ed_1_1_0084" />
+            </PreQuest>
+            <Class warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+            <Gender male="1" female="1" />
+        </OccurTerms>
+    </Occur>
+    <Finish actor_id="n_f05_0_0001_0052" finish_str_type="-1" />
+    <Option repeat="infinite" repeat_count="-1" no_give_up="0" party_joint="1" party_link="1" party_count="0" limit_time="0" auto_request_for_link="0" indun_only="0" quest_fail="0" quest_nRubyCnt="5" ps_quest_nRubyCnt="3" />
+    <MissionList>
+        <GatherItemMissionList other_party_share="0">
+            <Info item_id="qu_0_0_0410" show_count="true" max_count="25" return_giveup="true" return="true" mission_str_type="217">
+                <ActorList>
+                    <Actor actor_id="e_d13_kingbat_02" />
+                    <Actor actor_id="e_d13_gagotamp_02" />
+                    <Actor actor_id="e_d13_gagorock_02" />
+                    <Actor actor_id="e_d13_fanasnipe_03" />
+                    <Actor actor_id="e_d13_fanadevo_02" />
+                    <Actor actor_id="e_d13_cabepatro_03" />
+                    <Actor actor_id="e_d13_cabeassa_02" />
+                    <Actor actor_id="e_d13_rebsold_02" />
+                    <Actor actor_id="e_d13_rebwiz_02" />
+                    <Actor actor_id="e_d13_rebbow_02" />
+                    <Actor actor_id="e_d13_rebsword_02" />
+                </ActorList>
+            </Info>
+        </GatherItemMissionList>
+    </MissionList>
+    <StartItem />
+    <Reward exp="1992671" money="23004" foothold_point="0" trust_point="0">
+        <BasicList>
+            <ItemList>
+                <Info item_id="qu_0_3_0059" max_count="10" give_skillbook="1" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+                <Info item_id="sf1_0_000_0001" max_count="3" give_skillbook="1" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+                <Info item_id="fm_000_0001" max_count="1" give_skillbook="1" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+            </ItemList>
+        </BasicList>
+    </Reward>
+    <DropItemList rate="100.000000">
+        <Info actor_id="e_d13_kingbat_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_gagotamp_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_gagorock_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_fanasnipe_03">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_fanadevo_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_cabepatro_03">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_cabeassa_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_rebsold_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_rebwiz_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_rebbow_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_d13_rebsword_02">
+            <ItemInfo item_id="qu_0_0_0410" rate="100.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+    </DropItemList>
+</QuestData>

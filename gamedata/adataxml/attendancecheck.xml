@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<AttendanceCheck>
+	<Attendance count="1" rewardItem="RC_7_1_25002" />
+	<Attendance count="2" rewardItem="RC_7_1_25003" />
+	<Attendance count="3" rewardItem="" />
+	<Attendance count="4" rewardItem="" />
+	<Attendance count="5" rewardItem="RC_7_1_25001" />
+	<Attendance count="6" rewardItem="RC_7_1_25002" />
+	<Attendance count="7" rewardItem="RC_7_1_25003" />
+	<Attendance count="8" rewardItem="" />
+	<Attendance count="9" rewardItem="RC_7_1_25003" />
+	<Attendance count="10" rewardItem="RC_7_1_25001" />
+	<Attendance count="11" rewardItem="RC_7_1_25002" />
+	<Attendance count="12" rewardItem="RC_7_1_25003" />
+	<Attendance count="13" rewardItem="" />
+	<Attendance count="14" rewardItem="RC_7_1_25003" />
+	<Attendance count="15" rewardItem="RC_7_1_25001" />
+	<Attendance count="16" rewardItem="RC_7_1_25002" />
+	<Attendance count="17" rewardItem="RC_7_1_25003" />
+	<Attendance count="18" rewardItem="" />
+	<Attendance count="19" rewardItem="RC_7_1_25003" />
+	<Attendance count="20" rewardItem="RC_7_1_25001" />
+	<Attendance count="21" rewardItem="RC_7_1_25002" />
+	<Attendance count="22" rewardItem="RC_7_1_25003" />
+	<Attendance count="23" rewardItem="" />
+	<Attendance count="24" rewardItem="RC_7_1_25003" />
+	<Attendance count="25" rewardItem="RC_7_1_25001" />
+	<Attendance count="26" rewardItem="RC_7_1_25002" />
+	<Attendance count="27" rewardItem="RC_7_1_25003" />
+	<Attendance count="28" rewardItem="" />
+	<Attendance count="29" rewardItem="RC_7_1_25003" />
+	<Attendance count="30" rewardItem="RC_7_1_25001" />
+</AttendanceCheck>

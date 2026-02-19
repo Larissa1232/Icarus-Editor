@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<QuestData>
+    <Info quest_type="simple" contents_level="0" filed_at_zonechange="0" quest_name="[요리]조리의 스승" tid="ed_9_0_0027" category_map="map_f05" begin_cutscene="" accomplish_cutscene="" finish_cutscene="" begin_scenario_id="" finish_scenario_id="" ignore_start_npc_dist="0" ignore_finish_npc_dist="0" start_npc_ani="" finish_npc_ani="" start_sound="huf_seed_com_04" finish_sound="" />
+    <show_actor_item add_show_actor_item="" del_show_actor_item_request="" add_show_actor_item_accomplish="" del_show_actor_item_accomplish="" add_show_actor_item_finish="" del_show_actor_item_finish="" />
+    <Occur>
+        <OccurType occur_type="npc" occur_id="n_f05_0_0001_0084" occur_item_return="1" />
+        <AddOccurTerms condition="Invalid" recid="*" level="0" />
+        <OccurTerms check_level_or_prequest="0">
+            <Level level="43" max_level="1000" difficulty_level="44" check_difficulty_level="false" />
+            <PreQuest check_all_needquest="0">
+                <Quest tid="ed_1_1_0173" />
+            </PreQuest>
+            <Class warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+            <Gender male="1" female="1" />
+        </OccurTerms>
+    </Occur>
+    <Finish actor_id="n_f05_0_0001_0084" finish_str_type="-1" />
+    <Option repeat="finite" repeat_count="20" no_give_up="0" pccafe_only="0" party_joint="1" party_link="1" party_count="0" limit_time="0" auto_request_for_link="0" indun_only="0" quest_fail="0" quest_nRubyCnt="0" ps_quest_nRubyCnt="0" />
+    <MissionList>
+        <GatherItemMissionList other_party_share="0">
+            <Info item_id="qu_0_0_0362" show_count="true" max_count="8" return_giveup="true" return="true" mission_str_type="2" share_mission_monster="0" share_mission_min_damage_rate="0" enchant_count="0">
+                <ActorList>
+                    <Actor actor_id="e_f05_ostrichdc_001" />
+                </ActorList>
+            </Info>
+        </GatherItemMissionList>
+        <InteractionMissionList>
+            <InteractionMissionInfo show_actor_id="in_f05_1_0012" show_count="true" max_count="1" mission_str_type="253" prev_index="0">
+                <Info actor_id="in_f05_1_0012" />
+                <Info actor_id="in_f05_0_0020" />
+            </InteractionMissionInfo>
+        </InteractionMissionList>
+    </MissionList>
+    <StartItem>
+        <Info item_id="qu_0_0_0399" max_count="1" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+    </StartItem>
+    <Reward exp="299288" money="2475" foothold_point="0" trust_point="0" deilusionquestid="none">
+        <BasicList>
+            <ItemList>
+                <Info item_id="ma_5_0005" max_count="8" give_skillbook="1" enchant_count="0" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+            </ItemList>
+        </BasicList>
+    </Reward>
+    <DropItemList rate="100.000000">
+        <Info actor_id="e_f05_ostrichdc_001">
+            <ItemInfo item_id="qu_0_0_0362" rate="70.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+    </DropItemList>
+</QuestData>

@@ -1,0 +1,985 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<moving_combat_table>
+	<default_list>
+<!-- ====================================== 케릭터 일반공격 리스트 ================================= -->
+		<item name="NormalAttack_S1_02" totaltime="0.65" totaldistance="0.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="한손검평타03"  group="캐릭터 일반공격" />
+		<item name="NormalAttack_S2_02" totaltime="0.65" totaldistance="0.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="양손검평타03"  group="캐릭터 일반공격" />
+		<item name="NormalAttack_D1_02" totaltime="0.65" totaldistance="0.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="쌍수 한손평타03"  group="캐릭터 일반공격" />	
+		<item name="NormalAttack_BH_02" totaltime="0.65" totaldistance="0.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="쌍수 평타03"  group="캐릭터 일반공격" />	
+		
+<!-- ====================================== 케릭터 스킬 리스트 ================================= -->
+		<item name="Tf_shadowextinc" totaltime="0.0" totaldistance="0.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="그림자 소멸"  group="케릭터스킬" />
+		<item name="wz_warp" totaltime="0.0" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="빛의이동"  group="케릭터스킬" />
+		<item name="S_DoubleSlash_S1_01" totaltime="0.3" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="2단베기 한손검01"  group="케릭터스킬" />
+		<item name="S_DoubleSlash_S1_02" totaltime="0.26" totaldistance="2.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="2단베기 한손검02" group="케릭터스킬" />
+		<item name="S_Smash_S1_01" totaltime="1.03" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="내려찍기 한손검"  group="케릭터스킬"/>
+		<item name="S_ShieldPush_S1_01" totaltime="0.63" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="방패밀기 한손검"  group="케릭터스킬"/>
+		<item name="S_PiercingHeart_S1_01" totaltime="0.56" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="깊게찌르기 한손검"  group="케릭터스킬"/>
+
+		<item name="S_DoubleSlash_S2_01" totaltime="0.4" totaldistance="0.5" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="2단베기 양손검01"  group="케릭터스킬" />
+		<item name="S_DoubleSlash_S2_02" totaltime="0.46" totaldistance="1.6" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="2단베기 양손검02" group="케릭터스킬" />
+		
+		<item name="S_ComboSlash_S2_01" totaltime="0.5" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="3단베기 양손검01"  group="케릭터스킬"/>
+		<item name="S_ComboSlash_S2_02" totaltime="0.3" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="3단베기 양손검02"  group="케릭터스킬"/>
+		<item name="S_ComboSlash_S2_03" totaltime="1.3" totaldistance="2.3" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="3단베기 양손검03"  group="케릭터스킬"/>
+		<item name="S_ComboSlashFull_S2_03" totaltime="0.33" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="3단베기 양손검03 풀챠지"  group="케릭터스킬"/>
+
+		<item name="S_JumpSlash_S2_01" totaltime="0.53" totaldistance="10" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="점프찍기 양손검01"  group="케릭터스킬"/>
+		<item name="S_InstantSlash_S2_01" totaltime="0.8" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="순간베기 양손검"  group="케릭터스킬"/>
+		<item name="S_Smash_S2_01" totaltime="1.36" totaldistance="1" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="내려찍기 양손검"  group="케릭터스킬"/>
+
+		<item name="S_PowerSlashFull_S2_01" totaltime="1.0" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="세게치기 양손검01 풀챠지"  group="케릭터스킬"/>
+
+		<item name="S_DownSlashFull_S2_01" totaltime="0.53" totaldistance="1.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="내려치기 양손검01 풀챠지"  group="케릭터스킬"/>
+
+		<item name="S_ShoulderAtk_S1S2_01" totaltime="1.06" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="어깨치기 한손검 양손검"  group="케릭터스킬"/>
+
+                <item name="s_shockpower_s2_00" totaltime="0.7" totaldistance="10" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="충격파 양손검"  group="케릭터스킬"/>
+
+                <item name="s_gustsword_s2_00" totaltime="0.7" totaldistance="10" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="질풍의 검"  group="케릭터스킬"/>
+
+                <item name="s_gustsword_s2_01" totaltime="0.7" totaldistance="10" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="질풍의 검"  group="케릭터스킬"/>
+
+		<item name="Tf_Dash_D1_01" totaltime="0.5" totaldistance="5.0" totalheight="10.0f" direction="0" directiontype="2" useairjump="false"  desc="간격좁히기 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_Dash_D1_01_air" totaltime="0.55" totaldistance="5.0" totalheight="10.0f" direction="0" directiontype="2" useairjump="false" desc="간격좁히기공중 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_SideStep_D1_R" totaltime="0.5" totaldistance="5.0" totalheight="0.0f" direction="270" directiontype="2" useairjump="false" desc="우측횡이동 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_SideStep_D1_R_air" totaltime="0.5" totaldistance="5.0" totalheight="0.0f" direction="270" directiontype="2" useairjump="false" desc="우측횡이동공중 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_SideStep_D1_L" totaltime="0.5" totaldistance="5.0" totalheight="0.0f" direction="90" directiontype="2" useairjump="false" desc="좌측횡이동 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_SideStep_D1_L_air" totaltime="0.5" totaldistance="5.0" totalheight="0.0f" direction="90" directiontype="2" useairjump="false" desc="좌측횡이동공중 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_BackDash_D1_01" totaltime="0.4" totaldistance="7.0" totalheight="0.0f" direction="180" directiontype="2" useairjump="false" desc="간격벌리기1 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_BackDash_D1_01_air" totaltime="0.5" totaldistance="7.0" totalheight="0.0f" direction="180" directiontype="2" useairjump="false" desc="간격벌리기1공중 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_BackDash_D1_02" totaltime="0.4" totaldistance="10.0" totalheight="0.0f" direction="180" directiontype="2" useairjump="false" desc="간격벌리기2 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_BackDash_D1_02_air" totaltime="0.6" totaldistance="10.0" totalheight="0.0f" direction="180" directiontype="2" useairjump="false" desc="간격벌리기2공중 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_SprigCut_D1_0" totaltime="0.2" totaldistance="0.0" totalheight="0.0f" direction="0" directiontype="1" useairjump="false" desc="가지베기"  group="케릭터스킬"/>
+		<item name="Tf_SprigCut_D1_01" totaltime="0.5" totaldistance="0.0" totalheight="2.3f" freezinginairjmptime="0.3" direction="0" directiontype="1" useairjump="true" desc="가지 베기"  group="케릭터스킬"/>
+		<item name="Tf_SprigBreak_D1" totaltime="0.53" totaldistance="0.0" totalheight="1.5f" freezinginairjmptime="0.5" direction="0" directiontype="1" useairjump="true" desc="가지 꺾기"  group="케릭터스킬"/>
+		<item name="Tf_SprigTread_D1" totaltime="0.5" totaldistance="0.0" totalheight="2.3f" freezinginairjmptime="0.3" direction="0" directiontype="1" useairjump="false" desc="가지 밟기"  group="케릭터스킬"/>
+		<item name="Tf_LeafSmash_D1" totaltime="0.7" totaldistance="0.0" totalheight="3.0f" freezinginairjmptime="0.5" direction="0" directiontype="1" useairjump="false" desc="낙엽 떨구기"  group="케릭터스킬"/>
+
+		<item name="Tf_Pour_D1_01" totaltime="1.16" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="쇄도 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_Pour_D1_01_air" totaltime="1.13" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="쇄도공중 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_Crescentcut_D1_01" totaltime="0.4" totaldistance="6.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="달빛가르기 쌍수01"  group="케릭터스킬"/>
+		<item name="Tf_Crescentcut_D1_02" totaltime="0.4" totaldistance="6.0" totalheight="0.0f" direction="30" directiontype="0" useairjump="false" desc="달빛가르기 쌍수02"  group="케릭터스킬"/>
+		<item name="Tf_Doublejump_D1" totaltime="1.0" totaldistance="5.0" totalheight="3.0" direction="0" directiontype="3" useairjump="true" desc="2단점프_쌍수"  group="케릭터스킬"/>
+		<item name="Tf_Throwdagger_D1" totaltime="0.8" totaldistance="1" totalheight="0.7f" direction="180" directiontype="0" useairjump="true" desc="단도던지기_쌍수"  group="케릭터스킬"/>
+		<item name="Tf_BackJump_D1" totaltime="0.67" totaldistance="5.0" totalheight="1.5" direction="180" directiontype="4" useairjump="true" desc="뒤로빠지기_쌍수"  group="케릭터스킬"/>
+		<item name="Tf_MemoryOff_D1" totaltime="1.23" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="돌려차기 쌍수"  group="케릭터스킬"/>
+		<item name="Tf_daggersong_D1_01" totaltime="0.66" totaldistance="3.0" totalheight="1.5" direction="180" directiontype="4" useairjump="true" desc="뒤로공중표창_쌍수"  group="케릭터스킬"/>
+		<item name="Tf_daggersong_D1_02" totaltime="0.66" totaldistance="3.0" totalheight="0.0" direction="180" directiontype="4" useairjump="true" desc="뒤로지상표창_쌍수"  group="케릭터스킬"/>
+
+		<item name="Tf_SprigCut_D1" totaltime="0.4" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="지상가지베기_쌍수"  group="케릭터스킬"/>
+
+		<item name="Tf_change8" totaltime="1.16" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="변신 쇄도 쌍수"  group="케릭터스킬"/>
+
+		<item name="Tf_change10" totaltime="0.4" totaldistance="6.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="변신 달빛가르기1"  group="케릭터스킬"/>
+
+		<item name="Tf_change11" totaltime="0.4" totaldistance="6.0" totalheight="0.0f" direction="30" directiontype="0" useairjump="false" desc="변신 달빛가르기2"  group="케릭터스킬"/>
+
+		<item name="Tf_change12" totaltime="0.4" totaldistance="6.0" totalheight="0.0f" direction="30" directiontype="0" useairjump="false" desc="변신 달빛가르기3"  group="케릭터스킬"/>
+
+		<item name="Pr_BackJump_H1" totaltime="0.7" totaldistance="2.0" totalheight="1.0" direction="180" directiontype="4" useairjump="true" desc="뒤로빠지기_한손지팡이"  group="케릭터스킬"/>
+
+		<item name="ac_advance_b1_00" totaltime="0.35" totaldistance="7" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="아처전진이동"  group="케릭터스킬"/>
+
+		<item name="ac_avatarmove_b1_00" totaltime="0.0" totaldistance="20" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="분신이동"  group="케릭터스킬"/>
+
+		<item name="ac_blackademele" totaltime="1.8" totaldistance="9.0" totalheight="1.0" direction="180" directiontype="0" useairjump="true" desc="아처봉쇄근접"  group="케릭터스킬"/>
+
+
+		<item name="ac_convergemele_01" totaltime="0.4" totaldistance="6.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="아처집중공격_근접01"  group="케릭터스킬"/>
+
+		<item name="ac_convergemele_02" totaltime="0.53" totaldistance="4.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="아처집중공격_근접02"  group="케릭터스킬"/>
+		
+		<item name="ac_convergemele_03" totaltime="0.46" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="아처집중공격_근접03"  group="케릭터스킬"/>
+                
+                <item name="ac_flykick_d1_00" totaltime="1.6" totaldistance="18.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="날라차기"  group="케릭터스킬"/>
+
+
+		<item name="ac_blockade_b1_00" totaltime="0.97" totaldistance="1.26" totalheight="0.0" direction="0" directiontype="0" useairjump="false" desc="봉쇄1타"  group="케릭터스킬"/>
+
+		<item name="ac_blockade_b1_01" totaltime="0.7" totaldistance="10.0" totalheight="0.0" direction="180" directiontype="0" useairjump="false" desc="봉쇄2타"  group="케릭터스킬"/>
+
+                <item name="ac_secondkick_b1_00" totaltime="1.42" totaldistance="2.3" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="2단 차기1타"  group="케릭터스킬"/>
+
+		<item name="ac_flycriatk" totaltime="1.52" totaldistance="5" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="하단차기_1타"  group="케릭터스킬"/>
+
+                <item name="ac_delugeatk_b1_00" totaltime="1.25" totaldistance="3.2" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="광폭타(근접)1타"  group="케릭터스킬"/>
+
+		<item name="ac_delugeatk_b1_01" totaltime="1.385" totaldistance="2.25" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="광폭타(근접)2타"  group="케릭터스킬"/>
+
+                <item name="ac_criticalatk_b1_00" totaltime="1.21" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="치명 공격"  group="케릭터스킬"/>
+
+                <item name="ac_directatk_b1_01" totaltime="1.175" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="직격타 발동"  group="케릭터스킬"/>
+
+		<item name="WR_whirlwind_S2_01" totaltime="1.06" totaldistance="3.7" totalheight="1.0" direction="0" directiontype="0" useairjump="true" desc="버서커바람의칼날2바퀴"  group="케릭터스킬"/>
+
+                <item name="Tf_Spincut_D1" totaltime="1.3" totaldistance="8.5" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="축회전베기"  group="케릭터스킬"/>
+
+                <item name="tf_speedknife" totaltime="1" totaldistance="5.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="신속한 칼날"  group="케릭터스킬"/>
+
+                <item name="tf_knifestorm_00" totaltime="1.93" totaldistance="1.5" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="칼날폭풍_쌍수"  group="케릭터스킬"/>
+
+                <item name="tf_swordofsilence_d1_00" totaltime="1.5" totaldistance="10" totalheight="0.0f" direction="0" directiontype="0" useairjump="true" desc="침묵의 검기"  group="케릭터스킬"/>
+
+                <item name="tf_change9" totaltime="1.3" totaldistance="8.5" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="변신 축회전베기"  group="케릭터스킬"/>
+
+		<item name="gd_shielddash" totaltime="0.46" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="가디언 방패돌진 한손검"  group="케릭터스킬"/>
+
+		<item name="wr_frenzycomboatk_01" totaltime="0.5" totaldistance="1.5" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="광폭한 3단베기01"  group="케릭터스킬"/>
+
+		<item name="wr_frenzycomboatk_02" totaltime="0.36" totaldistance="1.5" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="광폭한 3단베기02"  group="케릭터스킬"/>
+		
+		<item name="wr_frenzycomboatk_03" totaltime="0.36" totaldistance="1.5" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="광폭한 3단베기03"  group="케릭터스킬"/>
+
+                <item name="wr_colorhit" totaltime="0.93" totaldistance="1.5" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="화려한강타"  group="케릭터스킬"/>
+		
+		<item name="gd_shieldatk_01" totaltime="0.3" totaldistance="3" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="방패강타01"  group="케릭터스킬"/>
+
+		<item name="gd_shieldatk_03" totaltime="0.33" totaldistance="3.2" totalheight="0.0" direction="0" directiontype="0" useairjump="true" desc="방패강타03"  group="케릭터스킬"/>
+
+		<item name="do_jump_w1_01" totaltime="0.83" totaldistance="7.0" totalheight="3.0" direction="0" directiontype="3" useairjump="true" desc="아이돌_이단점프"  group="케릭터스킬" />
+
+		<item name="gd_change5" totaltime="0.46" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="가디언 변신 방패돌진 한손검"  group="케릭터스킬"/>
+
+	
+
+
+<!-- ====================================== 리액션 리스트 ================================= -->
+		<item name="H_NormalHit01" totaltime="0.5" totaldistance="0.7" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="애니 없이 밀리기(안넘어짐)"  group="리액션"/>
+		<item name="H_NormalHit02" totaltime="0.5" totaldistance="0.6" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="양손검 평타밀리기(알수없음)"  group="리액션"/>
+		<item name="H_NormalHit03" totaltime="0.5" totaldistance="0.2" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="쌍단검 평타밀리기(알수없음)"  group="리액션"/>
+		<item name="R_BackJumpLong01" totaltime="0.76" totaldistance="6.0" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="6미터밀리기(알수없음)"  group="리액션"/>
+     		<item name="R_BackJumpShort01" totaltime="0.67" totaldistance="3.5" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="2미터밀리기(알수없음)"  group="리액션"/>
+     		<item name="R_DefenseBounce01" totaltime="0.5" totaldistance="0.4" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="방어경직(알수없음)"  group="리액션"/>
+
+		<item name="R_Kd_Fly" totaltime="1.0" totaldistance="0.0" totalheight="4.0f" direction="180" directiontype="0" useairjump="true" desc="회전하며 날아가 넘어지기(넘어짐)"  group="리액션"/>
+     		<item name="R_Kd_Push" totaltime="0.6" totaldistance="5.0" totalheight="2.0f" direction="180" directiontype="0" useairjump="true" desc="날아가며 넘어지기(넘어짐)"  group="리액션"/>
+     		<item name="R_Nkd_Push" totaltime="0.8" totaldistance="5.0" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="밀리기(안넘어짐)"  group="리액션"/>
+    		<item name="R_Kd_Step" totaltime="1.4" totaldistance="3.0" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="배 움켜쥐고 뒷걸음질 넘어짐(넘어짐)"  group="리액션"/>
+
+		<item name="R_Kd_Fly_Air" totaltime="0.5" totaldistance="0.0" totalheight="3.0" direction="0" directiontype="0" useairjump="true" desc="위로 띄우기(넘어짐)-현재애니유지(애니없음)"  group="리액션"/>
+		<item name="R_Kd_Fly_Air01" totaltime="1.2" totaldistance="0.0" totalheight="3.0" direction="0" directiontype="0" useairjump="true" desc="위로 띄우기(넘어짐)-현재애니유지(애니없음)"  group="리액션"/>
+   		<item name="R_Kd_SmashDown" totaltime="0.08" totaldistance="0.0" totalheight="3.0" direction="0" directiontype="0" useairjump="false" desc="아래로 내리꽂기(넘어짐)"  group="리액션"/>
+                <item name="R_kd_LieFly" totaltime="0.0" totaldistance="0.0" totalheight="0.0" direction="180" directiontype="0" useairjump="false" desc="누운 상태로 튕기기(넘어짐)"  group="리액션"/>
+                <item name="R_kd_Backwards" totaltime="0.0" totaldistance="0.0" totalheight="0.0" direction="180" directiontype="0" useairjump="false" desc="뒤로 돌리기(안넘어짐)"  group="리액션"/>
+                <item name="R_kd_Press" totaltime="0.0" totaldistance="0.0" totalheight="0.0" direction="180" directiontype="0" useairjump="false" desc="압박(넘어짐)"  group="리액션"/>
+<!-- ====================================== 몬스터 스킬 리스트 ================================= -->
+		<item name="MS_BackStepBowSkill01" totaltime="1.2" totaldistance="6" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="물러나며쏘기"  group="몬스터스킬" />
+		<item name="MS_FlameSplit" totaltime="1.0" totaldistance="34" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="불꽃가르기"  group="몬스터스킬" />
+                <item name="Rh" totaltime="1.0" totaldistance="84" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="공중대쉬"  group="몬스터스킬" />
+		<item name="MS_LogSlap"  totaltime="1.50" totaldistance="10" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="통나무찍기"  group="몬스터스킬" />
+		<item name="MS_DashAttack" totaltime="5.06" totaldistance="14.6" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="돌진"  group="몬스터스킬" />
+		<item name="MS_DashUpperCut" totaltime="1.17" totaldistance="9" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="돌진어퍼컷"  group="몬스터스킬" />
+		<item name="MS_ArmorCrush" totaltime="1.0" totaldistance="1" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="갑옷찢기"  group="몬스터스킬" />
+		<item name="MS_JumpAttack" totaltime="1.25" totaldistance="15" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="무파딘 밟기"  group="몬스터스킬"/>
+		<item name="MS_Scud1" totaltime="0.4" totaldistance="10.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="신시아 광기의 질주1"  group="몬스터스킬"/>
+                <item name="MS_Scud2" totaltime="1.6" totaldistance="10.0" totalheight="0.0f" direction="30" directiontype="0" useairjump="false" desc="신시아 광기의 질주2"  group="몬스터스킬"/>
+		<item name="MS_TalosJump" totaltime="2.1" totaldistance="15" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="압축"  group="몬스터스킬"/>
+                <item name="MS_MercuJump" totaltime="0.9" totaldistance="15" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="도약"  group="몬스터스킬"/>
+		<item name="MS_Shine" totaltime="2.6" totaldistance="15" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="광휘의 바람"  group="몬스터스킬"/>
+                <item name="MS_WolfRaid" totaltime="1.5" totaldistance="8" totalheight="0.0f" direction="180" directiontype="0" useairjump="false" desc="급습"  group="몬스터스킬" />
+                <item name="MS_ElderJump" totaltime="2.6" totaldistance="8.0" totalheight="0.0f" direction="0" directiontype="0" useairjump="false" desc="엘더 빛의 일격"  group="몬스터스킬"/>
+	</default_list>
+	<ratio_list>
+<!-- ====================================== 남자 캐릭터 일반공격 ================================= -->
+<!-- 한손검평타03 -->
+		<item name="NormalAttack_S1_03" desc="한손검평타03">
+			<ratio distance="0.46" time="0.5" height="0.0" />
+			<ratio distance="0.54" time="0.5" height="0.0" />
+    		</item>
+
+<!-- 한손검평타04 -->
+		<item name="NormalAttack_S1_04" desc="한손검평타04">
+			<ratio distance="0.0" time="0.30" height="0.0" />
+			<ratio distance="0.18" time="0.30" height="0.0" />
+			<ratio distance="0.695" time="0.25" height="0.0" />
+			<ratio distance="0.125" time="0.15" height="0.0" />
+   		</item>
+
+<!-- 한손검평타05 -->
+		<item name="NormalAttack_S1_05" desc="한손검평타05">
+			<ratio distance="0.20" time="0.365" height="0.0" />
+			<ratio distance="0.80" time="0.635" height="0.0" />
+   		</item> 
+
+<!-- 한손검평타06 -->
+		<item name="NormalAttack_S1_06" desc="한손검평타06">
+			<ratio distance="0.0" time="0.15" height="0.1" />
+			<ratio distance="0.83" time="0.615" height="0.6" />
+			<ratio distance="0.17" time="0.235" height="0.3" />
+   		</item>
+
+
+<!-- 양손검평타03 -->
+		<item name="NormalAttack_S2_03" desc="양손검평타03">
+			<ratio distance="0" time="0.61" height="0.0" />
+			<ratio distance="1.0" time="0.39" height="0.0" />
+    		</item>
+
+
+<!-- 쌍수평타03 -->
+		<item name="NormalAttack_D1_03" desc="쌍수평타03">
+                        <ratio distance="0" time="0.70" height="0.0" />
+			<ratio distance="1.0" time="0.30" height="0.0" />
+			
+    		</item>
+
+<!-- 쌍수평타04 -->
+		<item name="NormalAttack_D1_04" desc="쌍수평타04">
+                        <ratio distance="0" time="0.63" height="0.0" />
+			<ratio distance="1.0" time="0.37" height="0.0" />
+		</item>
+
+<!-- 쌍수평타05 -->
+		<item name="NormalAttack_D1_05" desc="쌍수평타05">
+			<ratio distance="1.0" time="1.0" height="0.0" />
+			
+   		</item>
+
+<!-- 쌍수평타06 -->
+		<item name="NormalAttack_D1_06" desc="쌍수평타06">
+			<ratio distance="1.0" time="1.0" height="0.0" />
+   		</item>
+
+
+
+
+
+<!-- ====================================== 케릭터스킬 ========================================= -->
+<!-- 2단베기 한손검 -->
+		<item name="S_DoubleSlash_S1_01" desc="2단베기 한손검01">
+			<ratio distance="0.0" time="0.6" height="0.0" />
+			<ratio distance="1.0" time="0.4" height="0.0" />
+    		</item>
+		<item name="S_DoubleSlash_S1_02" desc="2단베기 한손검02">
+			<ratio distance="0.0" time="0.7" height="0.0" />
+			<ratio distance="1.0" time="0.3" height="0.0" />
+			
+		</item>
+
+<!-- 내려찍기 한손검 -->
+		<item name="S_Smash_S1_01" desc="내려찍기 한손검">
+			<ratio distance="0.0" time="0.677" height="0.0" />
+			<ratio distance="1.0" time="0.323" height="0.0" />
+    		</item>
+
+
+<!-- 방패밀기 한손검 -->
+		<item name="S_ShieldPush_S1_01" desc="방패밀기 한손검">
+			<ratio distance="0.0" time="0.9" height="0.0" />
+			<ratio distance="1.0" time="0.1" height="0.0" />
+    		</item>
+
+<!-- 깊게찌르기 한손검 -->
+		<item name="S_PiercingHeart_S1_01" desc="깊게찌르기 한손검">
+			<ratio distance="0.0" time="0.825" height="0.0" />
+			<ratio distance="1.0" time="0.175" height="0.0" />
+    		</item>
+
+<!-- 2단베기 양손검 -->
+		<item name="S_DoubleSlash_S2_01" desc="2단베기 양손검01">
+			<ratio distance="0.0" time="0.6" height="0.0" />
+			<ratio distance="1.0" time="0.4" height="0.0" />
+    	</item>
+		<item name="S_DoubleSlash_S2_02" desc="2단베기 양손검02">
+			<ratio distance="0.0" time="0.6" height="0.0" />
+			<ratio distance="1.0" time="0.4" height="0.0" />
+		</item>
+
+<!-- 3단베기 양손검-->
+		<item name="S_ComboSlash_S2_01" desc="3단베기 양손검01">
+			<ratio distance="0.0" time="0.75" height="0.0" />
+			<ratio distance="1.0" time="0.25" height="0.0" />
+		</item>
+		<item name="S_ComboSlash_S2_02" desc="3단베기 양손검02">
+			<ratio distance="0.0" time="0.444" height="0.0" />
+			<ratio distance="1.0" time="0.556" height="0.0" />
+		</item>
+		<item name="S_ComboSlash_S2_03" desc="3단베기 양손검03">
+			<ratio distance="0.217" time="0.231" height="0.0" />
+			<ratio distance="0.13" time="0.231" height="0.0" />
+			<ratio distance="0.0" time="0.333" height="0.0" />
+			<ratio distance="0.653" time="0.205" height="0.0" />
+		</item>
+		<item name="S_ComboSlashFull_S2_03" desc="3단베기 양손검03 풀챠지">
+			<ratio distance="0.0" time="0.6" height="0.0" />
+			<ratio distance="1.0" time="0.4" height="0.0" />
+
+		</item>
+<!-- 광폭한3단베기 양손검-->
+		<item name="wr_frenzycomboatk_01" desc="3단베기 양손검01">
+			<ratio distance="0.0" time="0.6" height="0.0" />
+			<ratio distance="1.0" time="0.4" height="0.0" />
+		</item>
+		<item name="wr_frenzycomboatk_02" desc="3단베기 양손검02">
+			<ratio distance="0.0" time="0.6" height="0.0" />
+			<ratio distance="1.0" time="0.4" height="0.0" />
+		</item>
+		<item name="wr_frenzycomboatk_03" desc="3단베기 양손검03">
+			<ratio distance="0.0" time="0.6" height="0.0" />
+			<ratio distance="1.0" time="0.4" height="0.0" />
+		</item>
+
+<!-- 점프찍기 양손검-->
+		<item name="S_JumpSlash_S2_01" desc="점프찍기 양손검">
+			<ratio distance="0.0" time="0.12" height="0.0" />
+			<ratio distance="0.40" time="0.28" height="0.0" />
+			<ratio distance="0.40" time="0.40" height="0.0" />
+			<ratio distance="0.20" time="0.20" height="0.0" />
+		</item>
+
+<!-- 순간베기 양손검-->
+		<item name="S_InstantSlash_S2_01" desc="순간베기 양손검">
+			<ratio distance="0.0" time="0.375" height="0.0" />
+			<ratio distance="0.6" time="0.125" height="0.0" />
+			<ratio distance="0.3" time="0.25" height="0.0" />
+			<ratio distance="0.1" time="0.25" height="0.0" />
+		</item>
+
+<!-- 내려찍기 양손검 -->
+		<item name="S_Smash_S2_01" desc="내려찍기 양손검01">
+			<ratio distance="0.0" time="0.73" height="0.0" />
+			<ratio distance="1.0" time="0.27" height="0.0" />
+    		</item>
+
+<!-- 어깨치기 한손검 양손검-->
+		<item name="S_ShoulderAtk_S1S2_01" desc="어깨치기 한손검 양손검">
+			<ratio distance="0.40" time="0.25" height="0.0" />
+			<ratio distance="0.50" time="0.31" height="0.0" />
+			<ratio distance="0.10" time="0.44" height="0.0" />
+		</item>
+
+<!-- 세게치기 양손검-->
+		<item name="S_PowerSlashFull_S2_01" desc="세게치기 양손검01 풀챠지">
+			<ratio distance="0.0" time="0.4" height="0.0" />
+			<ratio distance="0.3" time="0.035" height="0.0" />
+			<ratio distance="0.7" time="0.565" height="0.0" />
+		</item>
+
+<!-- 내려치기 양손검-->
+		<item name="S_DownSlashFull_S2_01" desc="내려치기 양손검01 풀챠지">
+			<ratio distance="0.0" time="0.935" height="0.0" />
+			<ratio distance="1.0" time="0.065" height="0.0" />
+		</item>
+
+<!-- 화려한강타 양손검-->
+		<item name="wr_colorhit" desc="화려한강타 양손검">
+			<ratio distance="0.36" time="0.14" height="0.0" />
+			<ratio distance="0.21" time="0.215" height="0.0" />
+			<ratio distance="0.18" time="0.245" height="0.0" />
+			<ratio distance="0.25" time="0.4" height="0.0" />
+		</item>
+
+<!-- 충격파 양손검-->
+                <item name="s_shockpower_s2_00" desc="충격파 양손검">
+		        <ratio distance="0.09" time="0.14" height="0.0" />
+		        <ratio distance="0.61" time="0.43" height="0.0" />
+		        <ratio distance="0.3" time="0.43" height="0.0" />
+                </item>  
+
+<!-- 간격좁히기 쌍수-->
+		<item name="Tf_Dash_D1_01" desc="간격좁히기 쌍수">
+			<ratio distance="0.96" time="0.80" height="0.0" />
+			<ratio distance="0.04" time="0.20" height="0.0" />
+		</item>
+
+<!-- 간격좁히기공중 쌍수-->
+		<item name="Tf_Dash_D1_01_air" desc="간격좁히기공중 쌍수">
+			<ratio distance="0.0" time="0.13" height="0.0" />
+			<ratio distance="0.80" time="0.34" height="0.0" />
+			<ratio distance="0.16" time="0.265" height="0.0" />
+			<ratio distance="0.04" time="0.265" height="0.0" />
+		</item>
+
+<!-- 우측횡이동 쌍수-->
+		<item name="Tf_SideStep_D1_R" desc="우측횡이동 쌍수">
+			<ratio distance="0.96" time="0.80" height="0.0" />
+			<ratio distance="0.04" time="0.20" height="0.0" />
+		</item>
+
+<!-- 우측횡이동공중 쌍수-->
+		<item name="Tf_SideStep_D1_R_air" desc="우측횡이동공중 쌍수">
+			<ratio distance="0.96" time="0.80" height="0.0" />
+			<ratio distance="0.04" time="0.20" height="0.0" />
+		</item>
+
+<!-- 좌측횡이동 쌍수-->
+		<item name="Tf_SideStep_D1_L" desc="좌측횡이동 쌍수">
+			<ratio distance="0.96" time="0.80" height="0.0" />
+			<ratio distance="0.04" time="0.20" height="0.0" />
+		</item>
+
+<!-- 좌측횡이동공중 쌍수-->
+		<item name="Tf_SideStep_D1_L_air" desc="좌측횡이동공중 쌍수">
+			<ratio distance="0.96" time="0.80" height="0.0" />
+			<ratio distance="0.04" time="0.20" height="0.0" />
+		</item>
+
+
+<!-- 간격벌리기1 쌍수-->
+		<item name="Tf_BackDash_D1_01" desc="간격벌리기1 쌍수">
+			<ratio distance="0.4" time="0.2" height="0.0" />
+			<ratio distance="0.6" time="0.8" height="0.0" />
+		</item>
+
+<!-- 간격벌리기1공중 쌍수 -->
+		<item name="Tf_BackDash_D1_01_air" desc="간격벌리기1공중 쌍수">
+			<ratio distance="0.5" time="0.4" height="0.0" />
+			<ratio distance="0.5" time="0.6" height="0.0" />
+		</item>
+
+<!-- 간격벌리기2 쌍수-->
+		<item name="Tf_BackDash_D1_02" desc="간격벌리기2 쌍수">
+			<ratio distance="0.4" time="0.2" height="0.0" />
+			<ratio distance="0.6" time="0.8" height="0.0" />
+		</item>
+
+<!-- 간격벌리기2공중 쌍수-->
+		<item name="Tf_BackDash_D1_02_air" desc="간격벌리기2공중 쌍수">
+			<ratio distance="0.5" time="0.35" height="0.0" />
+			<ratio distance="0.5" time="0.65" height="0.0" />
+		</item>
+
+<!-- 쇄도 쌍수-->
+		<item name="Tf_Pour_D1_01" desc="쇄도 쌍수">
+			<ratio distance="0.0" time="0.60" height="0.0" />
+			<ratio distance="0.60" time="0.11" height="0.0" />
+			<ratio distance="0.30" time="0.145" height="0.0" />
+			<ratio distance="0.10" time="0.145" height="0.0" />
+		</item>
+
+<!-- 쇄도공중 쌍수-->
+		<item name="Tf_Pour_D1_01_air" desc="쇄도공중 쌍수">
+			<ratio distance="0.0" time="0.50" height="0.0" />
+			<ratio distance="0.60" time="0.115" height="0.0" />
+			<ratio distance="0.30" time="0.145" height="0.0" />
+			<ratio distance="0.10" time="0.24" height="0.0" />
+		</item>
+
+<!-- 달빛가르기 쌍수01-->
+		<item name="Tf_Crescentcut_D1_01" desc="달빛가르기 쌍수01">
+			<ratio distance="0.0" time="0.3" height="0.0" />
+			<ratio distance="0.65" time="0.2" height="0.0" />
+			<ratio distance="0.265" time="0.25" height="0.0" />
+			<ratio distance="0.085" time="0.25" height="0.0" />
+		</item>
+
+<!-- 달빛가르기 쌍수02-->
+		<item name="Tf_Crescentcut_D1_02" desc="달빛가르기 쌍수02">
+			<ratio distance="0.0" time="0.3" height="0.0" />
+			<ratio distance="0.65" time="0.2" height="0.0" />
+			<ratio distance="0.265" time="0.25" height="0.0" />
+			<ratio distance="0.085" time="0.25" height="0.0" />
+		</item>
+
+<!-- 가지 베기 쌍수-->
+		<item name="Tf_SprigCut_D1_01" desc="가지 베기대쉬">
+			<ratio distance="0.7" time="0.5" height="0.0" />
+			<ratio distance="0.3" time="0.5" height="0.0" />
+		</item>
+
+<!-- 가지 베기 쌍수-->
+		<item name="Tf_SprigTread_D1" desc="가지 베기대쉬">
+			<ratio distance="0.0" time="0.9" height="0.0" />
+			<ratio distance="1.0" time="0.1" height="0.0" />
+		</item>
+
+<!-- 2단 점프-->
+		<item name="Tf_Doublejump_D1" desc="2단 점프">
+			<ratio distance="0.7" time="0.4" height="0.0" />
+			<ratio distance="0.3" time="0.6" height="0.0" />
+		</item>
+
+<!-- 돌려차기 쌍수-->
+		<item name="Tf_MemoryOff_D1" desc="돌려차기 쌍수">
+			<ratio distance="0.0" time="0.3" height="0.0" />
+			<ratio distance="0.60" time="0.35" height="0.0" />
+			<ratio distance="0.40" time="0.35" height="0.0" />
+		</item>
+
+<!-- 신속한 칼날 쌍수-->
+		<item name="tf_speedknife" desc="신속한 칼날 쌍수">
+			<ratio distance="0.0" time="0.22" height="0.0" />
+			<ratio distance="0.23" time="0.18" height="0.0" />
+			<ratio distance="0.52" time="0.42" height="0.0" />
+			<ratio distance="0.25" time="0.18" height="0.0" />
+		</item>
+
+<!-- 칼날폭풍 쌍수-->
+		<item name="tf_knifestorm_00" desc="칼날폭풍">
+			<ratio distance="0.09" time="0.09" height="0.0" />
+			<ratio distance="0.73" time="0.41" height="0.0" />
+                        <ratio distance="0.11" time="0.21" height="0.0" />
+                        <ratio distance="0.7" time="0.29" height="0.0" />
+                </item>  
+
+<!-- 가지 밟기-->
+		<item name="Tf_SprigBreak_D1" desc="가지 밟기">
+			<ratio distance="0.0" time="0.9" height="0.0" />
+			<ratio distance="0.1" time="0.05" height="0.0" />
+			<ratio distance="0.2" time="0.025" height="0.0" />
+			<ratio distance="0.7" time="0.025" height="0.0" />
+		</item>
+
+
+
+<!-- 뒤로공중표창-->
+		<item name="Tf_daggersong_D1_01" desc="뒤로공중표창">
+			<ratio distance="0.26" time="0.1" height="0.0" />
+			<ratio distance="0.4" time="0.35" height="0.0" />
+			<ratio distance="0.17" time="0.3" height="0.0" />
+			<ratio distance="0.17" time="0.25" height="0.0" />
+
+                </item>
+
+
+<!-- 뒤로지상표창-->
+		<item name="Tf_daggersong_D1_02" desc="뒤로지상표창">
+			<ratio distance="0.06" time="0.1" height="0.0" />
+			<ratio distance="0.37" time="0.35" height="0.0" />
+			<ratio distance="0.3" time="0.3" height="0.0" />
+			<ratio distance="0.27" time="0.25" height="0.0" />
+		</item>
+
+<!-- 낙엽 떨구기-->
+		<item name="Tf_LeafSmash_D1" desc="낙엽 떨구기">
+			<ratio distance="0.0" time="0.75" height="0.0" />
+			<ratio distance="0.2" time="0.08" height="0.0" />
+			<ratio distance="0.3" time="0.08" height="0.0" />
+			<ratio distance="0.5" time="0.09" height="0.0" />
+		</item>
+
+<!-- 지상가지베기 쌍수-->
+		<item name="Tf_SprigCut_D1" desc="지상가지베기 쌍수">
+			<ratio distance="0.0" time="0.4" height="0.0" />
+			<ratio distance="1.0" time="0.6" height="0.0" />
+		</item>
+
+<!-- 침묵의 검기-->
+		<item name="tf_swordofsilence_d1_00" desc="침묵의 검기">
+			<ratio distance="0.0" time="0.44" height="0.0" />
+			<ratio distance="0.99" time="0.1" height="0.0" />	
+                        <ratio distance="0.01" time="0.46" height="0.0" />					
+		</item>
+
+<!-- 변신 쇄도 쌍수-->
+		<item name="tf_change8" desc="변신 쇄도 쌍수">
+			<ratio distance="0.0" time="0.60" height="0.0" />
+			<ratio distance="0.60" time="0.11" height="0.0" />
+			<ratio distance="0.30" time="0.145" height="0.0" />
+			<ratio distance="0.10" time="0.145" height="0.0" />
+		</item>
+
+<!-- 변신 달빛가르기1-->
+		<item name="tf_change10" desc="변신 달빛가르기1">
+			<ratio distance="0.0" time="0.60" height="0.0" />
+			<ratio distance="0.60" time="0.11" height="0.0" />
+			<ratio distance="0.30" time="0.145" height="0.0" />
+			<ratio distance="0.10" time="0.145" height="0.0" />
+		</item>
+
+<!-- 변신 달빛가르기2-->
+		<item name="tf_change11" desc="변신 달빛가르기2">
+			<ratio distance="0.0" time="0.3" height="0.0" />
+			<ratio distance="0.65" time="0.2" height="0.0" />
+			<ratio distance="0.265" time="0.25" height="0.0" />
+			<ratio distance="0.085" time="0.25" height="0.0" />
+		</item>
+
+<!-- 변신 달빛가르기3-->
+		<item name="tf_change12" desc="변신 달빛가르기3">
+			<ratio distance="0.0" time="0.3" height="0.0" />
+			<ratio distance="0.65" time="0.2" height="0.0" />
+			<ratio distance="0.265" time="0.25" height="0.0" />
+			<ratio distance="0.085" time="0.25" height="0.0" />
+		</item>
+
+<!-- 아처 전진이동-->
+		<item name="ac_advance_b1_00" desc="아처 전진이동">
+			<ratio distance="0.02" time="0.13" height="0.0" />
+			<ratio distance="0.72" time="0.4" height="0.0" />
+			<ratio distance="0.26" time="0.26" height="0.0" />
+			<ratio distance="0.0" time="0.21" height="0.0" />
+                 </item>
+
+<!-- 분신이동-->
+		<item name="ac_avatarmove_b1_00" desc="분신이동">
+			<ratio distance="0.02" time="0.13" height="0.0" />
+			<ratio distance="0.72" time="0.4" height="0.0" />
+			<ratio distance="0.26" time="0.26" height="0.0" />
+			<ratio distance="0.0" time="0.21" height="0.0" />
+                 </item>
+
+<!-- 아처 봉쇄근접-->
+		<item name="ac_blackademele" desc="아처 봉쇄근접">
+			
+			<ratio distance="0.0" time="0.05" height="0.0" />
+			<ratio distance="1.0" time="0.68" height="0.0" />
+			<ratio distance="0.0" time="0.27" height="0.0" />
+			
+                 </item>
+
+<!-- 아처 봉쇄근접-->
+		<item name="ac_blackademele" desc="아처 봉쇄근접">
+			
+			<ratio distance="0.0" time="0.05" height="0.0" />
+			<ratio distance="1.0" time="0.68" height="0.0" />
+			<ratio distance="0.0" time="0.27" height="0.0" />
+			
+                 </item>
+
+<!-- 아처 봉쇄1타-->
+		<item name="ac_blockade_b1_00" desc="아처 봉쇄1타">
+			<ratio distance="1.0" time="0.41." height="0.0" />
+			<ratio distance="0.0" time="0.59" height="0.0" />
+                 </item>
+
+
+<!-- 아처 봉쇄2타-->
+		<item name="ac_blockade_b1_01" desc="아처 봉쇄2타">
+                        <ratio distance="0.9" time="0.78" height="0.0" />
+			<ratio distance="0.1" time="0.22" height="0.0" />
+			
+                </item>
+
+<!-- 하단차기_1타-->
+		<item name="ac_flycriatk" desc="하단차기_1타">
+			<ratio distance="0.0" time="0.10" height="0.0" />
+			<ratio distance="0.9" time="0.32" height="0.0" />
+			<ratio distance="0.1" time="0.58" height="0.0" />
+                 </item>
+
+
+<!-- 아처 집중공격(근접)01-->
+		<item name="ac_convergemele_01" desc="아처 집중공격(근접)01">
+			<ratio distance="0.06" time="0.25" height="0.0" />
+			<ratio distance="0.79" time="0.5" height="0.0" />
+			<ratio distance="0.15" time="0.25" height="0.0" />
+                 </item>
+
+<!-- 아처 집중공격(근접)02-->
+		<item name="ac_convergemele_02" desc="아처 집중공격(근접)02">
+			<ratio distance="0.08" time="0.37" height="0.0" />
+			<ratio distance="0.92" time="0.63" height="0.0" />
+                 </item>
+
+<!-- 아처 집중공격(근접)03-->
+		<item name="ac_convergemele_03" desc="아처 집중공격(근접)03">
+			<ratio distance="0.03" time="0.46" height="0.0" />
+			<ratio distance="0.97" time="0.54" height="0.0" />
+                 </item>
+
+<!-- 날아차기-->
+		<item name="ac_flykick_d1_00" desc="날아차기">
+			<ratio distance="0.06" time="0.115" height="0.0" />
+			<ratio distance="0.9" time="0.355." height="0.0" />
+			<ratio distance="0.04" time="0.30" height="0.0" />
+			<ratio distance="0.0" time="0.23" height="0.0" />
+                 </item>
+
+
+<!-- 2단 차기1타-->
+		<item name="ac_secondkick_b1_00" desc="2단 차기1타">
+			<ratio distance="0.0" time="0.12" height="0.0" />
+			<ratio distance="0.17" time="0.1" height="0.0" />
+			<ratio distance="0.2" time="0.05" height="0.0" />
+			<ratio distance="0.62" time="0.41" height="0.0" />
+                        <ratio distance="0.01" time="0.32" height="0.0" />
+                 </item>
+
+<!-- 광폭타(근접)1타-->
+		<item name="ac_delugeatk_b1_00" desc="광폭타(근접)1타">
+			<ratio distance="0.0" time="0.16" height="0.0" />
+			<ratio distance="1.0" time="0.11" height="0.0" />
+			<ratio distance="0.0" time="0.73" height="0.0" />
+			
+                 </item>
+
+
+<!-- 광폭타(근접)2타-->
+		<item name="ac_delugeatk_b1_01" desc="광폭타(근접)2타">
+			<ratio distance="0.653" time="0.14" height="0.0" />
+			<ratio distance="0.012" time="0.09" height="0.0" />
+			<ratio distance="0.007" time="0.09" height="0.0" />
+			<ratio distance="0.31" time="0.34" height="0.0" />
+                        <ratio distance="0.018" time="0.34" height="0.0" />
+                 </item>
+
+
+<!-- 치명 공격-->
+		<item name="ac_criticalatk_b1_00" desc="치명 공격">
+			<ratio distance="0.05" time="0.08" height="0.0" />
+			<ratio distance="0.75" time="0.28" height="0.0" />
+			<ratio distance="0.2" time="0.16" height="0.0" />
+			<ratio distance="0.0" time="0.48" height="0.0" />
+                        
+                 </item>
+
+<!--직격타 발동-->
+		<item name="ac_directatk_b1_00" desc="직격타 발동">
+			<ratio distance="0.0" time="0.18" height="0.0" />
+			<ratio distance="0.92" time="0.09" height="0.0" />
+			<ratio distance="0.08." time="0.2" height="0.0" />
+                        <ratio distance="0.0." time="0.53" height="0.0" />
+                        
+                 </item>
+
+<!-- 버서커 바람의칼날-->
+		<item name="wr_whirlwind_S2_01" desc="버서커 바람의칼날">
+			<ratio distance="0.0" time="0.31" height="0.0" />
+			<ratio distance="0.37" time="0.37" height="0.0" />
+			<ratio distance="0.63" time="0.32" height="0.0" />
+                 </item>
+<!-- 어쌔신 축회전베기-->
+		<item name="Tf_Spincut_D1" desc="어쌔신 가오리차기">
+			<ratio distance="0.59" time="0.20" height="0.0" />
+			<ratio distance="0.41" time="0.80" height="0.0" />
+                 </item>
+<!-- 방패돌진 한손검 -->
+		<item name="gd_shielddash" desc="방패돌진 한손검">
+			<ratio distance="1.0" time="1.0" height="0.0" />
+		</item>
+<!-- 가디언 방패강타01 -->
+		<item name="gd_shielddash" desc="가디언 방패강타01">
+			<ratio distance="0.31" time="0.33" height="0.0" />
+			<ratio distance="0.62" time="0.34" height="0.0" />
+			<ratio distance="0.07" time="0.33" height="0.0" />
+		</item>
+<!-- 가디언 방패강타03 -->
+		<item name="gd_shielddash" desc="가디언 방패강타03">
+			<ratio distance="0.29" time="0.30" height="0.0" />
+			<ratio distance="0.42" time="0.22" height="0.0" />
+			<ratio distance="0.29" time="0.48" height="0.0" />
+		</item>
+<!-- 아이돌_이단점프-->
+		<item name="do_jump_w1_01" desc="아이돌_이단점프">
+			<ratio distance="0.7" time="0.4" height="0.0" />
+			<ratio distance="0.3" time="0.6" height="0.0" />
+		</item>
+
+<!-- 질풍의 검-->
+                <item name="s_gustsword_s2_00" desc="질풍의 검">
+		        <ratio distance="0.09" time="0.14" height="0.0" />
+		        <ratio distance="0.61" time="0.43" height="0.0" />
+		        <ratio distance="0.3" time="0.43" height="0.0" />
+                </item>  
+
+<!-- 질풍의 검-->
+                <item name="s_gustsword_s2_01" desc="질풍의 검">
+		        <ratio distance="0.09" time="0.14" height="0.0" />
+		        <ratio distance="0.61" time="0.43" height="0.0" />
+		        <ratio distance="0.3" time="0.43" height="0.0" />
+                </item>
+
+<!-- 변신 방패돌진 한손검 -->
+		<item name="gd_change5" desc="변신 방패돌진 한손검">
+			<ratio distance="1.0" time="1.0" height="0.0" />
+		</item>  
+
+
+<!-- ====================================== 리액션 ================================= -->
+<!-- 한손검평타밀리기 -->
+		<item name="H_NormalHit01" desc="한손검밀리기">
+			<ratio distance="0.65" time="0.1" height="0.0" />
+			<ratio distance="0.25" time="0.2" height="0.0" />
+			<ratio distance="0.1" time="0.7" height="0.0" />
+    		</item>
+
+<!-- 양손검평타밀리기 -->
+		<item name="H_NormalHit02" desc="양손검밀리기">
+			<ratio distance="0.65" time="0.1" height="0.0" />
+			<ratio distance="0.25" time="0.2" height="0.0" />
+			<ratio distance="0.1" time="0.7" height="0.0" />
+    		</item>
+
+<!-- 단검평타밀리기 -->
+		<item name="H_NormalHit03" desc="단검밀리기">
+			<ratio distance="0.65" time="0.1" height="0.0" />
+			<ratio distance="0.25" time="0.2" height="0.0" />
+			<ratio distance="0.1" time="0.7" height="0.0" />
+    		</item>
+
+<!-- 6미터밀리기 -->
+		<item name="R_BackJumpLong01" desc="6미터밀리기">
+			<ratio distance="0.0" time="0.217" height="0.0" />
+			<ratio distance="0.43" time="0.174" height="0.0" />
+			<ratio distance="0.57" time="0.609" height="0.0" />
+		</item>
+
+<!-- 2미터밀리기 -->
+		<item name="R_BackJumpShort01" desc="2미터밀리기">
+			<ratio distance="0.0" time="0.35" height="0.0" />
+			<ratio distance="0.485" time="0.25" height="0.0" />
+			<ratio distance="0.515" time="0.4" height="0.0" />
+		</item>
+		
+<!-- 방어경직 -->
+		<item name="R_DefenseBounce01" desc="방어경직">
+			<ratio distance="0.65" time="0.3" height="0.0" />
+			<ratio distance="0.25" time="0.3" height="0.0" />
+			<ratio distance="0.1" time="0.4" height="0.0" />
+    		</item>
+
+
+
+<!-- 날아가기&회전날아가기 -->
+		<item name="R_Kd_Fly" desc="날아가기and회전날아가기">
+			<ratio distance="0.30" time="0.053" height="0.0" />
+			<ratio distance="0.36" time="0.127" height="0.0" />
+			<ratio distance="0.22" time="0.273" height="0.0" />
+			<ratio distance="0.10" time="0.273" height="0.0" />
+      <ratio distance="0.02" time="0.274" height="0.0" />
+    		</item>
+
+<!-- 밀려넘어지기&누은상태구르기-->
+		<item name="R_Kd_Push" desc="밀려넘어지기and누은상태구르기">
+      <ratio distance="0.30" time="0.053" height="0.0" />
+      <ratio distance="0.36" time="0.127" height="0.0" />
+      <ratio distance="0.22" time="0.273" height="0.0" />
+      <ratio distance="0.10" time="0.273" height="0.0" />
+      <ratio distance="0.02" time="0.274" height="0.0" />
+		</item>
+
+<!-- 밀리기-->
+		<item name="R_Nkd_Push" desc="밀리기">
+      <ratio distance="0.30" time="0.053" height="0.0" />
+      <ratio distance="0.36" time="0.127" height="0.0" />
+      <ratio distance="0.22" time="0.273" height="0.0" />
+      <ratio distance="0.10" time="0.273" height="0.0" />
+      <ratio distance="0.02" time="0.274" height="0.0" />
+		</item>
+		
+<!-- 스탭밀려넘어지기-->
+		<item name="R_Kd_Step" desc="스탭밀려넘어지기">
+      <ratio distance="0.30" time="0.053" height="0.0" />
+      <ratio distance="0.36" time="0.127" height="0.0" />
+      <ratio distance="0.22" time="0.273" height="0.0" />
+      <ratio distance="0.10" time="0.273" height="0.0" />
+      <ratio distance="0.02" time="0.274" height="0.0" />
+    		</item>
+
+<!-- ====================================== 몬스터스킬 ================================= -->
+<!-- 물러나며쏘기 -->
+		<item name="MS_BackStepBowSkill01" desc="물러나며쏘기">
+			<ratio distance="0.167" time="0.1" height="0.0" />
+			<ratio distance="0.5" time="0.53" height="0.0" />
+			<ratio distance="0.133" time="0.17" height="0.0" />
+			<ratio distance="0.2" time="0.4" height="0.0" />
+		</item>
+
+<!-- 불꽃가르기 -->
+		<item name="MS_FlameSplit" desc="물러나며쏘기">
+			<ratio distance="0.44" time="0.10" height="0.0" />
+			<ratio distance="0.30" time="0.24" height="0.0" />
+			<ratio distance="0.18" time="0.34" height="0.0" />
+			<ratio distance="0.05" time="0.16" height="0.0" />
+                                    <ratio distance="0.03" time="0.16" height="0.0" />
+		</item>
+
+<!-- 공중대쉬 -->
+		<item name="MS_AirDash" desc="공중대쉬">
+			<ratio distance="0.32" time="0.10" height="0.0" />
+			<ratio distance="0.47" time="0.30" height="0.0" />
+			<ratio distance="0.15" time="0.27" height="0.0" />
+			<ratio distance="0.04" time="0.16" height="0.0" />
+                                    <ratio distance="0.02" time="0.16" height="0.0" />
+		</item>
+
+<!-- 통나무찍기 -->
+		<item name="MS_LogSlap" desc="통나무찍기">
+			<ratio distance="0.0" time="0.50" height="0.0" />
+			<ratio distance="0.25" time="0.13" height="0.0" />
+			<ratio distance="0.5" time="0.22" height="0.0" />
+			<ratio distance="0.25" time="0.15" height="0.0" />
+                          </item>
+
+<!-- 돌진 -->
+		<item name="MS_DashAttack" desc="돌진">
+			<ratio distance="0.0" time="0.04" height="0.0" />
+			<ratio distance="0.13" time="0.07" height="0.0" />
+			<ratio distance="0.07" time="0.09" height="0.0" />
+			<ratio distance="0.12" time="0.06" height="0.0" />
+			<ratio distance="0.08" time="0.07" height="0.0" />
+			<ratio distance="0.07" time="0.06" height="0.0" />
+			<ratio distance="0.06" time="0.08" height="0.0" />
+			<ratio distance="0.15" time="0.08" height="0.0" />
+			<ratio distance="0.03" time="0.08" height="0.0" />
+			<ratio distance="0.16" time="0.16" height="0.0" />
+			<ratio distance="0.02" time="0.05" height="0.0" />
+			<ratio distance="0.11" time="0.16" height="0.0" />
+                          </item>
+
+<!-- 돌진어퍼컷 -->
+		<item name="MS_DashUpperCut" desc="돌진어퍼컷">
+			<ratio distance="0.14" time="0.11" height="0.0" />
+			<ratio distance="0.19" time="0.15" height="0.0" />
+			<ratio distance="0.13" time="0.11" height="0.0" />
+			<ratio distance="0.23" time="0.15" height="0.0" />
+			<ratio distance="0.14" time="0.17" height="0.0" />
+			<ratio distance="0.06" time="0.17" height="0.0" />
+			<ratio distance="0.11" time="0.14" height="0.0" />
+                          </item>
+
+<!-- 갑옷찢기 -->
+		<item name="MS_ArmorCrush" desc="갑옷찢기">
+			<ratio distance="0.0"  time="0.27" height="0.0" />
+			<ratio distance="0.38" time="0.18" height="0.0" />
+			<ratio distance="0.46" time="0.28" height="0.0" />
+			<ratio distance="0.16" time="0.27" height="0.0" />
+                          </item>
+
+<!-- 무파딘 밟기-->
+		<item name="MS_JumpAttack" desc="무파딘 밟기">
+			<ratio distance="0.0" time="0.15" height="0.0" />
+			<ratio distance="0.40" time="0.30" height="0.0" />
+			<ratio distance="0.40" time="0.45" height="0.0" />
+			<ratio distance="0.20" time="0.10" height="0.0" />
+			 </item>
+
+<!-- 신시아 광기의 질주1-->
+		<item name="MS_Scud1" desc="신시아 광기의 질주1">
+			<ratio distance="0.0" time="0.5" height="0.0" />
+			<ratio distance="1.0" time="0.5" height="0.0" />
+			</item>
+
+<!-- 신시아 광기의 질주2-->
+		<item name="MS_Scud2" desc="신시아 광기의 질주2">
+			<ratio distance="0.0" time="0.04" height="0.0" />
+			<ratio distance="0.9" time="0.19" height="0.0" />
+			<ratio distance="0.03" time="0.25" height="0.0" />
+			<ratio distance="0.07" time="0.52" height="0.0" />
+			</item>
+
+<!-- 압축-->
+		<item name="MS_TalosJump" desc="압축">
+			<ratio distance="0.07" time="0.12" height="0.0" />
+			<ratio distance="0.89" time="0.33" height="0.0" />
+			<ratio distance="0.04" time="0.55" height="0.0" />
+			 </item>
+<!-- 도약 -->
+		<item name="MS_MercuJump" desc="도약">
+			<ratio distance="0.0" time="0.2" height="0.0" />
+			<ratio distance="1.0" time="0.8" height="0.0" />
+                         </item>
+<!-- 광휘의 바람-->
+		<item name="MS_Shine" desc="광휘의 바람">
+			<ratio distance="0.07" time="0.08" height="0.0" />
+			<ratio distance="0.86" time="0.25" height="0.0" />
+			<ratio distance="0.07" time="0.67" height="0.0" />
+			 </item>
+<!-- 급습 -->
+		<item name="MS_WolfRaid" desc="급습">
+			<ratio distance="0.05" time="0.02" height="0.0" />
+			<ratio distance="0.94" time="0.34" height="0.0" />
+			<ratio distance="0.01" time="0.64" height="0.0" />
+		</item>
+<!-- 엘더 빛의 일격-->
+		<item name="MS_ElderJump" desc="엘더 빛의 일격">
+			<ratio distance="0.02" time="0.115" height="0.0" />
+			<ratio distance="0.97" time="0.288" height="0.0" />
+			<ratio distance="0.01" time="0.597" height="0.0" />
+                 </item>
+
+
+	</ratio_list>
+</moving_combat_table>

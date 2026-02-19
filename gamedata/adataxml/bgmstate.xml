@@ -1,0 +1,932 @@
+﻿<!-- Level [Name] : 레벨명 / [Theme] : BGM 테마 -->
+<!-- Property [Time] : 유예기간 / [Height] : 공중 판정 경계 높이 -->
+<!-- State [Type] : 평화(0), 공중(1), 전투(2), 테이밍(3), 보스(4), 죽음(5), 결투(6), 쟁탈전(7), 쟁탈전 마석소유자(8), 펫 포획(9), 침공(10), 거점전(11) / [Area] : 지역 / [Moods] : 테마의 무드 / [Once] : 한번 -->
+<BGM>
+	<Level Name = "Lobby" Theme = "NED_BGM">
+		<Property NormalTime = "0.1" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Lobby_part2" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "BGM_edit_ch" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Ending" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "BGM_edit_ch" Once = "0"/>
+	</Level>  
+	<Level Name = "F00_Salant_Prison" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "env_bgm_prison" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "dungeon_lostsanctuary" Once = "0"/>
+		<Sequence Name = "F00_START_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F00_START_01_big" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F00_START_01_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F00_PRINCESS_01" Moods = "MUTE" Once ="0"/>
+		<Sequence Name = "F00_PRINCESS_01_big" Moods = "MUTE" Once ="0"/>
+		<Sequence Name = "F00_PRINCESS_01_low" Moods = "MUTE" Once ="0"/>
+		<Sequence Name = "F00_FINISH_01" Moods = "MUTE" Once ="0"/>
+		<Sequence Name = "F00_REX_01" Moods = "Mute" Once ="0"/>
+	</Level>
+	<Level Name = "F01_soulforest" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "soulforest" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Bracar_burning" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Mute" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "elves_battle" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "Battle_BGM_v02" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "brag" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "Arkrat_enemy" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "peonix" Once = "0"/>
+		<State Type = "0" Area = "8" Moods = "Turimran_floating_island" Once = "0"/>
+		<State Type = "0" Area = "9" Moods = "boss_Kaleang" Once = "0"/>
+		<State Type = "0" Area = "10" Moods = "light_wood" Once = "0"/>
+		<State Type = "0" Area = "11" Moods = "Arkrat_main" Once = "0"/>
+		<State Type = "0" Area = "12" Moods = "Dark_Wood" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "light_wood" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "F01_START_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f01_crystal_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f01_bragiattack_01" Moods = "bragi_battle" Once ="0"/>
+		<Sequence Name = "f01_destroy_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f01_destroy_01_mid" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f01_destroy_01_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f01_LittleB_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F01_Fellowskill" Moods = "Mute" Once ="0"/>
+
+	</Level>
+	<Level Name = "C01_HK_Kingdom" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "3000000000000"/>
+		<State Type = "0" Area = "0" Moods = "env_bgm_forest01" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "ex_hk_castle_into" Once = "1"/>
+		<State Type = "0" Area = "2" Moods = "ex_hk_castle_env01" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "ex_hk_castle_env01" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "env_hk_castle_market" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "env_hk_castle_market" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "env_hk_castle_fellow" Once = "0"/>
+		<State Type = "0" Area = "8" Moods = "Juwel" Once = "0"/>
+		<State Type = "0" Area = "9" Moods = "Alchemic" Once = "0"/>
+		<State Type = "0" Area = "10" Moods = "knight_camp" Once = "0"/>
+		<State Type = "0" Area = "11" Moods = "knight_camp" Once = "0"/>
+		<State Type = "0" Area = "12" Moods = "dead_zone" Once = "0"/>
+		<State Type = "0" Area = "13" Moods = "event_summer_2015" Once = "0"/>
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<State Type = "10" Area = "0" Moods = "invade" Once = "0"/>
+		<Sequence Name = "c01_move_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_fellow_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_fly_arrive" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_fly_start" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_fly_start_sea" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_general_fight" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_lena_Change" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_king_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_rena_betray" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c02_demonic_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C01_Kingdom" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+	<Level Name = "F02_HK_Province" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "200"/>
+		<State Type = "0" Area = "0" Moods = "env_bgm_forest01" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Dragon_Attack" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Turimran_etildir_fortress" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "Sansurps_Ranch_v02" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "Sansurps_Ranch_v02_no_wolf" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "ex_hk_castle_env01" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "Turimran_floating_island" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "env_Kaleang" Once = "0"/>
+		<State Type = "0" Area = "8" Moods = "env_fire_ruin" Once = "0"/>
+		<State Type = "0" Area = "9" Moods = "Tornado_Hill_v03" Once = "0"/>
+		<State Type = "0" Area = "10" Moods = "Dragon_Coast_v01" Once = "0"/>		
+		<State Type = "0" Area = "11" Moods = "acheron_underground" Once = "0"/>
+		<State Type = "0" Area = "12" Moods = "Turimran_raid" Once = "0"/>
+		<State Type = "0" Area = "13" Moods = "Arkrat_main1_only" Once = "0"/>
+		<State Type = "0" Area = "14" Moods = "light_wood" Once = "0"/>
+		<State Type = "0" Area = "15" Moods = "Tumultuous_Land" Once = "0"/>
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<State Type = "11" Area = "0" Moods = "battle_strongpoint" Once = "0"/>
+		<Sequence Name = "f02_devy_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f02_circle_01" Moods = "Mute" Once ="0"/>
+
+	</Level>
+	<Level Name = "D01_Kaleang_Mansion" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "env_Kaleang" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "boss_Kaleang" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "d01_boss_change" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d01_boss_die" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d01_in_01" Moods = "Mute" Once ="0"/>
+	</Level>
+	<Level Name = "D00_Fire_Ruin" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "env_fire_ruin" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "boss_fire_ruin" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+	</Level>
+	<Level Name = "F04_Collapse_Airspace" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000"/>
+		<State Type = "0" Area = "0" Moods = "Collapse_Airspace" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Central_Airspace_v02" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<State Type = "10" Area = "0" Moods = "dungeon_lostsanctuary" Once = "0"/>
+		<Sequence Name = "f04_fly_arrive" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_fly_start" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_pegasus_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_pray_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_ray_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_ray_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_Lastfight_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_Lastfight_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_dragon_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f04_dragon_02" Moods = "Mute" Once ="0"/>
+
+	</Level>
+	<Level Name = "D02_Frozen_Ruin" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "gstar_cut_prison_low" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "boss_fire_ruin" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "d02_boss_escape" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d02_boss_in" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d02_sarant_tears" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+	<Level Name = "D03_Veil_Cave" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "veil_cave" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "boss_ankelion" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "d03_door_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_door_03" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_eye_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_eye_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_eye_03_one" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_priest_fail" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_Open_Circle" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_Open_Square" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_Open_Triangel" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_Open_Star" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_Open_Moon" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d03_Open_Diamond" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+
+	<Level Name = "F03_Parna_Land" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "bgm_parna_theme" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "parna_pirate_theme" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "parna_pirate_boss" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "moor_blue" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "moor_red" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "krokun" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "Sansurps_Ranch_v02_no_wolf" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "Rondo_enter" Once = "0"/>
+		<State Type = "0" Area = "8" Moods = "boss_raid" Once = "0"/>
+		<State Type = "0" Area = "9" Moods = "boss_raid" Once = "0"/>
+		<State Type = "0" Area = "10" Moods = "boss_raid" Once = "0"/>
+		<State Type = "0" Area = "11" Moods = "elgarden02" Once = "0"/>
+		<State Type = "0" Area = "12" Moods = "parna_plain" Once = "0"/>
+		<State Type = "0" Area = "13" Moods = "bgm_crow_camp" Once = "0"/>
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<Sequence Name = "f03_princess_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_lover_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_princess_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_fly_arrive" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_fly_start" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_parna_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_mirror_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_mirror_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_mirror_03" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_mirror_04" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_mirror_05" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_watertray_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f03_lighthouse_01" Moods = "Mute" Once ="0"/>
+	</Level>		
+
+	<Level Name = "D04_Rondo_Castle" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Rondo_castle_theme" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Rondo_named" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Rondo_boss_lylical" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "Rondo_boss_non-lylical" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "d04_balbo_advent" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d04_rondo_mirror" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d04_rondo_stance" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "d04_rondo_end" Moods = "Mute" Once ="0"/>
+	</Level>
+
+
+	<Level Name = "F09_HK_Ocean" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "HK_Ocean_theme" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "moor_blue" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "sky_battle" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "bgm_crow_camp" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "Giant_boss" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "bgm_utran_island" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "f09_princess_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f09_princess_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f09_rondo_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f09_fly_arrive" Moods = "Mute" Once ="0"/>
+
+
+	</Level>
+
+
+	<Level Name = "F15_e01_Tranua" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "Giant_boss" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "CutScene_f15_Titan_Awake" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "CutScene_f15_Titan_Death" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+
+	<Level Name = "P01_Exarahn_BField" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "1000000"/>
+		<State Type = "0" Area = "0" Moods = "bgm_exarahn_battle_field" Once = "0"/>
+		<State Type = "0" Area = "11" Moods = "Sansurps_Ranch_v02_no_wolf" Once = "0"/>
+		<State Type = "0" Area = "12" Moods = "Giant_boss" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "7" Area = "0" Moods = "Battle_BGM_v02" Once = "0"/>
+		<State Type = "8" Area = "0" Moods = "boss_pvp_raid" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "p01_enter" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+
+	<Level Name = "f16_Yataiman" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "Giant_boss" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "f16_giant_oldman_die" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f16_giant_oldman" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f16_yataiman_den" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+
+	<Level Name = "D22_Airspace_Crack" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "Collapse_Airspace" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "boss_fire_ruin" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "boss_ankelion" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<Sequence Name = "D22_airspace_crack_boss01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D22_airspace_crack_boss02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D22_airspace_crack_boss03" Moods = "Mute" Once ="0"/>
+
+
+	</Level>
+
+
+	<Level Name = "F98_Battle_Arena" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "bgm_F98_Battle_Arena" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+
+	</Level>
+
+
+
+	<Level Name = "F05_Evil_Desert" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "bgm_evil_desert_field" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "TOD" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "desert_mine" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "desert_battle_zone" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "desert_raid" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "mute" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "oasis" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "desert_voice" Once = "1"/>
+		<State Type = "0" Area = "8" Moods = "Arkrat_enemy" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "F05_Chimer_TarotCard" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Chimer_Wand" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Fly_Arrive" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Fly_Start" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_KenGriff_Meet" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Witness" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Barrier_Open_A" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Barrier_Open_A_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Barrier_Open_B" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F05_Devilhatchery" Moods = "Mute" Once ="0"/>
+
+
+	</Level>
+
+
+	<Level Name = "D06_Evil_Fortress" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "TOD" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "desert_mid_boss" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "desert_boss01" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "D06_dark_princess" Moods = "Mute" Once ="0"/>
+
+
+
+	</Level>
+
+
+	<Level Name = "F06_Fectura" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "1000000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "bgm_utran_island" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "desert_mid_boss" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "desert_boss02" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "F06_Boss" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F06_Open" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F06_S01_Boss_Long" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+
+	<Level Name = "D13_Hermit_Dungeon" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "bgm_hermit" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "desert_mid_boss" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "desert_boss03" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "D13_Boss" Moods = "Mute" Once ="0"/>
+
+	</Level>	
+
+
+	<Level Name = "P02_Parna_Bfield" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "acheron_main" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "acheron_underground" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "acheron_fall" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "env_fire_ruin" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "boss_fire_ruin" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "temple" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "boss_Kaleang" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "gstar_cut_dragon" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "7" Area = "0" Moods = "Battle_BGM_v02" Once = "0"/>
+		<State Type = "8" Area = "0" Moods = "boss_pvp_raid" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+
+	</Level>	
+
+
+	<Level Name = "F07_Elora_Sanctuary" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "1.5" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "elora_main" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "elora_raid" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "chaos_elves" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "elves_battle" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "elora_ambient" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "elgarden" Once = "0"/>
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "F07_Arrive" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Arrive_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Arrive_mid" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Demonic" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Demonic_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Start" Moods = "Mute" Once ="0"/>	
+		<Sequence Name = "F07_Twelve" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Twelve_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Udas_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Udas_01_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Udas_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Udas_02_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "F07_Udas_03" Moods = "Mute" Once ="0"/>	
+		<Sequence Name = "F07_Udas_03_low" Moods = "Mute" Once ="0"/>	
+
+	</Level>	
+
+
+	<Level Name = "F17_Wind_Canyon" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "1.5" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "bgm_crow_camp" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "elora_main" Once = "0"/>
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "F17_Demus_01" Moods = "Mute" Once ="0"/>
+
+
+
+
+	</Level>	
+
+
+	<Level Name = "D24_Hatchery" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "1.5" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "Rondo_castle_theme" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+
+
+	</Level>	
+
+
+
+	<Level Name = "D08_Forgotten_Shrine" Theme = "NED_BGM">
+		<Property NormalTime = "1.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_lostsanctuary" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "desert_mid_boss" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "desert_boss03" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "boss_yormuncant" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "boss_yormuncant_real" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "D08_Change" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D08_Change_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D08_Demonic" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D08_Demonic_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D08_Escape_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D08_Escape" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+
+	<Level Name = "D99_Infinite_Dungeon" Theme = "NED_BGM">
+		<Property NormalTime = "1.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "env_fire_ruin" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Central_Airspace_v02" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "boss_fire_ruin" Once = "0"/>
+                <State Type = "0" Area = "3" Moods = "Tumultuous_Land" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "halloween" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "acheron_fall" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "boss_Kaleang" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "knight_camp" Once = "0"/>
+		<State Type = "0" Area = "8" Moods = "parna_pirate_boss" Once = "0"/>
+                <State Type = "0" Area = "9" Moods = "christmas" Once = "0"/>
+		<State Type = "0" Area = "10" Moods = "parna_pirate_boss" Once = "0"/>
+		<State Type = "0" Area = "11" Moods = "boss_ankelion" Once = "0"/>
+                <State Type = "0" Area = "12" Moods = "light_wood" Once = "0"/>
+                <State Type = "0" Area = "13" Moods = "parna_pirate_theme" Once = "0"/>
+                <State Type = "0" Area = "14" Moods = "Rondo_named" Once = "0"/>
+                <State Type = "0" Area = "15" Moods = "Rondo_boss_non-lylical" Once = "0"/>
+                <State Type = "0" Area = "16" Moods = "Rabini_town" Once = "0"/>
+                <State Type = "0" Area = "17" Moods = "moor_red" Once = "0"/>
+                <State Type = "0" Area = "18" Moods = "dungeon_tower_32f_club" Once = "0"/>
+                <State Type = "0" Area = "19" Moods = "Battle_BGM_v02" Once = "0"/>
+                <State Type = "0" Area = "20" Moods = "gstar_cut_dragon" Once = "0"/>
+                <State Type = "0" Area = "21" Moods = "brag" Once = "0"/>
+                <State Type = "0" Area = "22" Moods = "boss_Kaleang_short" Once = "0"/>
+                <State Type = "0" Area = "23" Moods = "elora_raid" Once = "0"/>
+                <State Type = "0" Area = "24" Moods = "acheron_underground" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "D13_Boss" Moods = "Mute" Once ="0"/>
+
+	</Level>	
+<Level Name = "D23_Rabini_Town" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Rabini_town" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Mute" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+	</Level>
+
+<Level Name = "F97_PVP_Raid" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "boss_pvp_raid" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Mute" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+	</Level>
+
+<Level Name = "G01_GuildRoom" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "env_hk_castle_market" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+	</Level>
+
+<Level Name = "G02_GuildRoom" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "env_hk_castle_market" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+	</Level>
+
+<Level Name = "G03_GuildRoom" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "env_hk_castle_market" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+	</Level>
+
+
+<Level Name = "D26_Bragi_Mine" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Bragi02" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+	</Level>
+
+	<Level Name = "C02_Arkrat_Plain" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "1.5" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "Arkrat_main" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "boss_heretic" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "knight_camp" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "moor_red" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "moor_blue" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "Tumultuous_Land" Once = "0"/>
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "C02_ChimerHouse" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ChimerHouse_big" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ChimerHouse_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_Demonic_ch" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_Demonic_ch_big" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_Demonic_ch_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_Demonic_ch_mid" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_A" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_A_big" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_A_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_A_mid" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_B" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_B_big" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_B_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElderAtk_B_mid" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_ElorPrin" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "C02_Tower_A" Moods = "Mute" Once ="0"/>
+
+	</Level>	
+
+	<Level Name = "I01_DungeonLobby" Theme = "NED_BGM">
+		<Property NormalTime = "1.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000000000"/>
+		<State Type = "0" Area = "0" Moods = "DungeonLobby01" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "DungeonLobby02" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "DungeonLobby03" Once = "0"/>
+                <State Type = "0" Area = "3" Moods = "dungeon_hall_of_god_lobby" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+
+	</Level>
+
+	<Level Name = "D11_Revolt_Fortress" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_redrevolution" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "boss_heretic" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "boss_heretic" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "dungeon_lostsanctuary" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+
+	</Level>
+
+
+
+	<Level Name = "D97_fishing" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "HK_Ocean_theme_vol_down" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+
+	</Level>
+
+	<Level Name = "D12_Elder_Castle" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "80"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_eldercastle" Once = "0"/>
+		<State Type = "1" Area = "1" Moods = "gstar_cut_dragon" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "boss_heretic" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "D12_Elder_Change" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+
+	<Level Name = "F96_FellowFarm" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "fellowfarm" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+
+	</Level>
+
+	<Level Name = "T01_Idoll" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "10000000000"/>
+		<State Type = "0" Area = "0" Moods = "shiring_start" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "shiring_thame" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<Sequence Name = "t01_ShaRing_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "t01_ShaRing_02" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "t01_Magician" Moods = "Mute" Once ="0"/>
+
+	</Level>
+
+	<Level Name = "E01_Event_Mansion" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "event_ghost_mansion" Once = "0"/>
+                <State Type = "0" Area = "1" Moods = "Mute" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Mute" Once = "0"/>
+                <State Type = "0" Area = "1" Moods = "event_ghost_mansion_x-mas" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+
+	</Level>
+
+
+	<Level Name = "D98_pvp_arena" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_hall_of_god" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+	</Level>
+
+	<Level Name = "F08_Turimran_Valley" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "1.5" MuteTime = "2" Height = "100000000000000"/>
+		<State Type = "0" Area = "0" Moods = "Turimran_main" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Turimran_etildir_fortress" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Arkrat_enemy" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "Turimran_akran_forest" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "carad_pirates" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "Turimran_floating_island" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "Turimran_raid" Once = "0"/>
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "f08_arrive_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f08_princess_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f08_princess_01_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f08_princess_01_big" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f08_sarant_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f08_sarant_01_low" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "f08_sarant_01_big" Moods = "Mute" Once ="0"/>
+
+
+
+	</Level>
+
+	<Level Name = "D07_Alsas_Nest" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "-1"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_Alsas_Nest" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "dungeon_Alsas_Nest_boss" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "D07_kurodiun_01" Moods = "Mute" Once ="0"/>
+	</Level>
+
+<Level Name = "D96_Hadakan_Labyrinth" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_daily" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Mute" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Juwel" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+	</Level>
+
+<Level Name = "D95_Hastan_Training" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Mute" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "gstar_cut_dragon" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "Battle_BGM_v02" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "Turimran_akran_forest" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "shiring_thame" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "dungeon_daily" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "brag" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "parna_pirate_theme" Once = "0"/>
+		<State Type = "0" Area = "8" Moods = "boss_pvp_raid" Once = "0"/>
+		<State Type = "0" Area = "9" Moods = "dungeon_redrevolution" Once = "0"/>
+		<State Type = "0" Area = "10" Moods = "desert_mid_boss" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+	</Level>
+
+	<Level Name = "R01_Iyaduman_Secret_Altar" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "boss_yatuman" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+
+	</Level>
+
+<Level Name = "M01_Mine" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Juwel" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+	</Level>
+
+<Level Name = "M02_Mine" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Juwel" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+	</Level>
+
+<Level Name = "M03_Mine" Theme = "NED_BGM">
+		<Property NormalTime = "3.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "Juwel" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+	</Level>
+
+<Level Name = "E02_Xmasdungeon" Theme = "NED_BGM">
+		<Property NormalTime = "0.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "-1"/>
+		<State Type = "0" Area = "0" Moods = "christmas2" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Mute" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<Sequence Name = "e02_success" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "e02_fail" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "e02_enter" Moods = "Mute" Once ="0"/>
+		<Actor ID = "E_e02_santarab_02" StartTime = "11.0" Area= "-1"  Moods = "dungeon_x-mas" adoveType = ""/>
+	</Level>
+
+<Level Name = "D94_Infinite_Party" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "-1"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_hall_of_god_lobby" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "dungeon_eldercastle" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "boss_Kaleang" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "dungeon_lostsanctuary" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "boss_yormuncant_real" Once = "0"/>
+		<State Type = "0" Area = "5" Moods = "dungeon_Alsas_Nest" Once = "0"/>
+		<State Type = "0" Area = "6" Moods = "dungeon_daily" Once = "0"/>
+		<State Type = "0" Area = "7" Moods = "dungeon_redrevolution" Once = "0"/>
+		<State Type = "0" Area = "8" Moods = "dungeon_Alsas_Nest_boss" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+	</Level>
+	
+<Level Name = "D88_Turimran_Next" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "-1"/>
+		<State Type = "0" Area = "0" Moods = "elves_battle" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Arkrat_enemy" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "dungeon_Alsas_Nest_boss" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "boss_yormuncant" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "Turimran_raid" Once = "0"/>
+		<Sequence Name = "D88_ElloraStatue" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D88_LastRoom" Moods = "Mute" Once ="0"/>
+	</Level>
+
+
+	<Level Name = "FR00_Racing_Lobby" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "30"/>
+		<State Type = "0" Area = "0" Moods = "HK_Ocean_theme" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+
+	</Level>
+	
+	
+	<Level Name = "FR01_Racing_Pasture" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "3000000000000"/>
+		<State Type = "0" Area = "0" Moods = "bgm_F98_Battle_Arena" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+
+	</Level>
+		
+	
+	<Level Name = "FR02_Racing_Canyon" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "3000000000000"/>
+		<State Type = "0" Area = "0" Moods = "dungeon_daily" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+
+	</Level>
+
+    <Level Name = "D88_Turimran_Next" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "-1"/>
+		<State Type = "0" Area = "0" Moods = "elves_battle" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "Arkrat_enemy" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "dungeon_Alsas_Nest_boss" Once = "0"/>
+		<State Type = "0" Area = "3" Moods = "boss_yormuncant" Once = "0"/>
+		<State Type = "0" Area = "4" Moods = "Turimran_raid" Once = "0"/>
+		<Sequence Name = "D88_ElloraStatue" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "D88_LastRoom" Moods = "Mute" Once ="0"/>
+	</Level>
+	
+	<Level Name = "F10_Magmapora" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "3000000000000"/>
+	    <State Type = "0" Area = "0" Moods = "Dark_Wood" Once = "0"/> <!-- 전체 bgm (붉은숲 포함)-->
+	    <State Type = "0" Area = "1" Moods = "elves_battle" Once = "0"/> <!-- 폐쇄된 광산 -->
+	    <State Type = "0" Area = "2" Moods = "Magmafora" Once = "0"/> <!-- 붉은 용광로 마을 -->
+	    <State Type = "0" Area = "3" Moods = "Sansurps_Ranch_v02_no_wolf" Once = "0"/> <!-- 환영의 숲 -->
+	    <State Type = "0" Area = "4" Moods = "elora_raid" Once = "0"/> <!-- 봉인된 신전 -->
+		<State Type = "1" Area = "0" Moods = "gstar_flight_test" Once = "0"/>
+		<State Type = "3" Area = "0" Moods = "gstar_taiming_test" Once = "0"/>
+		<State Type = "5" Area = "0" Moods = "ex_die" Once = "0"/>
+		<State Type = "6" Area = "0" Moods = "gstar_battle_test" Once = "0"/>
+		<State Type = "9" Area = "0" Moods = "Pet_capture" Once = "0"/>
+		<!-- 컷신 중 bgm 종료 -->
+		<Sequence Name = "c01_move_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_fellow_01" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "c01_fly_arrive" Moods = "Mute" Once ="0"/>
+	</Level>
+	
+	<Level Name = "d27_abandoned_mine" Theme = "NED_BGM">
+		<Property NormalTime = "2.0" BattleStartTime = "1.5" BattleEndTime = "10" AreaTime = "1" DeadTime = "2" MuteTime = "2" Height = "3000000000000"/>
+		<State Type = "0" Area = "0" Moods = "D27_abandoned_mine" Once = "0"/>
+		<State Type = "0" Area = "1" Moods = "dungeon_Alsas_Nest_boss" Once = "0"/>
+		<State Type = "0" Area = "2" Moods = "D27_abandoned_mine" Once = "0"/>
+		<Sequence Name = "Boss_Entrance" Moods = "Mute" Once ="0"/>
+		<Sequence Name = "Boss_Kill" Moods = "Mute" Once ="0"/>
+	</Level>
+
+</BGM>

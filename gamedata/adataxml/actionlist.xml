@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<!-- edited with XMLSpy v2006 sp2 U (http://www.altova.com) by jdk7613 (EMBRACE) -->
+<!-- UseOnRide : 0:비탑승에서만 사용가능[기본값] / 1:탑승시에만 사용가능 / 2:모두 사용가능 -->
+<!-- PassiveToggle : 0:패시브 토글 아님[기본값] / 1:패시브 토글임 -->
+<!-- bCostume : false : 코스튬 아님[기본] / true : 코스튬 용 이모션 --> 
+<!-- bDescTooltip : false : 코스튬 아님[기본] / true : 코스튬 용 이모션 --> 
+<!-- ani_0 가 기본. 추가하는 부분은 ani+_1 _2 _3... 으로 추가됩니당 --> 
+<ActionList>
+	<ActionType type="normal">
+		<!--<Action index="Looting" icon="Icon_300000028" ani_0="" UseOnRide="2"/>-->
+		<Action index="BattleOrNoBattle" icon="Icon_300000035" ani_0="" UseOnRide="2"/>
+		<Action index="WalkOrRun" icon="Icon_300000003" ani_0="" UseOnRide="2"/>
+		<Action index="CreatureRide" icon="Icon_013000007" ani_0="" UseOnRide="2" bAddActionUI="false"/>
+		<Action index="SitOrStand" icon="Icon_300000045" ani_0="" UseOnRide="0"/>
+		<!--<Action index="Change2Magicstone" icon="Icon_300000017" ani_0="" UseOnRide="0"/>-->
+	</ActionType>
+	<ActionType type="community">
+		<Action index="InviteToParty" strkey="partyinvite_nospace" icon="Icon_300000040" ani_0="" UseOnRide="2"/>
+		<Action index="RequestBattle" strkey="duelinvite_nospace" icon="Icon_300000004" ani_0="" UseOnRide="2"/>
+		<Action index="RequestTrade" strkey="tradeinvite_nospace" icon="Icon_300000001" ani_0="" UseOnRide="2"/>
+	</ActionType>
+	<ActionType type="emotion">
+		<Action index="Win" icon="Icon_300000026" strkey="emotion_win" ani_0="00" bLoopani="false" UseOnRide="0"/>
+		<Action index="Lose" icon="Icon_300000041" strkey="emotion_lose" ani_0="01" bLoopani="false" UseOnRide="0"/>
+		<Action index="Confession" icon="Icon_300000006" strkey="emotion_confession" ani_0="02" bLoopani="false" UseOnRide="0"/>
+		<Action index="Surprise" icon="Icon_300000010" strkey="emotion_surprise" ani_0="03" bLoopani="false" UseOnRide="0"/>
+		<Action index="Charge" icon="Icon_300000012" strkey="emotion_charge" ani_0="04" bLoopani="false" UseOnRide="0"/>
+		<Action index="Smile" icon="Icon_300000032" strkey="emotion_smile" ani_0="09" bLoopani="false" bDescTooltip = "true" UseOnRide="2"/>
+		<Action index="Cheerup" icon="Icon_300000043" strkey="emotion_cheerup" ani_0="10" bLoopani="false" UseOnRide="0"/>
+		<Action index="Refuse" icon="Icon_300000002" strkey="emotion_refuse" ani_0="15" bLoopani="false" bDescTooltip = "true" UseOnRide="2"/>
+		<Action index="Applause" icon="Icon_300000018" strkey="emotion_applause" ani_0="17" bLoopani="false" bDescTooltip = "true" UseOnRide="2"/>
+		<Action index="Affirmation" icon="Icon_300000009" strkey="emotion_affirmation" ani_0="24" bLoopani="false" UseOnRide="0"/>
+		<Action index="Sad" icon="Icon_300000031" strkey="emotion_sad" ani_0="08" bLoopani="false" bDescTooltip = "true" UseOnRide="2"/>
+		<Action index="Sneer" icon="Icon_300000036" strkey="emotion_sneer" ani_0="28" bLoopani="false" bDescTooltip = "true" UseOnRide="2"/>
+		<Action index="yell" icon="Icon_300000027" strkey="emotion_yell" ani_0="07" bLoopani="false" bDescTooltip = "true" UseOnRide="2"/>
+		<Action index="penalty" icon="Icon_300000020" strkey="emotion_penalty" ani_0="13" bLoopani="false" UseOnRide="0"/>
+		<Action index="pushup" icon="Icon_300000021" strkey="emotion_pushup" ani_0="14" bLoopani="false" UseOnRide="0"/>
+		<Action index="beg" icon="Icon_300000016" strkey="emotion_beg" ani_0="22" bLoopani="false" UseOnRide="0"/>
+		<Action index="greeting" icon="Icon_300000024" strkey="emotion_greeting" ani_0="06" bLoopani="false" UseOnRide="0"/>
+		<Action index="CostumeAni" icon="Icon_300000056" strkey="emotion_costumeani" ani_0="30" ani_1="31" ani_2="32" ani_3 = "33" ani_4 ="34" ani_5 ="35" ani_6 ="36" bLoopani="true" bCostume ="true" bDescTooltip = "true" UseOnRide="0"/>
+  </ActionType>
+  <ActionType type="token">
+    <Action index="DeleteToken" icon="Icon_300000055" ani_0="" UseOnRide="2"/>
+    <Action index="NumberOne" icon="Icon_300000046" ani_0="" UseOnRide="2"/>
+    <Action index="NumberTwo" icon="Icon_300000047" ani_0="" UseOnRide="2"/>
+    <Action index="NumberThree" icon="Icon_300000048" ani_0="" UseOnRide="2"/>
+    <Action index="ShapeShield" icon="Icon_300000049" ani_0="" UseOnRide="2"/>
+    <Action index="ShapeSword" icon="Icon_300000050" ani_0="" UseOnRide="2"/>
+    <Action index="ShapeCross" icon="Icon_300000051" ani_0="" UseOnRide="2"/>
+    <Action index="ShapeSleep" icon="Icon_300000052" ani_0="" UseOnRide="2"/>
+    <Action index="ShapeDownarrow" icon="Icon_300000053" ani_0="" UseOnRide="2"/>
+    <Action index="SymbolForbid" icon="Icon_300000054" ani_0="" UseOnRide="2"/>
+  </ActionType>
+</ActionList>

@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<!-- edited with XMLSpy v2006 sp2 U (http://www.altova.com) (EMBRACE) 
+  //ChatTabType의 경우 child ChatTextType항목이 없으면 디폴트로 사용안하는 탭이다
+  //ChatTextType항목이 child로 추가될 경우에는 디폴트로 사용하는 탭이다
+  //str_local_key는 탭의 이름이 될 로컬스트링을 구할 키값이다
+-->
+<ChatDefaultInfo>
+  <DefaultChatGroupType>
+    <Type type="Chat" bEnable="true"/>
+    <Type type="Channel" bEnable="true"/>
+    <Type type="My_Battle" bEnable="true"/>
+    <Type type="ChatSystem" bEnable="true"/>
+  </DefaultChatGroupType>
+  <ChatTabTypeList>
+    <Type type="ChatAll" str_local_key="all"><!--전체-->
+      <ChatTextType type="Normal"/>
+      <ChatTextType type="MSG_Emotion"/>
+      <ChatTextType type="Normal_Fellow"/>
+      <ChatTextType type="Zone"/>
+      <ChatTextType type="WhisperGet"/>
+      <ChatTextType type="WhisperSend"/>
+      <!--<ChatTextType type="Normal_FNPC"/>
+      <ChatTextType type="Normal_ENPC"/>-->
+      <ChatTextType type="Party"/>
+      <ChatTextType type="Guild"/>
+	  <ChatTextType type="battalion"/>
+	  <ChatTextType type="battalioncommand"/>
+      <ChatTextType type="MSG_Notice_Guild"/>
+      <ChatTextType type="Alience"/>
+      <ChatTextType type="MSG_Notice_Alience"/>
+      <ChatTextType type="Channel_Server"/>
+      <ChatTextType type="Channel_Trade"/>
+      <ChatTextType type="Channel_Party"/>
+	  <!--<ChatTextType type="MSG_Battle"/>-->
+      <!--<ChatTextType type="MSG_Battle_My_Send_Action"/>
+      <ChatTextType type="MSG_Battle_My_Send_AddEffect"/>
+      <ChatTextType type="MSG_Battle_My_Get_Action"/>
+      <ChatTextType type="MSG_Battle_My_Get_AddEffect"/>-->
+      <ChatTextType type="MSG_Notice_GM"/>
+      <ChatTextType type="MSG_Notice_Game"/>
+      <ChatTextType type="MSG_Info_Game"/>
+      <ChatTextType type="MSG_Info_Error"/>
+      <ChatTextType type="MSG_Info_Fellow"/>
+      <ChatTextType type="MSG_Action_Collection"/>
+      <ChatTextType type="MSG_Action_Production"/>
+      <ChatTextType type="MSG_Death_My"/>
+      <ChatTextType type="MSG_Death_MyFellow"/>
+      <ChatTextType type="MSG_Death_Party"/>
+      <ChatTextType type="MSG_Death_PartyFellow"/>
+      <ChatTextType type="MSG_Death_NPC"/>
+      <ChatTextType type="MSG_Death_Enemy"/>
+      <ChatTextType type="MSG_Gain_EXP"/>
+      <ChatTextType type="MSG_Gain_Gold"/>
+      <ChatTextType type="MSG_Gain_Item"/>
+    </Type>
+    <Type type="ChatGeneral" str_local_key="general">
+      <!--일반-->
+      <ChatTextType type="Normal"/>
+      <ChatTextType type="MSG_Emotion"/>
+      <ChatTextType type="Zone"/>
+      <ChatTextType type="WhisperGet"/>
+      <ChatTextType type="WhisperSend"/>
+      <ChatTextType type="Normal_FNPC"/>
+      <ChatTextType type="Normal_ENPC"/>
+      <ChatTextType type="MSG_Notice_GM"/>
+      <ChatTextType type="MSG_Notice_Game"/>
+      <ChatTextType type="MSG_Info_Game"/>
+      <ChatTextType type="MSG_Info_Error"/>
+      <ChatTextType type="MSG_Info_Fellow"/>
+      <ChatTextType type="MSG_Action_Collection"/>
+      <ChatTextType type="MSG_Action_Production"/>
+      <ChatTextType type="MSG_Death_My"/>
+      <ChatTextType type="MSG_Death_Enemy"/>
+      <ChatTextType type="MSG_Gain_EXP"/>
+      <ChatTextType type="MSG_Gain_Gold"/>
+      <ChatTextType type="MSG_Gain_Item"/>
+    </Type>
+    <Type type="ChatExtend_1" str_local_key="party">
+	  <!--파티-->
+      <ChatTextType type="WhisperGet"/>
+      <ChatTextType type="WhisperSend"/>
+	  <ChatTextType type="Party"/>
+      <ChatTextType type="Guild"/>
+      <ChatTextType type="MSG_Notice_Guild"/>
+      <ChatTextType type="Alience"/>
+      <ChatTextType type="MSG_Notice_Alience"/>
+    </Type>
+    <Type type="ChatExtend_2" str_local_key="battle">
+      <!--전투-->
+	  <ChatTextType type="MSG_Battle"/>
+      <ChatTextType type="MSG_Death_My"/>
+      <ChatTextType type="MSG_Death_MyFellow"/>
+      <ChatTextType type="MSG_Death_Party"/>
+      <ChatTextType type="MSG_Death_PartyFellow"/>
+      <ChatTextType type="MSG_Death_NPC"/>
+      <ChatTextType type="MSG_Death_Enemy"/>
+    </Type>
+    <Type type="ChatExtend_3" str_local_key="trade">
+	<!--거래-->
+    </Type>
+
+    <Type type="ChatExtend_4" str_local_key="Extend_4">
+    </Type>
+
+    <Type type="ChatExtend_5" str_local_key="Extend_5">
+    </Type>
+
+    <Type type="ChatExtend_6" str_local_key="Extend_6">
+    </Type>
+
+    <Type type="ChatExtend_7" str_local_key="Extend_7">
+    </Type>
+
+    <Type type="ChatExtend_8" str_local_key="Extend_8">
+    </Type>
+  </ChatTabTypeList> 
+  <DefaultChatTextTypeList>
+    <ChatTextType type="Normal"/>
+  </DefaultChatTextTypeList>
+  <ChatTextTypeList>
+    <Type type="Normal" color_type="Normal" parent_key="Chat"/>
+    <Type type="MSG_Emotion" color_type="Emotion" parent_key="Chat"/>
+    <Type type="Normal_Fellow" color_type="Fellow" parent_key="Chat"/>
+    <Type type="Zone" color_type="Channel" parent_key="Chat"/>
+    <Type type="WhisperGet" color_type="Whisper" parent_key="Chat"/>
+    <Type type="WhisperSend" color_type="Whisper" parent_key="Chat"/>
+    <Type type="Normal_FNPC" color_type="FNPC" parent_key="Chat"/>
+    <Type type="Normal_ENPC" color_type="ENPC" parent_key="Chat"/>
+    <Type type="Party" color_type="Party" parent_key="Chat"/>
+    <Type type="Guild" color_type="Guild" parent_key="Chat"/>
+    <Type type="MSG_Notice_Guild" color_type="Guild" parent_key="Chat"/>
+    <Type type="Alience" color_type="Alience" parent_key="Chat"/>
+    <Type type="MSG_Notice_Alience" color_type="Alience" parent_key="Chat"/>
+    <Type type="Channel_Server" color_type="Channel" parent_key="Channel"/>
+    <Type type="Channel_Trade" color_type="Channel" parent_key="Channel"/>
+    <Type type="Channel_Party" color_type="Channel" parent_key="Channel"/>
+	<Type type="MSG_Battle" color_type="Battle_Send" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_My_Send_Action" color_type="Battle_Send" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_My_Send_AddEffect" color_type="Battle_Send" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_My_Get_Action" color_type="Battle_Receive" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_My_Get_AddEffect" color_type="Battle_Receive" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_MyFellow_Send_Action" color_type="Battle_Send" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_MyFellow_Send_AddEffect" color_type="Battle_Send" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_MyFellow_Get_Action" color_type="Battle_Receive" parent_key="My_Battle"/>
+    <Type type="MSG_Battle_MyFellow_Get_AddEffect" color_type="Battle_Receive" parent_key="My_Battle"/>
+    <Type type="MSG_Notice_GM" color_type="Notice" parent_key="ChatSystem"/>
+    <Type type="MSG_Notice_Game" color_type="Notice" parent_key="ChatSystem"/>
+    <Type type="MSG_Info_Game" color_type="GameInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Info_Error" color_type="GameInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Info_Fellow" color_type="GameInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Action_Collection" color_type="GameInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Action_Production" color_type="GameInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Death_My" color_type="DeathInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Death_MyFellow" color_type="DeathInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Death_Party" color_type="DeathInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Death_PartyFellow" color_type="DeathInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Death_NPC" color_type="DeathInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Death_Enemy" color_type="DeathInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Gain_EXP" color_type="GetInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Gain_Gold" color_type="GetInfo" parent_key="ChatSystem"/>
+    <Type type="MSG_Gain_Item" color_type="GetInfo" parent_key="ChatSystem"/>
+  </ChatTextTypeList>
+  <ChatOptionMenuList><!--아이디를 기준으로 UI에서 트리가 구성된다. 전체 아이디는 유일하게 구성-->
+    <Root>
+      <LockChatUI str_local_key="LockChatUI" bTabProperty="false" bHideMenu="true"/>    <!--채팅창잠금-->
+      <InitChatUI str_local_key="InitChatUI" bTabProperty="false" bHideMenu="false"/>    <!--채팅창초기화-->
+      <AddTab str_local_key="AddTab" bTabProperty="false" bHideMenu="false"/>    <!--탭추가-->
+      <RenameTab str_local_key="RenameTab" bTabProperty="true" bHideMenu="false"/>    <!--탭이름변경-->
+      <DeleteTab str_local_key="DeleteTab" bTabProperty="true" bHideMenu="false"/>    <!--탭삭제-->
+      <InitTabText str_local_key="InitTabText" bTabProperty="true" bHideMenu="false"/>    <!--탭내용삭제-->
+    </Root>  
+  </ChatOptionMenuList>
+   <ChatInputMenuList><!--아이디를 기준으로 UI에서 트리가 구성된다. 전체 아이디는 유일하게 구성-->
+      <Root>
+        <LocalChat chattype="Local"/>    <!--일반-->
+        <ZoneChat chattype="Zone"/>    <!--외치기-->
+        <WhisperChat chattype="Whisper"/>    <!--귓속말-->
+        <PartyChat chattype="Party"/>    <!--파티-->   
+		<!--<GuildChat chattype="Guild"/>-->    <!--길드-->
+        <!--<ChannelServerChat chattype="Server"/>-->    <!--서버채널-->
+        <!--<ChannelPartyChat chattype="FindParty"/>-->    <!--파티채널-->
+        <!--<ChannelTrade chattype="Trade"/>-->    <!--거래채널-->
+		 <Toggle>    <!--토글-->
+          <Toggle_Local color_type="Normal" chattype="Local" bHideMenu="false"/> <!--일반-->
+          <Toggle_Zone color_type="Channel" chattype="Zone" bHideMenu="false"/> <!--외치기-->
+          <Toggle_Whisper color_type="Whisper" chattype="Whisper" bHideMenu="false"/> <!--귓속말-->
+          <Toggle_Party color_type="Party" chattype="Party" bHideMenu="false"/> <!--파티-->
+          <!--<Toggle_Guild color_type="Guild" chattype="Guild" bHideMenu="false"/>-->  <!--길드-->
+          <!--<Toggle_ChannelServer color_type="Channel" chattype="Server" bHideMenu="false"/>-->  <!--서버채널-->
+          <!--<Toggle_ChannelTrade color_type="Channel" chattype="Trade" bHideMenu="false"/>-->  <!--거래채널-->
+          <!--<Toggle_ChannelParty color_type="Channel" chattype="FindParty" bHideMenu="false"/>-->  <!--파티채널-->
+        </Toggle>
+      </Root>  
+  </ChatInputMenuList>
+</ChatDefaultInfo>
+	

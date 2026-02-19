@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<DIALOG_LIST>
+    <DIALOG did="1" title="dialog_1_title" text="dialog_1_text">
+        <ANSWER_LIST>
+            <ANSWER answer_type="SHOP" param1="n_02_0_0026_0000" text="dialog_1_answer_0_text" />
+        </ANSWER_LIST>
+    </DIALOG>
+</DIALOG_LIST>

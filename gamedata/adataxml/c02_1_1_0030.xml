@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<QuestData>
+    <Info quest_type="sub" contents_level="0" filed_at_zonechange="0" quest_name="[파티] 존재하지 않는 것" tid="c02_1_1_0030" category_map="map_c02" begin_cutscene="" accomplish_cutscene="" finish_cutscene="" begin_scenario_id="" finish_scenario_id="" ignore_start_npc_dist="0" ignore_finish_npc_dist="0" start_npc_ani="" finish_npc_ani="" start_sound="hum_gm1_com_08" finish_sound="" />
+    <show_actor_item add_show_actor_item="" del_show_actor_item_request="" add_show_actor_item_accomplish="" del_show_actor_item_accomplish="" add_show_actor_item_finish="" del_show_actor_item_finish="" />
+    <Occur>
+        <OccurType occur_type="npc" occur_id="n_c02_2_0033" occur_item_return="1" />
+        <AddOccurTerms condition="Invalid" recid="*" level="0" />
+        <OccurTerms check_level_or_prequest="0">
+            <Level level="57" max_level="1000" difficulty_level="59" check_difficulty_level="true" />
+            <Class warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+            <Gender male="0" female="0" />
+        </OccurTerms>
+    </Occur>
+    <Finish actor_id="n_c02_2_0033" finish_str_type="-1" />
+    <Option repeat="none" repeat_count="0" no_give_up="0" party_joint="1" party_link="1" party_count="0" limit_time="0" auto_request_for_link="1" indun_only="0" quest_fail="0" quest_nRubyCnt="0" ps_quest_nRubyCnt="0" />
+    <MissionList>
+        <GatherItemMissionList other_party_share="0">
+            <Info item_id="qu_0_0_0680" show_count="true" max_count="12" return_giveup="true" return="true" mission_str_type="217" share_mission_monster="0" share_mission_min_damage_rate="0">
+                <ActorList>
+                    <Actor actor_id="e_c02_immosoldi_1" />
+                    <Actor actor_id="e_c02_immomagi_1" />
+                </ActorList>
+            </Info>
+        </GatherItemMissionList>
+    </MissionList>
+    <StartItem />
+    <Reward exp="0" money="0" foothold_point="0" trust_point="0" />
+    <DropItemList rate="100.000000">
+        <Info actor_id="e_c02_immosoldi_1">
+            <ItemInfo item_id="qu_0_0_0680" rate="80.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+        <Info actor_id="e_c02_immomagi_1">
+            <ItemInfo item_id="qu_0_0_0680" rate="80.000000" return_giveup="true" return="true" warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+        </Info>
+    </DropItemList>
+</QuestData>

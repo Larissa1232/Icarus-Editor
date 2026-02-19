@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<CHAT_DATA>
+	<!-- 채팅 도배 방지 -->
+	<DEFAULT_PAINT_CHAT>
+			<TEXT_TYPE zoneTime = "5"/>
+	</DEFAULT_PAINT_CHAT>
+	<!-- 기본 채팅 종류 -->
+	<DEFAULT_TEXT_TYPES>
+			<TEXT_TYPE name="chatgeneral"							colorkey="Normal" enabled="true" />
+			<TEXT_TYPE name="msg_emotion"							colorkey="Emotion" enabled="true" />
+			<TEXT_TYPE name="normal_fellow"							colorkey="Fellow" enabled="true" />
+			<TEXT_TYPE name="zone"									colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="whisperget"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="whispersend"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="normal_fnpc"							colorkey="FNPC" enabled="true" />
+			<TEXT_TYPE name="normal_enpc"							colorkey="ENPC" enabled="true" />
+			<TEXT_TYPE name="party"									colorkey="Party" enabled="true" />
+			<TEXT_TYPE name="guild"									colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="msg_notice_guild"						colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="alience"								colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="msg_notice_alience"					colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="guild_union"							colorkey="GuildUnion" enabled="true" />
+			<TEXT_TYPE name="militia"	  							colorkey="Militia" enabled="true" />
+			<TEXT_TYPE name="battalion"								colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="battalioncommand"						colorkey="BattalionCommand" enabled="true" />
+			<TEXT_TYPE name="server"								colorkey="Server" enabled="true" />
+			<TEXT_TYPE name="channel_server"						colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="channel_trade"							colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="channel_party"							colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="msg_battle"							colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_send_action"				colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_send_addeffect"			colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_get_action"				colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_get_addeffect"			colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_send_action"		colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_send_addeffect"	colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_get_action"		colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_get_addeffect"		colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm"							colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm_zone"					colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_game"						colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_info_game"							colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_error" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_fellow" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_collection" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_production" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_my" 							colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_myfellow" 					colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_party" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_partyfellow" 				colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_npc" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_enemy" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_exp" 							colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_gold" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_item" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_cash_shouting" 						colorkey="CashShouting" enabled="true" />
+	</DEFAULT_TEXT_TYPES>
+	<OPTION_GROUPS>
+		<!-- 채팅 -->
+		<GROUP name="chat" enabled="true" >
+			<TEXT_TYPE name="chatgeneral"							colorkey="Normal" enabled="true" />
+			<TEXT_TYPE name="msg_emotion"							colorkey="Emotion" enabled="true" />
+			<TEXT_TYPE name="normal_fellow"							colorkey="Fellow" enabled="true" />
+			<TEXT_TYPE name="zone"									colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="whisperget"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="whispersend"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="normal_fnpc"							colorkey="FNPC" enabled="true" />
+			<TEXT_TYPE name="normal_enpc"							colorkey="ENPC" enabled="true" />
+			<TEXT_TYPE name="party"									colorkey="Party" enabled="true" />
+			<TEXT_TYPE name="guild"									colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="msg_notice_guild"						colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="alience"								colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="msg_notice_alience"					colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="guild_union"							colorkey="GuildUnion" enabled="true" />
+			<TEXT_TYPE name="militia"	  							colorkey="Militia" enabled="true" />
+			<TEXT_TYPE name="battalion"								colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="battalioncommand"						colorkey="BattalionCommand" enabled="true" />
+			<TEXT_TYPE name="msg_cash_shouting"						colorkey="CashShouting" enabled="true" />
+		</GROUP>
+		<!-- 채널 -->
+		<GROUP name="channel" enabled="true" >
+			<TEXT_TYPE name="channel_server"						colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="channel_trade"							colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="channel_party"							colorkey="Channel" enabled="true" />
+		</GROUP>
+		<!-- 전투 -->
+		<GROUP name="my_battle" enabled="true" >
+			<TEXT_TYPE name="msg_battle"							colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_send_action"				colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_send_addeffect"			colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_get_action"				colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_get_addeffect"			colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_send_action"		colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_send_addeffect"	colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_get_action"		colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_get_addeffect"		colorkey="Battle_Receive" enabled="true" />
+		</GROUP>
+		<!-- 시스템 -->
+		<GROUP name="chatsystem" enabled="true" >
+			<TEXT_TYPE name="msg_notice_gm"							colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm_zone"					colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_game"						colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_info_game"							colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_error" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_fellow" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_collection" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_production" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_my" 							colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_myfellow" 					colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_party" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_partyfellow" 				colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_npc" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_enemy" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_exp" 							colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_gold" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_item" 						colorkey="GetInfo" enabled="true" />
+		</GROUP>
+	</OPTION_GROUPS>
+	<!-- 새 탭 초기화 값?-->
+	<DEFAULT_CHAT_TAB_NEW>
+		<TAB name="" labelKey="" isDefaultTab="false" enabledSplit="true" enabledDeleteOption="true" >
+			<TEXT_TYPE name="chatgeneral"							colorkey="Normal" enabled="true" />
+			<TEXT_TYPE name="msg_emotion"							colorkey="Emotion" enabled="true" />
+			<TEXT_TYPE name="zone"									colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="whisperget"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="whispersend"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="normal_fnpc"							colorkey="FNPC" enabled="true" />
+			<TEXT_TYPE name="normal_enpc"							colorkey="ENPC" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm"							colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm_zone"					colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_game"						colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_info_game"							colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_error" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_fellow" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_collection" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_production" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_my" 							colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_enemy" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_exp" 							colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_gold" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_item" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="battalion"								colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="battalioncommand"						colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="msg_cash_shouting" 					colorkey="CashShouting" enabled="true" />
+		</TAB>
+	</DEFAULT_CHAT_TAB_NEW>
+	<!-- 탭 최초 설정 -->
+	<DEFAULT_CHAT_TAB>
+		<TAB name="ChatAll" labelKey="all" isDefaultTab="true" enabledSplit="false" enabledDeleteOption="false" >
+			<TEXT_TYPE name="chatgeneral"							colorkey="Normal" enabled="true" />
+			<TEXT_TYPE name="msg_emotion"							colorkey="Emotion" enabled="true" />
+			<TEXT_TYPE name="normal_fellow"							colorkey="Fellow" enabled="true" />
+			<TEXT_TYPE name="zone"									colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="whisperget"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="whispersend"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="normal_fnpc"							colorkey="FNPC" enabled="true" />
+			<TEXT_TYPE name="normal_enpc"							colorkey="ENPC" enabled="true" />
+			<TEXT_TYPE name="party"									colorkey="Party" enabled="true" />
+			<TEXT_TYPE name="guild"									colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="msg_notice_guild"						colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="alience"								colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="msg_notice_alience"					colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="guild_union"							colorkey="GuildUnion" enabled="true" />
+			<TEXT_TYPE name="militia"	  							colorkey="Militia" enabled="true" />
+			<TEXT_TYPE name="battalion"								colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="battalioncommand"						colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="channel_server"						colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="channel_trade"							colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="channel_party"							colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm"							colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm_zone"					colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_game"						colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_info_game"							colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_error" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_fellow" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_collection" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_production" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_my" 							colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_myfellow" 					colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_party" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_partyfellow" 				colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_npc" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_enemy" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_exp" 							colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_gold" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_item" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_cash_shouting" 					colorkey="CashShouting" enabled="true" />
+			<TEXT_TYPE name="server"								colorkey="Server" enabled="true" />
+		</TAB>
+		<TAB name="ChatGeneral" labelKey="general" isDefaultTab="true" enabledSplit="false" enabledDeleteOption="false" >
+			<TEXT_TYPE name="chatgeneral"							colorkey="Normal" enabled="true" />
+			<TEXT_TYPE name="msg_emotion"							colorkey="Emotion" enabled="true" />
+			<TEXT_TYPE name="zone"									colorkey="Channel" enabled="true" />
+			<TEXT_TYPE name="whisperget"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="whispersend"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="normal_fnpc"							colorkey="FNPC" enabled="true" />
+			<TEXT_TYPE name="normal_enpc"							colorkey="ENPC" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm"							colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_gm_zone"					colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_notice_game"						colorkey="Notice" enabled="true" />
+			<TEXT_TYPE name="msg_info_game"							colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_error" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_info_fellow" 						colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_collection" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_action_production" 				colorkey="GameInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_my" 							colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_death_enemy" 						colorkey="DeathInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_exp" 							colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_gold" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_gain_item" 						colorkey="GetInfo" enabled="true" />
+			<TEXT_TYPE name="msg_cash_shouting" 					colorkey="CashShouting" enabled="true" />
+		</TAB>
+		<TAB name="ChatExtend_1" labelKey="party" isDefaultTab="true" enabledSplit="true" enabledDeleteOption="true" >
+			<TEXT_TYPE name="whisperget"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="whispersend"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="party"									colorkey="Party" enabled="true" />
+			<TEXT_TYPE name="guild"									colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="msg_notice_guild"						colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="alience"								colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="msg_notice_alience"					colorkey="Alience" enabled="true" />
+			<TEXT_TYPE name="guild_union"							colorkey="GuildUnion" enabled="true" />
+			<TEXT_TYPE name="militia"	  							colorkey="Militia" enabled="true" />
+			<TEXT_TYPE name="battalion"								colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="battalioncommand"						colorkey="Battalion" enabled="true" />
+			<TEXT_TYPE name="msg_cash_shouting"						colorkey="CashShouting" enabled="true" />
+		</TAB>
+		<TAB name="ChatExtend_2" labelKey="battle" isDefaultTab="true" enabledSplit="true" enabledDeleteOption="true" >
+			<TEXT_TYPE name="battalioncommand"						colorkey="BattalionCommand" enabled="true" />
+			<TEXT_TYPE name="msg_battle"							colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_send_action"				colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_send_addeffect"			colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_get_action"				colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_my_get_addeffect"			colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_send_action"		colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_send_addeffect"	colorkey="Battle_Send" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_get_action"		colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_battle_myfellow_get_addeffect"		colorkey="Battle_Receive" enabled="true" />
+			<TEXT_TYPE name="msg_cash_shouting"						colorkey="CashShouting" enabled="true" />
+		</TAB>
+		<TAB name="ChatExtend_3" labelKey="server" isDefaultTab="true" enabledSplit="false" enabledDeleteOption="false" >			
+			<TEXT_TYPE name="whisperget"							colorkey="Whisper" enabled="true" />
+			<TEXT_TYPE name="whispersend"							colorkey="Whisper" enabled="true" />			
+			<TEXT_TYPE name="guild"									colorkey="Guild" enabled="true" />
+			<TEXT_TYPE name="server"								colorkey="Server" enabled="true" />
+		</TAB>
+	</DEFAULT_CHAT_TAB>
+</CHAT_DATA>

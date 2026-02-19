@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<QuestData>
+    <Info quest_type="sub" contents_level="0" filed_at_zonechange="0" quest_name="ev_9_1_0826_07_title" tid="ev_9_1_0826_07" category_map="map_f02" begin_cutscene="" accomplish_cutscene="" finish_cutscene="" begin_scenario_id="" finish_scenario_id="" ignore_start_npc_dist="0" ignore_finish_npc_dist="0" start_npc_ani="" finish_npc_ani="" start_sound="" finish_sound="" />
+    <show_actor_item add_show_actor_item="" del_show_actor_item_request="" add_show_actor_item_accomplish="" del_show_actor_item_accomplish="" add_show_actor_item_finish="" del_show_actor_item_finish="" />
+    <Occur>
+        <OccurType occur_type="npc" occur_id="n_e01_0_2206_0004" occur_item_return="1" />
+        <AddOccurTerms condition="Invalid" recid="*" level="0" />
+        <OccurTerms check_level_or_prequest="0">
+            <Level level="15" max_level="1000" difficulty_level="15" check_difficulty_level="false" />
+            <PreQuest check_all_needquest="0">
+                <Quest tid="ev_9_1_0826_06" />
+            </PreQuest>
+            <Class warrior="true" priest="true" wizard="true" archer="true" thief="true" guardian="true" idoll="true" magician="true" />
+            <Gender male="0" female="0" />
+        </OccurTerms>
+    </Occur>
+    <Finish actor_id="n_e01_0_2206_0004" finish_str_type="-1" />
+    <Option repeat="none" repeat_count="0" no_give_up="0" pccafe_only="0" party_joint="0" party_link="0" party_count="0" limit_time="0" auto_request_for_link="1" indun_only="0" quest_fail="0" quest_nRubyCnt="0" ps_quest_nRubyCnt="0" />
+    <MissionList>
+        <NpcMissionList>
+            <Info actor_id="n_e01_0_2206_0004" mission_str_type="6" />
+        </NpcMissionList>
+    </MissionList>
+    <StartItem />
+    <Reward exp="0" money="0" foothold_point="0" trust_point="0" deilusionquestid="none" />
+</QuestData>
